@@ -34,3 +34,6 @@ See the [optional ADP Actions catalogue](COMMANDS.md) for natural-language reque
 ## Optional human visualization
 
 ADP does not require a dashboard or additional agent bookkeeping. A separate optional companion, [ADP-Observatory](https://github.com/FrederikLive/ADP-Observatory), provides a development-stage scanner and offline local HTML dashboard, with a verified-installation experience still planned. For its current prototype usage, limitations, and planned one-command launcher, see the [human-facing Observatory guide](OBSERVATORY.md). This is non-normative and need not be read during routine agent work.
+
+## Optional Helpers
+During interactive bootstrap, select relevant Helpers or Core-only; explicit prior selection and noninteractive defaults avoid extra questions. See [Helper usage](HELPERS.md) and [catalogue](../helpers/README.md). Copies are target-local and normally tracked; AGENTS.md routes relevant work. No special runtime or network access is required for Core-only.

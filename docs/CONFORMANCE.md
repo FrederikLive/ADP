@@ -21,3 +21,5 @@ This document is explanatory; `ADP.md` remains normative.
 Delegation is optional. A conformant ADP project/harness may execute entirely with one agent when that is the smallest sufficient execution topology.
 
 Conformance is behavioral, not cosmetic.
+
+**Helper-safe (conditional):** when Helpers are selected, the project adopts only approved compatible guidance, preserves authoritative Core rules and authorization, routes relevant installed files without loading all of them, and preserves durable records on update/removal. Core-only projects are fully conformant without .helpers/. Structural validation does not establish behavioral compliance.

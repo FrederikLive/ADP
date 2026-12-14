@@ -4,6 +4,7 @@ from pathlib import Path
 from urllib.parse import unquote
 ROOT=Path(__file__).resolve().parents[1]
 REQ=["ADP.md","ADP.min.md","AGENTS.md","README.md","LICENSE","VERSION","CHANGELOG.md","CITATION.cff","CONTRIBUTING.md","GOVERNANCE.md","SECURITY.md","CLAUDE.md","GEMINI.md",".github/copilot-instructions.md","examples/BOOTSTRAP_PROMPT.md","docs/USING_ADP.md","docs/UPDATING_ADP.md","docs/COMMANDS.md","docs/MINIFIED.md","docs/CONFORMANCE.md","docs/COMPATIBILITY.md","docs/VERSIONING.md","docs/GLOSSARY.md","wiki/Home.md","wiki/Getting-Started.md","wiki/Conformance-and-Versioning.md","wiki/FAQ.md","wiki/_Sidebar.md","wiki/_Footer.md","schema/work.schema.json","schema/agent-policy.schema.json","examples/AGENT_POLICY.json","docs/AGENT_ORCHESTRATION.md","wiki/Capability-aware-Assignment.md","scripts/validate_agent_policy.py"]
+REQ += ["helpers/README.md","docs/HELPERS.md","docs/HELPER-IMPLEMENTATION.md","scripts/validate_helpers.py"]
 errors=[]
 for x in REQ:
     if not (ROOT/x).exists(): errors.append("Missing required file: "+x)
@@ -92,6 +93,11 @@ else:
     import subprocess
     p=subprocess.run([sys.executable,str(ROOT/"scripts/validate_git_policy.py")],capture_output=True,text=True)
     if p.returncode: errors.append("Git policy test failure: "+(p.stderr or p.stdout))
+if (ROOT/"scripts/validate_helpers.py").exists():
+    import subprocess
+    h=subprocess.run([sys.executable,str(ROOT/"scripts/validate_helpers.py")],capture_output=True,text=True)
+    if h.returncode: errors.append("Helper tests failed: "+(h.stderr or h.stdout))
+    else: print(h.stdout.strip())
 print("ADP repository validation")
 print(f"Compact distribution: {len(mini.encode()):,} bytes / {len(adp.encode()):,} bytes = {ratio:.1%}")
 for e in errors: print("ERROR:",e)
