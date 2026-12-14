@@ -136,29 +136,29 @@ Use these section pointers after inspecting/classifying the task. This map suppl
 Stable identifiers are the existing section numbers and exact named headings; start lines below apply only to this revision. Use the reading policy and applicability map above, not the index as a waiver.
 
 <!-- ADP-SECTION-INDEX:START -->
-- §0–9 (section:start line): 0:40 · 1:170 · 2:195 · 3:364 · 4:388 · 5:406 · 6:492 · 7:519 · 8:564 · 9:1721
-- §10–19 (section:start line): 10:1756 · 11:1877 · 12:2224 · 13:2271 · 14:2293 · 15:2374 · 16:2410 · 17:2465 · 18:2532 · 19:2587
-- §20–29 (section:start line): 20:2611 · 21:2641 · 22:2665 · 23:2687 · 24:2701 · 25:2723 · 26:2760 · 27:2779 · 28:2799 · 29:2819
-- §30–39 (section:start line): 30:2844 · 31:2861 · 32:2888 · 33:2907 · 34:2921 · 35:2936 · 36:2951 · 37:2973 · 38:2995 · 39:3015
-- §40–49 (section:start line): 40:3034 · 41:3063 · 42:3077 · 43:3093 · 44:3103 · 45:3125 · 46:3146 · 47:3156 · 48:3244 · 49:3271
-- §50–59 (section:start line): 50:3277 · 51:3285 · 52:3316 · 53:3462 · 54:3466 · 55:3470 · 56:3474 · 57:3478 · 58:3482 · 59:3486
-- §60–69 (section:start line): 60:3490 · 61:3494 · 62:3607 · 63:3622 · 64:3638 · 65:3653 · 66:3663 · 67:3677 · 68:3687 · 69:3701
-- §70–79 (section:start line): 70:3722 · 71:3738 · 72:3757 · 73:3777 · 74:3796 · 75:3819 · 76:3834 · 77:3851 · 78:3863 · 79:3873
-- §80–85 (section:start line): 80:3884 · 81:3894 · 82:3944 · 83:3994 · 84:4000 · 85:4006
+- §0–9 (section:start line): 0:40 · 1:170 · 2:195 · 3:225 · 4:249 · 5:267 · 6:353 · 7:380 · 8:425 · 9:1582
+- §10–19 (section:start line): 10:1617 · 11:1738 · 12:2085 · 13:2132 · 14:2154 · 15:2235 · 16:2271 · 17:2326 · 18:2393 · 19:2448
+- §20–29 (section:start line): 20:2472 · 21:2502 · 22:2526 · 23:2548 · 24:2562 · 25:2584 · 26:2621 · 27:2640 · 28:2660 · 29:2680
+- §30–39 (section:start line): 30:2705 · 31:2722 · 32:2749 · 33:2768 · 34:2782 · 35:2797 · 36:2812 · 37:2834 · 38:2840 · 39:2860
+- §40–49 (section:start line): 40:2879 · 41:2885 · 42:2899 · 43:2915 · 44:2925 · 45:2947 · 46:2968 · 47:2978 · 48:3066 · 49:3093
+- §50–59 (section:start line): 50:3099 · 51:3107 · 52:3138 · 53:3284 · 54:3288 · 55:3292 · 56:3296 · 57:3300 · 58:3304 · 59:3308
+- §60–69 (section:start line): 60:3312 · 61:3316 · 62:3429 · 63:3444 · 64:3460 · 65:3475 · 66:3485 · 67:3499 · 68:3509 · 69:3523
+- §70–79 (section:start line): 70:3544 · 71:3560 · 72:3579 · 73:3599 · 74:3618 · 75:3641 · 76:3656 · 77:3673 · 78:3685 · 79:3695
+- §80–85 (section:start line): 80:3706 · 81:3716 · 82:3743 · 83:3754 · 84:3760 · 85:3766
 - ADP identity and scope — line 19
-- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 641
-- WORK DECOMPOSITION MODEL — line 831
-- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 934
-- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 1042
-- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1324
-- CONTINUITY PROTOCOL — line 1390
-- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1545
-- AUTOMATIC CONTINUATION DIRECTIVE — line 1621
-- CHECKPOINT COMMIT POLICY — line 1672
-- Template — `docs/CONTINUITY.md` — line 3500
-- Template — optional `.project/WORK.json` — line 3559
-- Successor-agent startup contract — line 3588
-- License — line 4050
+- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 502
+- WORK DECOMPOSITION MODEL — line 692
+- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 795
+- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 903
+- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1185
+- CONTINUITY PROTOCOL — line 1251
+- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1406
+- AUTOMATIC CONTINUATION DIRECTIVE — line 1482
+- CHECKPOINT COMMIT POLICY — line 1533
+- Template — `docs/CONTINUITY.md` — line 3322
+- Template — optional `.project/WORK.json` — line 3381
+- Successor-agent startup contract — line 3410
+- License — line 3772
 <!-- ADP-SECTION-INDEX:END -->
 
 During an existing-project migration, identify current canonical owners, active gates and project-specific rules first. Do not fetch unrelated template bodies or optional Helper bodies merely to classify applicability.
@@ -194,170 +194,31 @@ The goal is to create the **smallest sufficient control system** in which the co
 
 # 2. Core philosophy
 
-Follow these principles throughout the bootstrap and all generated project instructions.
+Apply throughout bootstrap and generated instructions.
 
 ## 2.1 One source of truth per concern
 
-Every durable fact MUST have one canonical owner.
-
-Do not duplicate the same rule or requirement across multiple Markdown files.
-
-Prefer:
-
-```text
-AGENTS.md
-    -> tells agents where the canonical information lives
-
-docs/PRODUCT.md
-    -> product intent and acceptance
-
-docs/ARCHITECTURE.md
-    -> current technical system
-
-docs/DESIGN.md
-    -> current UI/UX system
-
-docs/QUALITY.md
-    -> quality strategy and evidence required
-
-tool configuration
-    -> executable style/lint/type/build rules
-
-CI configuration
-    -> executable merge/release gates
-```
-
-Do not create competing truth sources such as:
-
-```text
-RULES.md says one thing
-AGENTS.md says another
-README.md says something older
-SYSTEM.md contains a third version
-```
-
-If information is duplicated, consolidate it and leave references instead.
-
----
+Every durable fact MUST have one canonical owner (§11). AGENTS.md routes to product intent/acceptance, architecture, design, quality/evidence, executable tool rules and CI gates. Do not duplicate rules or create competing Markdown truth sources (RULES, README, SYSTEM, etc.); consolidate and leave references.
 
 ## 2.2 Markdown is the control plane, not the enforcement layer
 
-If a machine can reliably enforce a rule, enforce it in tooling rather than relying on prose.
-
-Examples:
-
-```text
-formatting        -> formatter
-style             -> linter
-types             -> compiler/type checker
-schema            -> schema validation
-behavior          -> automated tests
-dependency state  -> manifest + lockfile
-security checks   -> scanners/static analysis where appropriate
-merge gates       -> CI
-```
-
-Use Markdown for:
-
-- intent;
-- architecture;
-- constraints;
-- non-obvious invariants;
-- safety rules;
-- workflow;
-- navigation;
-- tradeoffs;
-- decisions;
-- acceptance criteria;
-- information that requires judgment.
-
----
+When a machine can reliably enforce a rule, use executable tooling: formatting, lint, type/schema checks, behavior tests, manifests/lockfiles, appropriate security scanners/static analysis and CI merge/release gates. Reserve Markdown for intent, architecture, constraints, non-obvious invariants, safety, workflow/navigation, tradeoffs, decisions, acceptance criteria and judgment.
 
 ## 2.3 `AGENTS.md` is a router and operating contract
 
-The permanent root `AGENTS.md` MUST be concise.
-
-It should answer:
-
-```text
-What is this project?
-Where is everything?
-How do I set it up?
-How do I run it?
-How do I validate a change?
-What rules are non-negotiable?
-What architecture invariants matter?
-What safety boundaries exist?
-Where is deeper information documented?
-What does "done" mean?
-```
-
-It should NOT become an encyclopedia.
-
-Target a root `AGENTS.md` that is typically around **80-160 lines** and preferably remains below roughly **200 lines** unless the repository genuinely requires more.
-
-Move detailed domain-specific information to the document that owns it.
-
----
+The permanent root AGENTS.md MUST be concise: project purpose, repository map, setup/run/validation commands, non-negotiable rules, architecture invariants, safety, deeper docs and definition of done. Typically target **80-160 lines**, preferably below roughly **200 lines** unless genuinely needed. Route domain details to their canonical owners, not an encyclopedia.
 
 ## 2.4 Specialized instructions belong close to specialized code
 
-Use nested `AGENTS.md` files only when a subtree genuinely has different:
-
-- build commands;
-- architecture rules;
-- language conventions;
-- testing requirements;
-- security boundaries;
-- deployment behavior.
-
-Example:
-
-```text
-AGENTS.md
-apps/
-├── web/
-│   └── AGENTS.md
-└── api/
-    └── AGENTS.md
-```
-
-Do NOT generate nested instruction files merely because directories exist.
-
-Create them only when they reduce ambiguity.
-
----
+Use nested AGENTS.md only when a subtree genuinely has distinct build commands, architecture, language conventions, tests, security or deployment behavior and the file reduces ambiguity. Do not generate one merely because a directory exists.
 
 ## 2.5 Prefer executable evidence over agent confidence
 
-Never treat phrases such as:
-
-```text
-"should work"
-"looks correct"
-"probably passes"
-```
-
-as verification.
-
-Use these explicit verification states:
-
-- **VERIFIED** — the command/check was run and passed.
-- **FAILED** — it was run and failed.
-- **NOT RUN** — it could have been run but was not.
-- **NOT AVAILABLE** — the environment or dependency required to run it is unavailable.
-
-Generated `AGENTS.md` MUST tell future agents not to claim completion without reporting actual verification evidence.
-
----
+Confidence phrases are not verification. Use **VERIFIED** (run and passed), **FAILED** (run and failed), **NOT RUN** (could run, did not), **NOT AVAILABLE** (required environment/dependency unavailable). Generated AGENTS.md MUST prohibit claiming completion without actual verification evidence.
 
 ## 2.6 Preserve user agency on irreversible decisions
 
-Work autonomously on reversible technical details.
-
-Stop and ask when guessing could create substantial consequences.
-
-Examples requiring confirmation are defined later in this file.
+Work autonomously on reversible technical details. Stop and ask when guessing could have substantial consequences; apply the hard-checkpoint rules below.
 
 ---
 
@@ -2972,23 +2833,7 @@ Do not update unrelated docs for cosmetic completeness.
 
 # 37. Avoid documentation duplication
 
-Bad:
-
-```text
-README contains exact architecture
-ARCHITECTURE repeats it
-AGENTS repeats it
-CLAUDE repeats it
-```
-
-Good:
-
-```text
-ARCHITECTURE.md = canonical architecture
-README.md       = short human overview + link
-AGENTS.md       = agent pointer + critical invariants
-CLAUDE.md       = tiny adapter to AGENTS.md
-```
+Follow §2.1 and §11: ARCHITECTURE owns architecture; README is the short human overview/link, AGENTS the router and critical invariants, CLAUDE/GEMINI/other vendor files tiny adapters. Do not repeat exact architecture or rules in each.
 
 ---
 
@@ -3033,30 +2878,7 @@ Do not derail the current task to implement them without approval when they repr
 
 # 40. Working lifecycle after bootstrap
 
-Generate `AGENTS.md` so future agents follow this operational lifecycle:
-
-```text
-LOAD / UNDERSTAND
-        ↓
-CONTRACT
-        ↓
-IMPLEMENT ATOMIC UNIT
-        ↓
-VERIFY
-        ↓
-REVIEW
-        ↓
-CHECKPOINT
-        ↓
-MORE AUTHORIZED WORK?
-    ┌─────────────┐
-   YES            NO
-    │              │
-    ▼              ▼
-CONTINUE       FINAL HANDOFF
-```
-
-`CHECKPOINT` normally means persist state and continue. It does not imply waiting for the user.
+Generate AGENTS.md to route agents through UNDERSTAND → CONTRACT → IMPLEMENT ATOMIC UNIT → VERIFY → REVIEW → CHECKPOINT → CONTINUE when more authorized work remains, otherwise FINAL HANDOFF (§§41–48). CHECKPOINT normally means persist state and continue, not wait for user approval.
 
 ---
 
@@ -3893,101 +3715,39 @@ If deployment/release behavior changes:
 
 # 81. Project bootstrap self-review
 
-Before finalizing the bootstrap, review against these questions.
+Before finalizing, review:
 
 ## Product
-
-- Do we know what we are building?
-- Are goals and non-goals explicit?
-- Are acceptance criteria useful?
+Known product, explicit goals/non-goals, useful acceptance criteria.
 
 ## Repository
-
-- Is the structure conventional?
-- Is setup reproducible?
-- Are generated/local files handled correctly?
+Conventional structure, reproducible setup, correct generated/local file handling.
 
 ## Agent usability
-
-- Can an agent discover commands immediately?
-- Is `AGENTS.md` concise?
-- Is information routed to canonical owners?
-- Are vendor-specific files just adapters?
+Discoverable commands, concise AGENTS.md, canonical routing, vendor files only adapters.
 
 ## Quality
-
-- Do meaningful tests exist?
-- Are checks executable?
-- Is there a CI-equivalent gate?
+Meaningful tests, executable checks, CI-equivalent gate.
 
 ## Safety
-
-- Are secrets protected?
-- Are destructive actions gated?
-- Are user files protected?
-- Is deletion policy Git-aware rather than archive-everything?
+Protected secrets/user files, gated destructive actions, Git-aware deletion rather than archive-everything.
 
 ## Documentation
-
-- Is documentation proportional?
-- Is there duplication?
-- Does `STATUS.md` reflect current reality?
+Proportional, no unnecessary duplication, STATUS reflects current reality.
 
 ## Delivery
-
-- Can an artifact be built?
-- Is deployment controlled?
-- Is rollback described if applicable?
+Buildable artifact where applicable, controlled deployment, rollback described if applicable.
 
 ---
 
 # 82. Required final bootstrap report
 
-When finished, report to the user in a concise form.
-
-Use a structure similar to:
-
-```text
-Bootstrap complete.
-
-Created/updated:
-- ...
-
-Architecture:
-- ...
-
-Standard commands:
-- Setup: ...
-- Dev: ...
-- Check: ...
-- Test: ...
-- Build: ...
-- CI: ...
-
-Verification:
-- VERIFIED: ...
-- FAILED: ...
-- NOT RUN: ...
-- NOT AVAILABLE: ...
-
-Important decisions:
-- ...
-
-Continuity:
-- Active contract: ...
-- Last known good state: ...
-- Exact next action: ...
-
-Open questions/risks:
-- ...
-
-Next recommended step:
-- ...
-```
-
-Do not dump internal reasoning.
-
-Report decisions and evidence.
+Report concise decisions and actual evidence, not internal reasoning:
+- Created/updated files and architecture.
+- Standard commands: setup, dev, check, test, build, CI.
+- Verification: VERIFIED / FAILED / NOT RUN / NOT AVAILABLE.
+- Important decisions; continuity: active contract (if present), last known-good state, exact next action.
+- Open questions/risks and next recommended step.
 
 ---
 
@@ -4005,45 +3765,7 @@ If the user asked you to bootstrap a repository, execute the authoritative lifec
 
 # 85. Final principle
 
-Build repositories so that the correct behavior is obvious.
-
-Prefer:
-
-```text
-clear product intent
-+
-clear architecture
-+
-small agent instructions
-+
-executable commands
-+
-tests
-+
-CI
-+
-safe defaults
-+
-single sources of truth
-```
-
-over:
-
-```text
-huge prompts
-+
-duplicated rules
-+
-manual conventions
-+
-agent guesswork
-+
-documentation drift
-```
-
-The purpose of this system is not to make an AI "remember everything."
-
-The purpose is to make the repository itself **legible, testable, recoverable, and hard to misunderstand** for both humans and AI agents.
+Build repositories whose correct behavior is obvious: clear product intent and architecture, concise agent instructions, executable commands, tests, CI, safe defaults and single sources of truth rather than huge prompts, duplicated rules, manual conventions, guesswork and documentation drift. The repository itself must be **legible, testable, recoverable, and hard to misunderstand**, not a demand that an AI remember everything.
 
 ---
 

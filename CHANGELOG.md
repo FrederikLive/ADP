@@ -20,6 +20,7 @@
 - Synchronized compact protocol, generated routers, guides, Actions, examples, Wiki and candidate version metadata.
 - First existing-project pilot follow-up: clarify multi-turn selection and immutable source adoption, add a Core applicability map, preserve project-specific procedures and strengthen safe current-state document consolidation; correct stale compact version footer.
 - Promote Helper lifecycle management into ADP Actions: installed/available/all, details, recommendation, compatibility/update checks, audit, scoped install/uninstall/update/reinstall/custom/use; clarify local provenance and preserve records and companion applications. Add lifecycle structural checks and pilot scenarios.
+- Greenfield pilot follow-up: one authoritative bootstrap lifecycle, one synchronized continuity template, generated revision-local section index, explicit adoption/access methods and byte-preservation rules; ICP 1.0.1 aligns canonical idea states. Add upstream-only index/template regression checks. Retain all section IDs; compact-first default remains experimental.
 ### Compatibility
 - Existing applicable normative obligations remain in Core; no executable runtime, installer, mandatory manifest, automatic Helper installation or Observatory dependency. Candidate version/date subject to maintainer acceptance; no tag or published release created by this change.
 

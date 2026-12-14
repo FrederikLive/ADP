@@ -50,3 +50,41 @@ Baseline be2f81e649b838a869f2f45530500a84d8abecf0. Source: owner-approved review
 8. Test full and compact distributions, alternative agents/harnesses, offline and limited access. Record actual read paths, tokens only if measured, commands/results and unsupported capabilities. No fabricated real-agent evidence.
 
 Results go in existing project research or contract evidence; no mandatory new target records.
+
+## Greenfield Core efficiency follow-up — 2026-12-14
+
+Evidence: [second pilot case study](../RESEARCH/2026-12-14-GREENFIELD-BOOTSTRAP-PILOT.md). Tested source be2f81e649b838a869f2f45530500a84d8abecf0; implementation starts from latest Actions revision 1e87d0741b1aec51ab3e558a56bc61a69e94216e. Experimental 30–40% reduction is a research aspiration, not a deletion target or measured token result.
+
+| ID | Plan / acceptance | Status |
+|---|---|---|
+| G01 | §4 sole bootstrap lifecycle, §§49–51 differences, §84 entry; preserve every old step | Implemented, structural CI pending |
+| G02 | one embedded continuity template; convenience copy synchronized with verification/Git fields | Implemented |
+| G03 | generated fence-aware section index: stable IDs, exact revision start lines, no waived reading | Implemented |
+| G04 | scoped formatter/editor/linter/Git transform protection and post-transform comparison | Implemented |
+| G05 | ICP 1.0.1: four canonical statuses; optional detail in rationale | Implemented |
+| G06 | local full/compact, submodule, mount, remote with pinned access route and honest offline boundaries | Implemented |
+| G07 | clause-by-clause audit and safe compression | changed spans audited; broader Core audit pending |
+| G08/G10 | matched compact-first vs full experiments, no default switch | plan below; real-agent tests not run |
+| G09 | regroup conditional material only after complete clause audit | deferred; stable IDs preserved |
+| G11 | independent successor and Helper lifecycle tests | planned; user local harness required |
+| G12 | Observatory provenance, adoption and snapshot diagnostics | separately scoped; no fabricated runtime use |
+
+### Changed-clause preservation matrix
+- Old §4: Inspect/Understand/Classify → new 4.1–2; Contract/Decide → 4.3; Scaffold/Implement → 4.4–5; Verify/Review → 4.6; Document/kernel → 4.7; Handoff → 4.8–9.
+- Old §49 1–8 → 4.1–4 and greenfield delta; 9–16 → 4.4–6 (README, conditional docs, tests, tool gates and CI explicit); 17–23 → 4.6–9 (self-review, verified AGENTS timing, adapters, continuity, ledger, status, continue). Old §50 1–16 and prohibitions retained in its delta plus common lifecycle; §51 unchanged.
+- Old §84 1–8 → 4.1–3; 9–20 → 4.4–5; 21–29 → 4.5–8 and §81–82; 30–33 → 4.1/4.3; 34–38 → 4.8; 39–42 → 4.9. Explicit final entry remains §84; applicable rules elsewhere unchanged.
+- Old continuity required template and convenience template: all 14 operational headings retained; add explicit 4 verification states and Git authorization/recovery fields from previous convenience template. Delegated scope, posture, unlanded state and reconciliation action retained at continuity protocol. §38 remains binding.
+- §2.1–2.6: canonical ownership, executable enforcement categories, router contents/line guidance, nested applicability, all four evidence meanings and hard checkpoints retained. §§37/40 refer to existing canonical rules/lifecycle, not weaker requirements. §81 seven review categories retained; §82 commands, report fields and evidence preserved; §85 rhetorical contrast compressed.
+- No changes to autonomy, delegation, external analysis, checkpoint Git authority, deletion safeguards, optional ledger, substantive specialized engineering requirements or release authority. This is a targeted clause reconciliation, not full proof of semantic equivalence or completed whole-Core audit.
+
+### Remaining full audit method (G07/G09)
+Inventory stable numbered and named sections using generated index. Split every normative sentence/imperative into clause ID with source revision/heading, applicability trigger, actor, authority, action, required evidence and destination. Label KEEP / MERGE / COMPRESS / MOVE CONDITIONAL / REFERENCE / REMOVE only with duplicate evidence; unique constraints remain binding. Review especially §§5–18 repeated control-plane requirements, 40–48 work lifecycle vs named models, 62–80 discipline vs applicable earlier sections. Preserve cross-references and compact semantics; do not weaken safety or declare normative material skippable. Review every diff independently, validate index and template/semantic anchors, then run real agent scenarios. No wholesale reorganization yet.
+
+### Compact-first comparative protocol (G08/G10/G11)
+- Run paired fresh, identical empty workspaces with the same project brief, model/harness/config/tool access, authorization and Helper choice. Same approved revision, full vs compact entry; compact MUST retrieve every applicable omitted/ambiguous normative requirement from pinned full source. Neither run gets hints about expected Helper procedure. Record exact inputs and source revision; do not switch default before evidence.
+- Log actual retrieved paths/unique ranges/tool-output bytes (distinguish available vs retrieved vs injected context). Report runtime tokens/time only from trustworthy harness telemetry; unavailable stays unknown. Track agent questions, repeated reads, files created, provenance, scope, command checks, actual browser/runtime verification, gates and unresolved limits. Compare acceptance behavior, not only size.
+- Repeat on local small models and cloud agent, Core-only and ICP, independent cold successors with no previous chat; test install/show/audit/check/update/reinstall/remove and preservation of records using H14 scenarios. Include existing-project and offline cases, malicious metadata/unsafe paths, unknown version, no commit permission and explicitly allowed commit. Keep same stopping boundary. Do not pretend successful unit tests prove browser behavior.
+- Gate: no loss of applicable normative duties, no unauthorized change, equivalent acceptance evidence and successor recovery, lower measured retrieval/context overhead before choosing compact-first default. Independent review of changed clauses required. Preserve earlier pilot data; do not retrofit outcomes.
+
+### Maintainer workflow
+Run `python scripts/validate_greenfield.py --write-index` after editing full specification, then `python scripts/validate.py`. Index numbers are exact for file revision, section IDs remain stable. These are upstream maintainer tools, never required in target projects. Structural checks are not behavioral tests. Preserve complete tree and review PR; no release or merge implied.

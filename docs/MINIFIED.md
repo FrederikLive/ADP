@@ -57,3 +57,6 @@ When `ADP.md` changes normatively:
 Do not regenerate the compact file with lossy automatic summarization without review.
 
 The compact retrieval map is a pointer, not a waiver of full applicable rules. Preserve the multi-turn Helper selection flow, immutable byte verification, project-specific precedence and safe snapshot consolidation when compressing.
+
+## Compact-first experiment (not a default change)
+The compact distribution is a supported entry point, but this experiment does not waive applicable full rules, offline access requirements or proof of behavior. Use the same immutable revision for both distributions and compare matched greenfield and cold-start scenarios. See [greenfield follow-up plan](HELPER-IMPLEMENTATION.md#greenfield-core-efficiency-follow-up--2026-12-14). Regenerate the full section index after edits using `python scripts/validate_greenfield.py --write-index` in the upstream repository only. Preserve actual source/access provenance and scoped transformation protection.
