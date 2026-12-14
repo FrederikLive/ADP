@@ -23,6 +23,9 @@
 ## Autonomy
 Default: HIGH. Continue ordinary authorized work. Stop only at hard checkpoints, genuine external blockers, completed objective, or explicit user instruction.
 
+## Installed ADP Helpers (only if selected)
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority. Do not install software or poll for updates merely because a Helper exists.
+
 ## Cold-start / resume
 Read continuity/status/active contract; inspect Git; run a cheap health check; continue the exact next unblocked action.
 

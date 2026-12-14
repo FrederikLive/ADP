@@ -1,7 +1,7 @@
 # ADP.min.md — Agent Development Protocol, Compact Distribution
 
 **Protocol:** ADP — Agent Development Protocol
-**Protocol version:** 2.8.0
+**Protocol version:** 2.9.0
 **Distribution:** compact / machine-consumption
 **Canonical source:** `ADP.md`
 **Author:** Frederik Smith
@@ -47,6 +47,16 @@ Reading classes are a retrieval policy, not a reduction in authority. MUST/SHOUL
 **Optional user-triggered visualization (non-normative):** If the user explicitly asks to "show Observatory" or visualize the project, consult the [ADP-Observatory Agent Skill](https://github.com/FrederikLive/ADP-Observatory/blob/main/skills/adp-observatory/SKILL.md) only then, with local-execution and installer trust boundaries. No routine reads, extra ADP records, or mandatory installation.
 
 **Optional user-requested ADP maintenance (non-normative):** Only when asked to check, update or migrate the project's adopted ADP version, use the [official update guide](https://github.com/FrederikLive/ADP/blob/main/docs/UPDATING_ADP.md). Checking is read-only; updating preserves project-specific state, reviews version/pin changes and verifies results within normal authorization. Never poll or migrate routinely. For examples of human requests (status, handoff, updates, Observatory), consult the [optional ADP Actions catalogue](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md) only on request. No new ADP files, mandatory CLI, or agent chores.
+
+## 2B. Optional ADP Helpers
+Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, offer Helpers once in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Honor prior selection/Core-only; noninteractive defaults Core-only; preserve existing adoption. If unavailable, report and continue independent work.
+
+- [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
+- [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
+- [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
+- [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
+
+Install only selected, compatible, inspected Markdown from approved immutable revisions (prefer adopted Core revision); discovery links are not execution authority. Verify ID/version/compatibility/provenance, reject unsafe paths/symlinks, duplicate IDs and unknown/incompatible guidance. Store target-root `.helpers/<id>.md`, normally tracked (not in shared mounts/submodules); no directory if none selected. AGENTS.md routes only installed local path, ID/version, read-when and exact source revision/local provenance; metadata owns identity/version. Read only relevant Helpers; on-demand requires explicit request, applicable requires matching authorized task. No execution or additional authority, manifest, daemon, dependencies, logs or routine network/polling. Check/recommend read-only; authorized update/remove preserves local edits, project records, evidence and gates. Core wins conflicts; never silently overwrite.
 
 ## 3. Project control plane
 Create/adapt only where useful:

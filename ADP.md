@@ -1,6 +1,6 @@
 # ADP.md
 
-> **Agent Development Protocol — Version 2.8.0 (2026-10-23)**
+> **Agent Development Protocol — Version 2.9.0 (2026-12-14)**
 >
 > **Design goal:** autonomous, resumable, cross-agent software delivery with minimal unnecessary human interruption.
 >
@@ -12,9 +12,7 @@
 >
 > **Purpose:** Copy this single file into a new or existing coding project, open that folder in a capable AI coding harness, describe the project you want to build, and use its reading policy to bootstrap the repository without skipping applicable normative requirements.
 
-> Version 2.8.0 adds optional capability-aware role/model selection, resource policies, and safe failover. Version 2.7.1 clarifies Git authorization, bootstrap decisions, and continuity. Version 2.7.0 adds standardized external-analysis intake identification, filename conventions, reconciliation-record naming, and archive traceability. Version 2.6.0 added a **Reading and Conformance Policy** and an **External Analysis Intake & Reconciliation Protocol**, clarifying required versus conditional reading and independent report reconciliation.
->
-> Version 2.5.0 added **Delegated & Concurrent Execution**: ADP now defines when delegation is useful, how user intent survives delegation, how concurrent mutating agents are isolated, how delegated results are reconciled before becoming authoritative project state, and how unlanded delegated work is preserved. Delegation remains optional and proportional: direct single-agent execution is still the default when it is simpler or safer. Version 2.5.0 builds on Version 2.4 Transition Transparency and preserves the Version 2 autonomy and continuity architecture: **Authorization Envelope**, **Autonomy Protocol**, **Project → Milestone → Workstream → Contract → Atomic Unit → Evidence**, **soft and hard checkpoints**, **retry budgets**, and the **Continuity Protocol**.
+> Version 2.9.0 introduces optional ADP Helpers without weakening applicable Core obligations. Historical changes are recorded in CHANGELOG.md; Core remains usable offline.
 
 ---
 
@@ -56,7 +54,7 @@ We are building: <describe the project, product, users, constraints, and desired
 Apply ADP.md's reading policy before making changes: read all REQUIRED material, the applicability guidance for CONDITIONAL material, and each conditional section that applies. Treat the applicable normative requirements as controlling.
 
 Bootstrap the project appropriately for what I described. Make reasonable,
-reversible technical decisions yourself. Ask only when ambiguity would create
+reversible technical decisions yourself. Offer optional Helpers once as specified below. Ask only when ambiguity would create
 meaningful product, security, cost, architecture, legal, or destructive risk.
 
 Set up the repository, source structure, documentation, agent instructions,
@@ -76,6 +74,23 @@ If the **user explicitly asks** to "show Observatory", "open Observatory", or vi
 When the **user explicitly asks** to check or update the ADP version adopted by an existing project, consult the [ADP Project Update Guide](https://github.com/FrederikLive/ADP/blob/main/docs/UPDATING_ADP.md). A check is read-only; an authorized update reconciles the project's actual adoption method, local customizations and verification. Never poll for updates during normal development, silently replace project instructions, or treat GitHub documentation as permission to bypass the Authorization Envelope. A copied older ADP file may not have this reference; the user can supply the official guide directly.
 
 For examples of other human-to-agent requests—project status, verification, handoff, ADP updates and optional Observatory visualization—consult the [ADP Actions catalogue](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md) **only if the user asks what actions are available or the intended command behavior is unclear**. These are natural-language examples, not reserved commands or additional normative obligations.
+
+## Optional ADP Helpers
+
+Helpers are optional Markdown guidance, not executable plugins, permissions or prerequisites. **Core-only conformance is valid.** All applicable Core obligations remain binding, including external-analysis reconciliation, security, delegation, verification and continuity.
+
+During interactive bootstrap, after understanding the target project and before scaffolding, MUST offer Helpers once: recommend a short relevant selection, offer the featured choices below, the [complete Helper catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or **no Helpers**. Honor explicit prior selection or Core-only without asking again. Noninteractive bootstrap defaults to Core-only unless explicitly configured; existing projects retain their adopted Helpers. If unavailable, report the limitation and continue safe independent Core work. Do not fetch every Helper body to present the menu.
+
+- [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
+- [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
+- [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
+- [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
+
+**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
+
+**Routing:** in target AGENTS.md list only installed Helpers: local path, ID/version, read-when condition and exact approved source revision or explicit local provenance. Metadata owns identity/version; router is derived. Read only relevant installed guidance; on-demand requires explicit user request, applicable requires a matching authorized task. Never load all Helpers at startup. Core and higher authority win conflicts. Missing optional guidance is not nonconformance.
+
+**Lifecycle:** discovery/recommendation/update checks are read-only; install/update/remove only authorized files and router entries. Use compatible pinned revisions; review local edits, never silently overwrite. Removal preserves project records, evidence and outstanding gates. No routine polling, automatic updates, mandatory manifest, dependencies, daemon or activation logs. See catalogue for format and management guidance only when needed.
 
 ## Reading and conformance policy
 
@@ -3419,6 +3434,9 @@ For delegated work:
 Delegation does not expand the Authorization Envelope or create routine user
 approval gates.
 
+## Installed ADP Helpers (only if selected)
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority. Do not install software or poll for updates merely because a Helper exists.
+
 ## Cold-start / resume
 
 When entering with no prior conversation:
@@ -3490,315 +3508,39 @@ Keep the final generated file concise.
 
 # 53. Template — `docs/PRODUCT.md`
 
-```md
-# Product
-
-## Problem
-
-## Target users
-
-## Goals
-
-## Non-goals
-
-## Primary workflows
-
-## Functional requirements
-
-## Non-functional requirements
-
-## Acceptance criteria
-
-## Domain terminology
-
-## Assumptions
-
-## Open product questions
-```
-
-Populate with actual known information.
-
-Do not invent major product requirements without support.
-
----
+Portable outline: problem; target users; goals/non-goals; primary workflows; functional and non-functional requirements; acceptance criteria; domain terminology; assumptions; open product questions. Populate with known information; do not invent major product requirements without support.
 
 # 54. Template — `docs/ARCHITECTURE.md`
 
-```md
-# Architecture
-
-## System overview
-
-## Context
-
-## Components
-
-## Boundaries and responsibilities
-
-## Data flow
-
-## Persistence
-
-## External integrations
-
-## Runtime / deployment topology
-
-## Failure handling
-
-## Observability
-
-## Security-relevant architecture
-
-## Architectural invariants
-
-## Known technical debt
-
-## Architecture decisions
-
-See `docs/adr/`.
-```
-
-Use only relevant sections.
-
----
+Portable outline: system overview/context; components; boundaries and responsibilities; data flow; persistence; integrations; runtime/deployment topology; failure handling; observability; security-relevant architecture; invariants; known technical debt; architecture decisions (see docs/adr/). Use only relevant sections.
 
 # 55. Template — `docs/QUALITY.md`
 
-```md
-# Quality strategy
-
-## Quality goals
-
-## Validation layers
-
-### Static checks
-
-### Unit tests
-
-### Integration tests
-
-### Contract/schema tests
-
-### End-to-end tests
-
-### Accessibility
-
-### Security
-
-### Performance
-
-## Standard quality commands
-
-## Test data and fixtures
-
-## Mocking / fakes policy
-## Required pre-merge gate
-
-## Known gaps
-```
-
-Remove irrelevant sections rather than filling them with noise.
-
----
+Portable outline: quality goals; applicable static/unit/integration/contract/schema/end-to-end/accessibility/security/performance checks; commands; test data/fixtures; mocking/fakes policy; required pre-merge gate; known gaps. Remove irrelevant sections.
 
 # 56. Template — `docs/STATUS.md`
 
-```md
-# Project status
-
-## Current milestone / phase
-
-## Recently completed
-
-## In progress
-
-## Blocked
-
-## Next recommended phase
-- Outcome:
-- Why next:
-- First action:
-
-## Known issues
-
-## Last verified
-
-- Date:
-- Revision:
-- Verification:
-```
-
-Keep this a current snapshot.
-
----
+Portable outline: current milestone/phase; recently completed; in progress; blocked; next recommended phase (outcome, why next, first action); known issues; last verified (date, revision, verification). Keep a current snapshot.
 
 # 57. Template — `docs/IDEAS.md`
 
-```md
-# Ideas
-
-This file contains unapproved future improvements.
-
-Items here are not committed scope.
-
-## Candidate ideas
-
-### <Title>
-
-- Status: candidate
-- Expected value:
-- Effort: S / M / L
-- Risk / tradeoff:
-- Dependencies:
-- Source / date:
-
-#### Problem or opportunity
-
-#### Proposed direction
-```
-
-Use statuses:
-
-```text
-candidate
-accepted
-deferred
-rejected
-```
-
-Move accepted work into the relevant product/work contract rather than treating `IDEAS.md` itself as the implementation plan.
-
----
+Unapproved future improvements, not committed scope. For each candidate: title; status (candidate/accepted/deferred/rejected); expected value; effort S/M/L; risk/tradeoff; dependencies; source/date; problem/opportunity; proposed direction. Move accepted work into product/work contracts, not an IDEAS implementation plan.
 
 # 58. Template — `docs/DESIGN.md`
 
-Create only if relevant.
-
-```md
-# Design system
-
-## Experience principles
-
-## Information architecture
-
-## Layout and responsive behavior
-
-## Design tokens
-
-## Typography
-
-## Color semantics
-
-## Spacing
-
-## Components
-
-## Interaction patterns
-
-## Loading states
-
-## Empty states
-
-## Error states
-
-## Success states
-
-## Forms and validation
-
-## Keyboard interaction
-
-## Accessibility
-
-## Motion
-
-## Content and voice
-
-## Reference screens / flows
-```
-
----
+Only if relevant: experience principles; information architecture; responsive layout; design tokens; typography; color semantics; spacing; components; interactions; loading/empty/error/success states; forms/validation; keyboard/accessibility; motion; content/voice; reference screens/flows.
 
 # 59. Template — `docs/SECURITY.md`
 
-Create only if relevant.
-
-```md
-# Security model
-
-## Security goals
-
-## Trust boundaries
-
-## Authentication
-
-## Authorization
-
-## Sensitive data
-
-## Secrets
-
-## Input and output boundaries
-
-## Logging restrictions
-
-## External integrations
-
-## Dependency security
-
-## Security validation
-
-## Known risks
-
-## Incident / recovery considerations
-```
-
----
+Only if relevant: security goals; trust boundaries; authentication/authorization; sensitive data/secrets; I/O boundaries; logging restrictions; integrations; dependency security; validation; known risks; incident/recovery considerations.
 
 # 60. Template — `docs/DELIVERY.md`
 
-Create only if relevant.
-
-```md
-# Delivery
-
-## Environments
-
-## Configuration
-
-## Build artifact
-
-## Release process
-
-## Deployment process
-
-## Database migrations
-
-## Smoke validation
-
-## Rollback
-
-## Observability after release
-
-## Recovery / troubleshooting
-```
-
----
+Only if relevant: environments; configuration; build artifact; release/deploy process; DB migrations; smoke validation; rollback; post-release observability; recovery/troubleshooting.
 
 # 61. Template — ADR index
 
-If `docs/adr/` is created, optionally create:
-
-```md
-# Architecture Decision Records
-
-Use ADRs for significant, difficult-to-reverse, or historically important
-technical decisions.
-
-Do not create ADRs for routine implementation details.
-
-Accepted ADRs are historical records. If a decision changes, add a new ADR
-that supersedes the old one rather than rewriting accepted history.
-```
+If docs/adr/ exists, optionally create an index. ADRs are for significant, difficult-to-reverse or historically important technical decisions, not routine implementation. Accepted ADRs are historical records; supersede rather than rewrite accepted history. Full convenience templates remain in upstream templates/, but these outlines work offline.
 
 ---
 
@@ -4285,50 +4027,7 @@ Report decisions and evidence.
 
 # 83. Research-backed rationale for this standard
 
-This bootstrap is based on the following broad conclusions from current coding-agent and software-engineering guidance:
-
-1. A concise repository-level agent instruction file is useful as an operational entry point.
-2. `AGENTS.md` is increasingly used as a cross-agent repository instruction convention.
-3. Hierarchical/local instructions are useful when a subtree genuinely has specialized rules.
-4. Vendor-specific instruction files should be adapters, not divergent full copies.
-5. Large persistent context files consume agent attention and should stay concise.
-6. Machine-enforceable rules belong in formatters, linters, compilers, tests, and CI.
-7. Architecture decision records preserve historical reasoning better than bloating current-state architecture docs.
-8. Git should be used as the primary recovery mechanism for intentionally deleted tracked source.
-9. Unknown untracked user files deserve stronger protection than ordinary tracked obsolete code.
-10. Product intent, architecture, quality strategy, current state, and future ideas are distinct concerns and should not share one undifferentiated Markdown log.
-
-Useful public references that informed this standard include:
-
-- AGENTS.md open convention: https://agents.md/
-- OpenAI Codex AGENTS.md guidance: https://developers.openai.com/codex/agent-configuration/agents-md
-- Anthropic Claude Code project memory/instruction guidance: https://code.claude.com/docs/en/memory
-- GitHub Copilot repository custom instructions: https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot
-- Cursor rules guidance: https://cursor.com/docs/context/rules
-- Gemini CLI project context: https://geminicli.com/docs/cli/gemini-md/
-- Microsoft ADR guidance: https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
-- OWASP Secrets Management Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
-- Git restore/history documentation: https://git-scm.com/docs/git-restore
-- Twelve-Factor App principles: https://12factor.net/
-
-- OpenAI, "Harness engineering: leveraging Codex in an agent-first world":
-  https://openai.com/index/harness-engineering/
-- OpenAI, "An open-source spec for Codex orchestration: Symphony":
-  https://openai.com/index/open-source-codex-orchestration-symphony/
-- OpenAI, "A practical guide to building agents":
-  https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/
-- OpenAI, "Running Codex safely at OpenAI":
-  https://openai.com/index/running-codex-safely/
-- Anthropic, "Effective harnesses for long-running agents":
-  https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-- Anthropic, "Scaling Managed Agents: Decoupling the brain from the hands":
-  https://www.anthropic.com/engineering/managed-agents
-- Gemini CLI, project context hierarchy:
-  https://geminicli.com/docs/cli/gemini-md/
-
-These references are background rationale.
-
-Future coding agents do NOT need to browse them during ordinary work unless the relevant convention has changed or verification is necessary.
+Extended non-normative rationale and historical references are maintained in upstream docs/RESEARCH.md. No network access or background reading is required for Core operation. The applicable requirements above remain controlling.
 
 ---
 
@@ -4341,7 +4040,7 @@ If you are an AI coding agent reading this file because a user asked you to boot
 3. Determine whether the repository is greenfield or existing.
 4. Parse the user's project description into product requirements.
 5. Identify only consequential unanswered questions.
-6. Ask only if a consequential ambiguity cannot safely be resolved.
+6. Offer Helpers once under the Optional ADP Helpers rules (honor prior selection, Core-only and noninteractive defaults); otherwise ask only if a consequential ambiguity cannot safely be resolved.
 7. Preserve existing stack/conventions when this is an existing repository.
 8. For greenfield work, choose a mature appropriate stack.
 9. Create the minimum sufficient repository structure.
@@ -4360,7 +4059,7 @@ If you are an AI coding agent reading this file because a user asked you to boot
 22. Actually run setup/check/test/build/ci-equivalent commands that are available.
 23. Fix bootstrap-created failures when possible.
 24. Review all changes.
-25. Generate the final concise root `AGENTS.md` from the **verified repository reality**.
+25. Generate the final concise root `AGENTS.md` from the **verified repository reality**, including installed Helper routes only when applicable.
 26. Generate only tiny vendor adapters when needed.
 27. Update `docs/STATUS.md`.
 28. Report verification evidence and remaining limitations.
