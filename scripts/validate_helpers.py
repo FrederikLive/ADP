@@ -110,6 +110,25 @@ def main():
         assert "ADP §38" in (ROOT / path).read_text(), f"{path}: missing preservation pointer"
     assert "project-specific procedures" in (ROOT / "templates/AGENTS.md.template").read_text()
     print("VERIFIED: first-pilot selection, pinning, routing, applicability, snapshot and footer anchors (structural only)")
+    # Action contracts are documentation guards, not executed agent behavior.
+    commands = (ROOT / "docs/COMMANDS.md").read_text()
+    action_section = commands.split("## Optional ADP Helper management — on demand", 1)[1].split("## Optional Observatory visualization", 1)[0]
+    quick = commands.split("## Quick start:", 1)[1].split("## Optional agent assignment", 1)[0]
+    assert "Show installed Helpers" in quick and "Show available Helpers" in quick
+    readonly = ("Show installed Helpers", "Show available Helpers", "Show all Helpers", "Tell me about ICP", "Recommend Helpers", "Check Helper updates", "Check Helper compatibility", "Audit installed Helpers")
+    mutations = ("Install ICP", "Uninstall ICP", "Update ICP", "Update all Helpers", "Reinstall ICP", "Create a custom Helper")
+    for action in readonly + mutations + ("Use ICP for this discussion",):
+        rows = [line for line in action_section.splitlines() if line.startswith(f'| **"{action}"**')]
+        assert len(rows) == 1, f"missing/duplicate Helper Action {action}"
+        if action in readonly:
+            assert "Read-only" in rows[0].split("|")[-2], f"read-only boundary missing: {action}"
+        elif action in mutations:
+            assert "modification" in rows[0].split("|")[-2].lower(), f"mutation boundary missing: {action}"
+    for body in (full, mini, (ROOT / "templates/AGENTS.md.template").read_text()):
+        assert "COMMANDS.md#optional-adp-helper-management--on-demand" in body
+    for term in ("locally_modified", "newer_incompatible", "unknown", "no repairs unless requested", "open", "source: local", "not uninstall any companion application", "recorded revision", "no unattended update", "partial write"):
+        assert term in guide.lower(), f"missing lifecycle safeguard {term}"
+    print("VERIFIED: 15 documented Helper Actions and lifecycle/routing boundaries (structural only)")
     example = files[0].read_text()
     stem = files[0].stem
     reject(example, "wrong-id", core)

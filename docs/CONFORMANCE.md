@@ -23,3 +23,5 @@ Delegation is optional. A conformant ADP project/harness may execute entirely wi
 Conformance is behavioral, not cosmetic.
 
 **Helper-safe (conditional):** when Helpers are selected, the project adopts only approved compatible guidance, preserves authoritative Core rules and authorization, routes relevant installed files without loading all of them, and preserves durable records on update/removal. Core-only projects are fully conformant without .helpers/. Structural validation does not establish behavioral compliance.
+
+**Helper lifecycle (when requested):** distinguish read-only inventory/check/audit/recommendation from explicit scoped adoption changes. Verify selected files/routes and provenance or report uncertainty; preserve local customizations, project records and outstanding gates; do not confuse guidance adoption with companion installation or actual runtime activation.

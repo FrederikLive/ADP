@@ -24,3 +24,29 @@ Evidence: [sanitized first pilot case study](../RESEARCH/2026-12-14-HELPER-BOOTS
 | O01 | Context diagnostics opportunity | Companion Observatory work scoped separately; read-only size/route evidence, no required project metadata |
 
 CI checks structural anchors and section targets; actual agent behavior, safe preservation and token impact still require pilot tests. No automatic migration of consuming projects, no merge/tag/release.
+
+## Helper Actions follow-up — 2026-12-14
+
+Baseline be2f81e649b838a869f2f45530500a84d8abecf0. Source: owner-approved review of COMMANDS.md and first-pilot evidence. No new command parser, mandatory registry, runtime dependency or release.
+
+| ID | Contract slice | Acceptance |
+|---|---|---|
+| H09 | Quick-start integration | Helper management visible in ADP Actions and README |
+| H10 | Natural-language semantics | 15 distinct request examples, unique identity/aliases, read-only vs mutation explicit |
+| H11 | Lifecycle/health | independent states, offline/unknown, compatible pins/local provenance, safe install/update/reinstall/removal and preservation |
+| H12 | Progressive routing | full/compact and generated router pointer; no automatic reads or background polling |
+| H13 | Structural validation | regression checks on Actions, safety boundaries, catalogue links and router consistency |
+| H14 | Actual lifecycle pilot | run independent greenfield/successor sessions; use scenarios below; not proven by structural CI |
+| H15 | Observatory | copyable human-to-agent requests and read-only inventory, no dashboard writes or implied execution |
+
+### Behavioral pilot scenarios
+1. Core-only project: show installed returns none; available/all never install; explicit install ICP adopts one selected file and route; repeated install unchanged.
+2. Install DWL; verify independent routes; fresh successor identifies both without rereading irrelevant bodies; use ICP does not run unrelated workflow.
+3. Audit valid routes, then missing file, unregistered file, duplicate/stale route, unknown Core, incompatible range, modified local copy and offline source; verify states are independent and no changes occur.
+4. Check updates vs update ICP; same version different content is not automatically newer; update all skips unsafe items without expanding scope.
+5. Reinstall recorded revision (or expressly selected compatible pin), preserving edits; ambiguous name or provenance leaves affected item unchanged.
+6. Remove ICP; captured ideas and other records remain; remove DWL with open review gates; gates and handoffs remain. Remove Observatory guidance, not companion program. Verify actual diff and no automatic push.
+7. Create a local Helper with unique ID and local provenance; report locally modified guidance honestly and never claim official byte match.
+8. Test full and compact distributions, alternative agents/harnesses, offline and limited access. Record actual read paths, tokens only if measured, commands/results and unsupported capabilities. No fabricated real-agent evidence.
+
+Results go in existing project research or contract evidence; no mandatory new target records.
