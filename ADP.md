@@ -79,16 +79,16 @@ For examples of other human-to-agent requests—project status, verification, ha
 
 Helpers are optional Markdown guidance, not executable plugins, permissions or prerequisites. **Core-only conformance is valid.** All applicable Core obligations remain binding, including external-analysis reconciliation, security, delegation, verification and continuity.
 
-During interactive bootstrap, after understanding the target project and before scaffolding, the agent MUST offer Helpers once: recommend a short relevant selection, offer the featured choices below, the [complete Helper catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or **no Helpers**. Honor explicit prior selection or Core-only without asking again. Noninteractive bootstrap defaults to Core-only unless explicitly configured; existing projects retain their adopted Helpers. If unavailable, report the limitation and continue safe independent Core work. Do not fetch every Helper body to present the menu.
+During interactive bootstrap, after understanding the target project and before scaffolding, the agent MUST conduct one Helper selection flow: recommend a short relevant selection, offer the featured choices below, the [complete Helper catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or **no Helpers**. Catalogue browsing, recommendations, clarification and a final selection may span several turns within that flow. Once the user decides, do not reopen selection unless requested. Honor explicit prior selection or Core-only without asking again. Noninteractive bootstrap defaults to Core-only unless explicitly configured; existing projects retain their adopted Helpers. If unavailable, report the limitation and continue safe independent Core work. Do not fetch every Helper body to present the menu.
 
 - [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
 - [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
 - [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
 - [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
 
-**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
+**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Featured and catalogue URLs on `main` are discovery only. Resolve the approved full commit SHA (or a vetted release resolved to its commit), retrieve the selected file at that exact revision, and compare the installed bytes with that source. If provenance or availability cannot be established, leave it uninstalled and report the limitation. Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
 
-**Routing:** in target AGENTS.md list only installed Helpers: local path, ID/version, read-when condition and exact approved source revision or explicit local provenance. Metadata owns identity/version; router is derived. Read only relevant installed guidance; on-demand requires explicit user request, applicable requires a matching authorized task. Never load all Helpers at startup. Core and higher authority win conflicts. Missing optional guidance is not nonconformance.
+**Routing:** in target AGENTS.md list only installed Helpers: local path, ID/version, read-when condition and exact approved source revision or explicit local provenance. Metadata owns identity/version; router is derived. Read only relevant installed guidance; on-demand requires explicit user request, applicable requires a matching authorized task. Never load all Helpers at startup. Core and higher authority win conflicts. Preserve established project-specific role, tooling, ownership and review procedures within applicable Core and higher authority. Reconcile overlapping guidance instead of regenerating a working implementation or duplicating rules in AGENTS.md; Helper adoption does not change model assignments, runtime permissions or review gates. Missing optional guidance is not nonconformance.
 
 **Lifecycle:** discovery/recommendation/update checks are read-only; install/update/remove only authorized files and router entries. Use compatible pinned revisions; review local edits, never silently overwrite. Removal preserves project records, evidence and outstanding gates. No routine polling, automatic updates, mandatory manifest, dependencies, daemon or activation logs. See catalogue for format and management guidance only when needed.
 
@@ -107,6 +107,25 @@ ADP is self-contained, but agents should spend context on operative requirements
 3. Do not infer that a section is irrelevant merely because it is long or appears specialized. Read enough to establish applicability, then follow every applicable requirement.
 4. During bootstrap, read all applicable normative material and inspect relevant templates before generating artifacts. During routine work after bootstrap, start with root and nearest applicable `AGENTS.md`, the active Contract and continuity state, then retrieve only the relevant `ADP.md` sections. Re-read broader material when the task changes scope or reveals a new risk.
 5. A concise root `AGENTS.md` is the operational router, not permission to weaken or contradict ADP. Resolve conflicts using the instruction-precedence rules.
+
+### Applicability map (retrieval aid, not an exemption)
+
+Use these section pointers after inspecting/classifying the task. This map supplements REQUIRED reading; read every applicable normative rule, including unique rules near templates, and treat uncertain applicability as applicable.
+
+| Concern | Full ADP sections / named protocols |
+|---|---|
+| New / existing bootstrap | §§0–8, 9–12, 49–52, 81–82, 84; inspect relevant templates and all applicable concerns |
+| Resume / work / verification | Work Decomposition, Continuity, Automatic Continuation, Checkpoint Commit; §§40–48 |
+| Authorization / files / Git | Autonomy and Continuity Model; Checkpoint Commit; §§13–15, 27, 68–74 |
+| Delegation / model routing | Delegated and Concurrent Execution; Capability-aware Assignment and Failover |
+| External report / audit | External Analysis Intake & Reconciliation |
+| Commands / tooling / CI | §§16–25, 28, 62–65, 67, 70–71, 79 |
+| Architecture / product / performance | §§29–30, 35–39, 66, 75–77 |
+| UI / accessibility / API / data | §§31–34, 78; §27 where security/privacy applies |
+| Deployment / migration / release | §§20, 26–28, 34, 67–71, 80 |
+| Helpers / maintenance | §0 Optional ADP Helpers; existing-project migration §§50–51 |
+
+During an existing-project migration, identify current canonical owners, active gates and project-specific rules first. Do not fetch unrelated template bodies or optional Helper bodies merely to classify applicability.
 
 If the repository already contains code, the agent MUST treat it as an **existing-repository migration/adaptation task**, not as permission to overwrite it.
 
@@ -2006,7 +2025,7 @@ Keep it short.
 
 Do not append an endless chronological progress diary.
 
-Git history, issues, pull requests, releases, and ADRs preserve history better.
+Git history, issues, pull requests, releases, and ADRs preserve history better. Apply Section 38's preservation and current-state rules before consolidating.
 
 ---
 
@@ -2030,7 +2049,7 @@ It answers:
 
 Rewrite it at meaningful soft checkpoints.
 
-Do not append an endless history.
+Do not append an endless history. Apply Section 38's preservation rules; retain the exact resume state and all unresolved gates.
 
 ---
 
@@ -2993,6 +3012,8 @@ CLAUDE.md       = tiny adapter to AGENTS.md
 
 Update it at meaningful milestones, not after every command.
 
+Current-state documents (especially STATUS and CONTINUITY) MUST replace superseded operational narration at meaningful checkpoints, not accumulate a chronological diary. Keep current blockers, unresolved decisions, unlanded work, exact verification scope/revision and recovery facts visible. Before removing historical text, identify unique facts and preserve them in the appropriate existing durable owner (Contract/evidence, ADR, issue or recoverable Git revision); verify references and recovery. Git history suffices only when the material is actually recoverable there and remains discoverable when needed. Never discard unknown, uncommitted, sensitive or unresolved material to meet a size target. If safe consolidation is outside current authority or uncertain, route the current section explicitly, preserve the remainder and record the targeted follow-up. No arbitrary line/token limit, mandatory archive, second status file or routine whole-repository audit.
+
 A good `STATUS.md` lets a new human or agent answer in under a minute:
 
 - what phase are we in?
@@ -3269,7 +3290,7 @@ Use approximately this sequence:
 1. inspect workspace
 2. parse user product description
 3. identify critical unanswered questions
-4. ask only if necessary
+4. conduct Helper selection flow under §0; ask other questions only if necessary
 5. choose stack
 6. establish PRODUCT.md
 7. establish architecture
@@ -3307,7 +3328,7 @@ If files/code already exist:
 3. run existing setup/tests if practical
 4. locate existing agent/rule files
 5. identify documentation conflicts
-6. preserve existing stack and command surface
+6. preserve existing stack and command surface; conduct Helper selection flow under §0
 7. add missing control documents incrementally
 8. consolidate duplicate rules
 9. create/refresh AGENTS.md
@@ -3435,7 +3456,7 @@ Delegation does not expand the Authorization Envelope or create routine user
 approval gates.
 
 ## Installed ADP Helpers (only if selected)
-List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority. Do not install software or poll for updates merely because a Helper exists.
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists.
 
 ## Cold-start / resume
 
@@ -4040,7 +4061,7 @@ If you are an AI coding agent reading this file because a user asked you to boot
 3. Determine whether the repository is greenfield or existing.
 4. Parse the user's project description into product requirements.
 5. Identify only consequential unanswered questions.
-6. Offer Helpers once under the Optional ADP Helpers rules (honor prior selection, Core-only and noninteractive defaults); otherwise ask only if a consequential ambiguity cannot safely be resolved.
+6. Conduct one Helper selection flow under the Optional ADP Helpers rules (honor prior selection, Core-only and noninteractive defaults); otherwise ask only if a consequential ambiguity cannot safely be resolved.
 7. Preserve existing stack/conventions when this is an existing repository.
 8. For greenfield work, choose a mature appropriate stack.
 9. Create the minimum sufficient repository structure.

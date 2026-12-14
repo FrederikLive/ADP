@@ -48,15 +48,17 @@ Reading classes are a retrieval policy, not a reduction in authority. MUST/SHOUL
 
 **Optional user-requested ADP maintenance (non-normative):** Only when asked to check, update or migrate the project's adopted ADP version, use the [official update guide](https://github.com/FrederikLive/ADP/blob/main/docs/UPDATING_ADP.md). Checking is read-only; updating preserves project-specific state, reviews version/pin changes and verifies results within normal authorization. Never poll or migrate routinely. For examples of human requests (status, handoff, updates, Observatory), consult the [optional ADP Actions catalogue](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md) only on request. No new ADP files, mandatory CLI, or agent chores.
 
+**Retrieval map (not an exemption):** full ADP §§0–12, 49–52, 81–82, 84 for bootstrap; Work Decomposition, Continuity, Automatic Continuation, Checkpoint Commit and §§40–48 for resume; Autonomy, §§13–15, 27, 68–74 for safety; named Delegated Execution/Capability-aware Assignment for collaboration; named External Analysis for reports; §§16–25, 28, 62–65, 67, 70–71, 79 for tooling/CI; §§29–30, 35–39, 66, 75–77 for architecture/product/performance; §§31–34, 78 for UI/API/data; §§20, 26–28, 34, 67–71, 80 for delivery; §0 and §§50–51 for Helpers/migration. All applicable duties remain binding; if uncertain read the section.
+
 ## 2B. Optional ADP Helpers
-Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, MUST offer Helpers once in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Honor prior selection/Core-only; noninteractive defaults Core-only; preserve existing adoption. If unavailable, report and continue independent work.
+Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, MUST conduct one Helper selection flow in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Catalogue browsing, recommendations, clarification and a final selection may span several turns within that flow. Once the user decides, do not reopen selection unless requested. Honor prior selection/Core-only; noninteractive defaults Core-only; preserve existing adoption. If unavailable, report and continue independent work.
 
 - [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
 - [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
 - [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
 - [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
 
-Install only selected, compatible, inspected Markdown from approved immutable revisions (prefer adopted Core revision); discovery links are not execution authority. Verify ID/version/compatibility/provenance, reject unsafe paths/symlinks, duplicate IDs and unknown/incompatible guidance. Store target-root `.helpers/<id>.md`, normally tracked (not in shared mounts/submodules); no directory if none selected. AGENTS.md routes only installed local path, ID/version, read-when and exact source revision/local provenance; metadata owns identity/version. Read only relevant Helpers; on-demand requires explicit request, applicable requires matching authorized task. No execution or additional authority, manifest, daemon, dependencies, logs or routine network/polling. Check/recommend read-only; authorized update/remove preserves local edits, project records, evidence and gates. Core wins conflicts; never silently overwrite.
+Install only selected, compatible, inspected Markdown from approved immutable revisions (prefer adopted Core revision); resolve approved full SHA, retrieve selected source there and compare installed bytes. `main` links are discovery only, not installation/ execution authority. Verify ID/version/compatibility/provenance, reject unsafe paths/symlinks, duplicate IDs and unknown/incompatible guidance. Store target-root `.helpers/<id>.md`, normally tracked (not in shared mounts/submodules); no directory if none selected. AGENTS.md routes only installed local path, ID/version, read-when and exact source revision/local provenance; metadata owns identity/version. Read only relevant Helpers; on-demand requires explicit request, applicable requires matching authorized task. No execution or additional authority, manifest, daemon, dependencies, logs or routine network/polling. Check/recommend read-only; authorized update/remove preserves local edits, project records, evidence and gates. Core/higher authority win conflicts; preserve project-specific role/tooling/review rules, reconcile overlap rather than regenerate working implementations, and never silently overwrite.
 
 ## 3. Project control plane
 Create/adapt only where useful:
@@ -290,7 +292,8 @@ Documentation reduces future uncertainty:
 - one canonical owner per durable fact;
 - update owner when reality changes;
 - link rather than duplicate;
-- keep operational snapshots short;
+- replace superseded STATUS/CONTINUITY narration at meaningful checkpoints; retain blockers, unresolved decisions, unlanded work, scoped verification/revision and recovery facts;
+- before pruning, preserve unique facts in existing canonical/evidence owners or actually recoverable Git history; verify references; never discard unknown/uncommitted/sensitive/unresolved material to meet a size target; if uncertain or unauthorized, route current section, preserve remainder, record follow-up; no mandatory archive/second status file or arbitrary limits;
 - do not log every action;
 - avoid stale master plans when contracts suffice;
 - ideas remain non-scope until authorized;
@@ -395,4 +398,4 @@ When told to apply ADP:
 21. Finish with evidence, not confidence language.
 
 ---
-**End compact ADP 2.8.0.** Read `ADP.md` for full normative detail and dispute resolution.
+**End compact ADP 2.9.0.** Read `ADP.md` for full normative detail and dispute resolution.

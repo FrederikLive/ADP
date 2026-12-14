@@ -55,3 +55,5 @@ When `ADP.md` changes normatively:
 5. compare compact/full size and review the compact diff for semantic loss.
 
 Do not regenerate the compact file with lossy automatic summarization without review.
+
+The compact retrieval map is a pointer, not a waiver of full applicable rules. Preserve the multi-turn Helper selection flow, immutable byte verification, project-specific precedence and safe snapshot consolidation when compressing.

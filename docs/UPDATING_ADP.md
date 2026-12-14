@@ -125,3 +125,5 @@ Newer ADP copies may include a short conditional pointer to this page. Keep this
 
 ## Existing Helpers during a Core update
 Keep existing .helpers/ and their AGENTS.md routes; check declared compatibility with the proposed Core revision. Do not install, update or remove Helpers merely because Core changes. Report incompatibility, preserve local customizations, and reconcile separately authorized Helper updates following [Helper usage](HELPERS.md). No forced migration or routine polling.
+
+During migration, apply the Core applicability map and preserve existing role/runtime/review procedures. If operational documents contain long historical diaries, reconcile current state and unique evidence under Section 38; do not discard history, unresolved gates or unknown/uncommitted material. Keep cleanup scoped; route current sections and defer uncertain consolidation.
