@@ -10,6 +10,17 @@
 - Added an optional, user-triggered Observatory Agent Skill discovery hint in the portable/compact ADP descriptions and generated AGENTS.md template. Full launch and installation logic stays in the Observatory repository; no normative requirement or new project file was added.
 - Added an optional, non-normative ADP-Observatory human usage guide and linked it from the README and ADP usage documentation. The tool is not a required part of ADP, and proposed launch commands are explicitly marked as not yet released.
 
+## [2.9.0] - 2026-12-14
+### Added
+- Optional Markdown Helpers: one-time interactive selection, Core-only/noninteractive/offline fallback, project-local tracked guidance, AGENTS.md routing, pinned adoption, compatibility and lifecycle safeguards.
+- Initial catalogue: Idea Capture, Director–Worker Loop (manual workflow), External Analysis (supplement), Observatory (integration pointer).
+- Dependency-free structural Helper validation and negative metadata fixtures.
+### Changed
+- Compressed verbose portable document template examples while retaining fields and unique instructions; moved explanatory history/research rationale out of the main reading path.
+- Synchronized compact protocol, generated routers, guides, Actions, examples, Wiki and candidate version metadata.
+### Compatibility
+- Existing applicable normative obligations remain in Core; no executable runtime, installer, mandatory manifest, automatic Helper installation or Observatory dependency. Candidate version/date subject to maintainer acceptance; no tag or published release created by this change.
+
 ## [2.8.0] - 2026-10-23
 ### Added
 - Conditional capability-aware agent/model selection, explicit human-director vs. lead/worker role authority, resource policy, and cross-model failover requirements.

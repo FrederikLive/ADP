@@ -122,3 +122,6 @@ Existing projects using old copies of `ADP.md` or `AGENTS.md` do **not** automat
 Newer ADP copies may include a short conditional pointer to this page. Keep this page's location stable; if it must move, retain a linking stub. A discovery link on `main` is not itself release authorization and does not supersede the project's adopted normative protocol.
 
 **Non-goals:** no background polling, forced auto-update, mandatory update manifest, version-check service, new core protocol, recurring maintenance checkpoint, or new requirement to inspect the network during development.
+
+## Existing Helpers during a Core update
+Keep existing .helpers/ and their AGENTS.md routes; check declared compatibility with the proposed Core revision. Do not install, update or remove Helpers merely because Core changes. Report incompatibility, preserve local customizations, and reconcile separately authorized Helper updates following [Helper usage](HELPERS.md). No forced migration or routine polling.

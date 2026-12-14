@@ -90,3 +90,19 @@ These are ordinary requests that ADP's existing work, verification and external-
 ## Scope of this catalogue
 
 The core ADP specification, existing source-of-truth rules, project authorization and verification requirements remain unchanged. Keep this canonical catalogue at `docs/COMMANDS.md` for existing links, even though its human-facing title is **ADP Actions**. Expand examples only when repeated usage demonstrates value; do not replicate action descriptions in the compact protocol, agent routers or continuity files. If a repeated action later needs specialized tooling, keep the executable implementation in the appropriate optional project or skill and link to it only on demand.
+
+## Optional ADP Helper requests
+
+See [Helper usage](HELPERS.md) and [official catalogue](../helpers/README.md). These are human-to-agent intentions, not shell commands.
+
+| Request | Default behavior |
+|---|---|
+| Show ADP Helpers / Browse all Helpers | Read-only catalogue discovery |
+| Show installed Helpers | Inspect local .helpers/ and AGENTS.md |
+| Recommend Helpers | Read-only project fit assessment |
+| Install a Helper | Adopt selected compatible pinned Markdown and route; no executable installation |
+| Use a Helper | Read installed guidance for this authorized task |
+| Check Helper updates | Read-only comparison; no polling |
+| Update Helpers | Authorized compatible update preserving local edits |
+| Remove a Helper | Remove selected guidance and route; retain generated project records and gates |
+| Create a custom Helper | Scoped local guidance; no extra authority or upstream publication |

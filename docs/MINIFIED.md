@@ -1,6 +1,6 @@
 # Minified ADP Distribution
 
-`ADP.min.md` is a **semantically compressed distribution** of ADP 2.8.0 for coding-agent contexts where token/context cost matters.
+`ADP.min.md` is a **semantically compressed distribution** of ADP 2.9.0 for coding-agent contexts where token/context cost matters.
 
 ## Why semantic compression
 
@@ -40,7 +40,8 @@ The compact distribution must preserve at minimum:
 - CI/executable enforcement;
 - cross-agent portability;
 - bootstrap/development loops;
-- definition of done and handoff.
+- definition of done and handoff;
+- optional Helper selection, Core-only fallback, pinned adoption, progressive routing, authority and lifecycle safeguards.
 
 Repository validation checks semantic anchors and a compact/full size ceiling. Human review remains necessary after normative changes.
 

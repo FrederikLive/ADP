@@ -2,7 +2,7 @@
 
 [![Validate](https://github.com/FrederikLive/ADP/actions/workflows/validate.yml/badge.svg)](https://github.com/FrederikLive/ADP/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Protocol Version](https://img.shields.io/badge/ADP-2.8.0-blue.svg)](VERSION)
+[![Protocol Version](https://img.shields.io/badge/ADP-2.9.0-blue.svg)](VERSION)
 
 **ADP (Agent Development Protocol)** is a vendor-neutral protocol for structuring software projects so capable AI coding agents can bootstrap, understand, build, test, verify, continue, recover, and hand work to another agent with minimal unnecessary human intervention.
 
@@ -87,6 +87,10 @@ https://github.com/FrederikLive/ADP
 and instruct it to read `AGENTS.md` followed by `ADP.md`.
 
 See [`docs/USING_ADP.md`](docs/USING_ADP.md) for detailed integration patterns.
+
+### Optional ADP Helpers
+
+During interactive bootstrap, your agent offers a short project-relevant selection of portable Markdown Helpers. Choose recommended, individual, browse the complete catalogue or Core-only. Selected guidance is copied to the target root's `.helpers/` and routed through AGENTS.md; irrelevant Helpers are not loaded. No installer, runtime plugin or Observatory dependency is required. Browse the [official Helper catalogue](helpers/README.md) and [Helper usage guide](docs/HELPERS.md).
 
 ### Updating ADP in an existing project
 
