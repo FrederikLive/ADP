@@ -5,6 +5,9 @@
 ## Project
 <project purpose>
 
+## Adopted ADP
+Record the actual adopted ADP version, source, approved immutable revision and access method/path; identify unknown/local provenance. Retrieve full applicable requirements from this adopted source when needed.
+
 ## Repository map
 - `docs/PRODUCT.md`
 - `docs/ARCHITECTURE.md`

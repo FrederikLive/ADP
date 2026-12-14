@@ -86,7 +86,7 @@ https://github.com/FrederikLive/ADP
 
 and instruct it to read `AGENTS.md` followed by `ADP.md`.
 
-See [`docs/USING_ADP.md`](docs/USING_ADP.md) for detailed integration patterns.
+Local full or compact copies, pinned submodules, attached/mounted sources and pinned remote references are supported. Record the adopted revision/access method in AGENTS.md; compact/remote modes still need access to applicable full guidance. Do not copy both just for completeness. See [`docs/USING_ADP.md`](docs/USING_ADP.md) for detailed integration patterns.
 
 ### Optional ADP Helpers
 

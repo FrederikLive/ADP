@@ -8,6 +8,8 @@ One UTF-8 Markdown file named <id>.md, bounded data-only header between literal 
 ## Adoption and routing
 Use target-root .helpers/<id>.md for copied, compact, mounted or submodule ADP; normally track in Git under existing authority. No folder if none selected. Catalogue and featured main URLs are discovery only. Resolve the approved release/commit to an immutable full SHA; fetch the selected file at that revision and compare installed bytes. If source or compatibility cannot be established, report and leave uninstalled. Declared URL is not authenticity. Reject duplicate IDs, unsafe paths/symlinks, mismatched versions; preserve edits. Record exact approved source commit/path or explicit local provenance in derived AGENTS.md route. Digest optional; equality does not prove authenticity.
 
+Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.md`, `.helpers/<id>.md`) against unintended formatter, linter auto-fix, editor save-hook, Git line-ending and clean/smudge transformations. Use scoped exclusions/attributes or other ecosystem-native controls where applicable; keep files normally tracked, preserve project-wide settings and intentional local edits. Reverify against the approved immutable source after relevant transformations, including staging/checkout when applicable. Report drift/unknown provenance honestly; do not silently restore or overwrite.
+
 Example (illustrative):
 ```text
 ## Installed ADP Helpers
