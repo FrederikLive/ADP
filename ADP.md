@@ -54,7 +54,7 @@ We are building: <describe the project, product, users, constraints, and desired
 Apply ADP.md's reading policy before making changes: read all REQUIRED material, the applicability guidance for CONDITIONAL material, and each conditional section that applies. Treat the applicable normative requirements as controlling.
 
 Bootstrap the project appropriately for what I described. Make reasonable,
-reversible technical decisions yourself. Offer optional Helpers once as specified below. Ask only when ambiguity would create
+reversible technical decisions yourself. Conduct the Helper selection flow as specified below. Ask only when ambiguity would create
 meaningful product, security, cost, architecture, legal, or destructive risk.
 
 Set up the repository, source structure, documentation, agent instructions,

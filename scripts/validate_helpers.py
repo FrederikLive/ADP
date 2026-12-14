@@ -87,6 +87,29 @@ def main():
     assert featured_sets[0] == featured_sets[1], "featured lists differ"
     for path in ("ADP.md", "templates/AGENTS.md.template"):
         assert "## Installed ADP Helpers (only if selected)" in (ROOT / path).read_text()
+    # Pilot regressions: these are structural guards, not behavioral tests.
+    full = (ROOT / "ADP.md").read_text()
+    mini = (ROOT / "ADP.min.md").read_text()
+    guide = (ROOT / "docs/HELPERS.md").read_text()
+    for path, body in (("ADP.md", full), ("ADP.min.md", mini), ("HELPERS.md", guide)):
+        lower = body.lower()
+        for term in ("selection flow", "catalogue browsing", "final", "immutable", "full", "sha", "bytes", "project-specific"):
+            assert term in lower, f"{path}: missing pilot safeguard {term}"
+    for path, body in (("ADP.md", full), ("ADP.min.md", mini)):
+        lower = body.lower()
+        for term in ("unlanded work", "unique facts", "uncommitted", "unresolved", "no mandatory archive", "retrieval"):
+            assert term in lower, f"{path}: missing snapshot safeguard {term}"
+    assert f"**End compact ADP {core}.**" in mini, "stale compact version footer"
+    # Check every numbered section/range referenced by the full applicability map exists.
+    mapping = full.split("### Applicability map (retrieval aid, not an exemption)", 1)[1].split("During an existing-project migration", 1)[0]
+    sections = {int(n) for n in re.findall(r"^# (\d+)\. ", full, re.M)}
+    for group in re.findall(r"§{1,2}([\d–, ]+)", mapping):
+        for start, end in re.findall(r"(\d+)(?:–(\d+))?", group):
+            assert all(i in sections for i in range(int(start), int(end or start) + 1)), "invalid applicability section target"
+    for path in ("templates/STATUS.md.template", "templates/CONTINUITY.md.template"):
+        assert "ADP §38" in (ROOT / path).read_text(), f"{path}: missing preservation pointer"
+    assert "project-specific procedures" in (ROOT / "templates/AGENTS.md.template").read_text()
+    print("VERIFIED: first-pilot selection, pinning, routing, applicability, snapshot and footer anchors (structural only)")
     example = files[0].read_text()
     stem = files[0].stem
     reject(example, "wrong-id", core)

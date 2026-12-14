@@ -16,6 +16,7 @@ if "Reading and conformance policy" not in adp: errors.append("ADP.md reading po
 if "EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL" not in adp: errors.append("ADP.md external-analysis protocol missing")
 mini=(ROOT/"ADP.min.md").read_text()
 if f"version:** {v}" not in mini: errors.append("ADP.min.md version mismatch")
+if f"**End compact ADP {v}.**" not in mini: errors.append("ADP.min.md footer version mismatch")
 if "Reading and conformance policy" not in mini: errors.append("ADP.min.md reading policy missing")
 if "External analysis intake and reconciliation" not in mini: errors.append("ADP.min.md external-analysis protocol missing")
 if "Intake file identification, naming, and storage" not in adp: errors.append("ADP.md external-analysis naming policy missing")

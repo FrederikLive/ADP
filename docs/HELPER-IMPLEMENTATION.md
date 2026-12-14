@@ -8,7 +8,7 @@ Baseline: 226e8010b892efcaa1d3be8922210fb1af0952c7. Research: https://github.com
 - H4: structural validator and negative fixtures; existing validation and CI; exact tree/diff review. Behavioral pilot matrix: greenfield selection, no Helpers, prior selection, existing customizations, offline, cold successor, malicious metadata, remove preserving evidence, compact/full and manual DWL review. Real Qwen/Gemma/cloud benchmarks deferred; static checks do not prove compliance.
 - H5: after review, broader clause-level reduction audit, evidence-driven optional extraction and compatibility review; separate scratch PR #11, release backlog and Observatory read-only adapters. No merge/tag or release implied.
 
-## Qylinq pilot follow-up — 2026-12-14
+## First existing-project pilot follow-up — 2026-12-14
 Evidence: [sanitized first pilot case study](../RESEARCH/2026-12-14-HELPER-BOOTSTRAP-PILOT.md). Candidate tested: d93ce5cfbbd3946a57071a354296f1c362f7ad7b. This is a follow-up within the unreleased 2.9 candidate, not a separate release or a claim that real-agent conformance is proven.
 
 | ID | Evidence / issue | Implementation / acceptance |

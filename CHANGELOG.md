@@ -18,7 +18,7 @@
 ### Changed
 - Compressed verbose portable document template examples while retaining fields and unique instructions; moved explanatory history/research rationale out of the main reading path.
 - Synchronized compact protocol, generated routers, guides, Actions, examples, Wiki and candidate version metadata.
-- Qylinq pilot follow-up: clarify multi-turn selection and immutable source adoption, add a Core applicability map, preserve project-specific procedures and strengthen safe current-state document consolidation; correct stale compact version footer.
+- First existing-project pilot follow-up: clarify multi-turn selection and immutable source adoption, add a Core applicability map, preserve project-specific procedures and strengthen safe current-state document consolidation; correct stale compact version footer.
 ### Compatibility
 - Existing applicable normative obligations remain in Core; no executable runtime, installer, mandatory manifest, automatic Helper installation or Observatory dependency. Candidate version/date subject to maintainer acceptance; no tag or published release created by this change.
 

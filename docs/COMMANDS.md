@@ -106,3 +106,5 @@ See [Helper usage](HELPERS.md) and [official catalogue](../helpers/README.md). T
 | Update Helpers | Authorized compatible update preserving local edits |
 | Remove a Helper | Remove selected guidance and route; retain generated project records and gates |
 | Create a custom Helper | Scoped local guidance; no extra authority or upstream publication |
+
+Helper onboarding may span catalogue browsing and a final choice in one selection flow. Discovery links are not installation pins; resolve the approved immutable revision and compare adopted bytes. For documentation consistency checks, report oversized historical snapshots as candidates for evidence-preserving consolidation, not automatic deletion. See ADP §38.
