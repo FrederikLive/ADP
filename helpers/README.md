@@ -10,3 +10,5 @@ Optional Markdown guidance; Core-only is valid. [Usage and format](../docs/HELPE
 | [ADP Observatory](observatory.md) | observatory | integration | 1.0.0 | on-demand | Request read-only visualization with an approved installation. |
 
 These are guidance, not software installs. No popularity claim. Add only demonstrated useful Helpers. Future community sources require separate trust review.
+
+For project-local discovery, inspection, installation, removal, update or audit, see [Helper Actions](../docs/COMMANDS.md#optional-adp-helper-management--on-demand). The catalogue is discovery only; use approved immutable source revisions for adoption.

@@ -92,6 +92,8 @@ During interactive bootstrap, after understanding the target project and before 
 
 **Lifecycle:** discovery/recommendation/update checks are read-only; install/update/remove only authorized files and router entries. Use compatible pinned revisions; review local edits, never silently overwrite. Removal preserves project records, evidence and outstanding gates. No routine polling, automatic updates, mandatory manifest, dependencies, daemon or activation logs. See catalogue for format and management guidance only when needed.
 
+For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), show/check/audit/recommend are read-only. Explicit install/update/reinstall/remove changes only selected guidance and matching routes, with compatible verified source or explicit local provenance, preserving local edits, records and gates. Resolve ambiguous identities safely, verify results and report unknowns; use does not imply adoption or companion installation. Consult [HELPERS.md](https://github.com/FrederikLive/ADP/blob/main/docs/HELPERS.md) only for relevant lifecycle detail.
+
 ## Reading and conformance policy
 
 ADP is self-contained, but agents should spend context on operative requirements rather than rereading every explanatory passage or unrelated template on every task. Use these classes:
@@ -3456,7 +3458,7 @@ Delegation does not expand the Authorization Envelope or create routine user
 approval gates.
 
 ## Installed ADP Helpers (only if selected)
-List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists.
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Read only relevant guidance; on-demand requires explicit user request. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists. For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), inspect or audit read-only; explicit scoped lifecycle changes preserve records and companion software.
 
 ## Cold-start / resume
 

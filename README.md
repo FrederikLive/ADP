@@ -90,7 +90,7 @@ See [`docs/USING_ADP.md`](docs/USING_ADP.md) for detailed integration patterns.
 
 ### Optional ADP Helpers
 
-During interactive bootstrap, your agent conducts one project-relevant selection flow for portable Markdown Helpers (catalogue browsing and the final choice may span turns). Choose recommended, individual, browse the complete catalogue or Core-only. Selected guidance is copied to the target root's `.helpers/` and routed through AGENTS.md; irrelevant Helpers are not loaded. No installer, runtime plugin or Observatory dependency is required. Browse the [official Helper catalogue](helpers/README.md) and [Helper usage guide](docs/HELPERS.md).
+During interactive bootstrap, your agent conducts one project-relevant selection flow for portable Markdown Helpers (catalogue browsing and the final choice may span turns). Choose recommended, individual, browse the complete catalogue or Core-only. Selected guidance is copied to the target root's `.helpers/` and routed through AGENTS.md; irrelevant Helpers are not loaded. No installer, runtime plugin or Observatory dependency is required. Browse the [official Helper catalogue](helpers/README.md) and [Helper usage guide](docs/HELPERS.md). After bootstrap, ask "Show installed Helpers", "Show available Helpers", "Audit installed Helpers" or "Uninstall ICP" through [ADP Actions](docs/COMMANDS.md#optional-adp-helper-management--on-demand).
 
 ### Updating ADP in an existing project
 
