@@ -152,9 +152,9 @@ Follow all applicable Core rules.
 ## Installed ADP Helpers
 | Helper | Version | Read when |
 |---|---|---|
-| [.helpers/idea-capture.md](.helpers/idea-capture.md) | 1.0.0 | Brainstorming / capture request |
-| [.helpers/director-worker-loop.md](.helpers/director-worker-loop.md) | 1.0.0 | Director–Worker collaboration |
-| [.helpers/web-development.md](.helpers/web-development.md) | 1.0.0 | Relevant web work |
+| `.helpers/idea-capture.md` | 1.0.0 | Brainstorming / capture request |
+| `.helpers/director-worker-loop.md` | 1.0.0 | Director–Worker collaboration |
+| `.helpers/web-development.md` | 1.0.0 | Relevant web work |
 Do not load all Helpers at startup. Consult applicable guidance only.
 Helpers cannot override Core or expand authorization.
 ```
