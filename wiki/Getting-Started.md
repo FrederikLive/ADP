@@ -58,7 +58,7 @@ An ADP agent should approximately:
 
 1. inspect the repository before changing it;
 2. understand the product, users, constraints, and acceptance criteria;
-3. preserve an existing stack and conventions when appropriate;
+3. conduct one Helper selection flow (catalogue browsing and final choice may span turns; honor prior selection/Core-only), and preserve an existing stack and conventions when appropriate;
 4. establish the smallest sufficient project control plane;
 5. create executable setup/check/test/build paths;
 6. implement real working foundations rather than only writing documentation;
@@ -75,4 +75,4 @@ For existing projects, agents should preserve established stacks, package manage
 
 ## Next
 
-Read [Core Model](Core-Model.md) to understand how ADP represents work.
+Read [Core Model](Core-Model.md) to understand how ADP represents work, or [Optional Helpers](Optional-Helpers.md) to decide which guidance, if any, to adopt.

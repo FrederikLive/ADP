@@ -12,9 +12,10 @@
 - [Repository Control Plane](Repository-Control-Plane.md)
 - [WORK.json](WORK-json.md)
 - [Conformance & Versioning](Conformance-and-Versioning.md)
+- [Optional Helpers](Optional-Helpers.md)
 - [FAQ](FAQ.md)
 
 ---
 
 **Canonical protocol:** [ADP.md](https://github.com/FrederikLive/ADP/blob/main/ADP.md)  
-**Current version:** 2.8.0
+**Current version:** 2.9.0

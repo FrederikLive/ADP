@@ -79,6 +79,10 @@ Long-running projects should record/pin the ADP version they adopted.
 
 ## Current release
 
+**2.9.0 — 2026-12-14**
+
+Optional Markdown Helpers, bootstrap selection, project-local routing and lifecycle safeguards; all prior applicable Core obligations remain. No Helper is required for conformance.
+
 **2.8.0 — 2026-10-23**
 
 Additions:

@@ -5,6 +5,9 @@
 ## Project
 <project purpose>
 
+## Adopted ADP
+Record the actual adopted ADP version, source, approved immutable revision and access method/path; identify unknown/local provenance. Retrieve full applicable requirements from this adopted source when needed.
+
 ## Repository map
 - `docs/PRODUCT.md`
 - `docs/ARCHITECTURE.md`
@@ -23,6 +26,9 @@
 ## Autonomy
 Default: HIGH. Continue ordinary authorized work. Stop only at hard checkpoints, genuine external blockers, completed objective, or explicit user instruction.
 
+## Installed ADP Helpers (only if selected)
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Activate only relevant installed guidance; on-demand requires explicit user request. Missing guidance: report and offer separate adoption. Read-only Helper Actions create no target/source files, including ignored scratch; never borrow another workspace’s baseline. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists. For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), inspect or audit read-only; explicit scoped lifecycle changes preserve records and companion software.
+
 ## Cold-start / resume
 Read continuity/status/active contract; inspect Git; run a cheap health check; continue the exact next unblocked action.
 
@@ -37,6 +43,9 @@ Do not read these guides, check for updates, or add work records during routine 
 
 ## User-facing transitions
 At meaningful substantial Contract/Milestone boundaries, communicate a concise Transition Brief: completed outcome, verification state, current milestone, material blockers/risks, next recommended phase, why it is next, first action, and execution state (CONTINUE / CHECKPOINT / COMPLETE). For CONTINUE, report and proceed automatically; do not turn the brief into a routine approval request. Persist human-scale direction in STATUS.md and exact resume state in CONTINUITY.md.
+
+## Scratch hygiene (when applicable)
+Place temporary agent probes/logs under ignored `.agent/scratch/<contract-id>/<purpose>/` (or the existing local equivalent), not loose root scratch files. Preserve untracked work, secrets, backups and active agent/runtime state; review an itemized inventory before uncertain cleanup. Follow ADP.md sections 14–15. Avoid broad root ignores and destructive `git clean` operations.
 
 ## Safety
 Never expose secrets or discard unrelated user changes. Ask before destructive shared/production operations, history rewrites, publishing, paid provisioning, credential rotation, or unapproved production deployment.

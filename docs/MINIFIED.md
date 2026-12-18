@@ -1,6 +1,6 @@
 # Minified ADP Distribution
 
-`ADP.min.md` is a **semantically compressed distribution** of ADP 2.8.0 for coding-agent contexts where token/context cost matters.
+`ADP.min.md` is a **semantically compressed distribution** of ADP 2.9.0 for coding-agent contexts where token/context cost matters.
 
 ## Why semantic compression
 
@@ -40,7 +40,8 @@ The compact distribution must preserve at minimum:
 - CI/executable enforcement;
 - cross-agent portability;
 - bootstrap/development loops;
-- definition of done and handoff.
+- definition of done and handoff;
+- optional Helper selection, Core-only fallback, pinned adoption, progressive routing, authority and lifecycle safeguards.
 
 Repository validation checks semantic anchors and a compact/full size ceiling. Human review remains necessary after normative changes.
 
@@ -54,3 +55,8 @@ When `ADP.md` changes normatively:
 5. compare compact/full size and review the compact diff for semantic loss.
 
 Do not regenerate the compact file with lossy automatic summarization without review.
+
+The compact retrieval map is a pointer, not a waiver of full applicable rules. Preserve the multi-turn Helper selection flow, immutable byte verification, project-specific precedence and safe snapshot consolidation when compressing.
+
+## Compact-first experiment (not a default change)
+The compact distribution is a supported entry point, but this experiment does not waive applicable full rules, offline access requirements or proof of behavior. Use the same immutable revision for both distributions and compare matched greenfield and cold-start scenarios. See [greenfield follow-up plan](HELPER-IMPLEMENTATION.md#greenfield-core-efficiency-follow-up--2026-12-14). Regenerate the full section index after edits using `python scripts/validate_greenfield.py --write-index` in the upstream repository only. Preserve actual source/access provenance and scoped transformation protection.

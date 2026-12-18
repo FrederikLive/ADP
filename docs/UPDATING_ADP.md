@@ -122,3 +122,10 @@ Existing projects using old copies of `ADP.md` or `AGENTS.md` do **not** automat
 Newer ADP copies may include a short conditional pointer to this page. Keep this page's location stable; if it must move, retain a linking stub. A discovery link on `main` is not itself release authorization and does not supersede the project's adopted normative protocol.
 
 **Non-goals:** no background polling, forced auto-update, mandatory update manifest, version-check service, new core protocol, recurring maintenance checkpoint, or new requirement to inspect the network during development.
+
+## Existing Helpers during a Core update
+Keep existing .helpers/ and their AGENTS.md routes; check declared compatibility with the proposed Core revision. Do not install, update or remove Helpers merely because Core changes. Report incompatibility, preserve local customizations, and reconcile separately authorized Helper updates following [Helper usage](HELPERS.md). No forced migration or routine polling.
+
+During migration, apply the Core applicability map and preserve existing role/runtime/review procedures. If operational documents contain long historical diaries, reconcile current state and unique evidence under Section 38; do not discard history, unresolved gates or unknown/uncommitted material. Keep cleanup scoped; route current sections and defer uncertain consolidation.
+
+On authorized adoption changes, record actual source/revision, access method/path and version in AGENTS.md. Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.md`, `.helpers/<id>.md`) against unintended formatter, linter auto-fix, editor save-hook, Git line-ending and clean/smudge transformations. Use scoped exclusions/attributes or other ecosystem-native controls where applicable; keep files normally tracked, preserve project-wide settings and intentional local edits. Reverify against the approved immutable source after relevant transformations, including staging/checkout when applicable. Report drift/unknown provenance honestly; do not silently restore or overwrite.
