@@ -13,7 +13,7 @@
 ## [2.9.0] - 2026-12-14
 ### Added
 - Optional Markdown Helpers: one-time interactive selection, Core-only/noninteractive/offline fallback, project-local tracked guidance, AGENTS.md routing, pinned adoption, compatibility and lifecycle safeguards.
-- Initial catalogue: Idea Capture, Director–Worker Loop (manual workflow), External Analysis (supplement), Observatory (integration pointer).
+- Official catalogue: Idea Capture, Director–Worker Loop (manual workflow), External Analysis (supplement), Observatory (integration pointer), and Output Quality.
 - Added Output Quality 1.0.0 as optional workflow guidance for evidence-preserving technical writing, agent communication, and scoped code, test and UI review. Added a research index and design/evaluation report; no Core or runtime changes.
 - Dependency-free structural Helper validation and negative metadata fixtures.
 ### Changed
@@ -22,6 +22,8 @@
 - First existing-project pilot follow-up: clarify multi-turn selection and immutable source adoption, add a Core applicability map, preserve project-specific procedures and strengthen safe current-state document consolidation; correct stale compact version footer.
 - Promote Helper lifecycle management into ADP Actions: installed/available/all, details, recommendation, compatibility/update checks, audit, scoped install/uninstall/update/reinstall/custom/use; clarify local provenance and preserve records and companion applications. Add lifecycle structural checks and pilot scenarios.
 - Greenfield pilot follow-up: one authoritative bootstrap lifecycle, one synchronized continuity template, generated revision-local section index, explicit adoption/access methods and byte-preservation rules; ICP 1.0.1 aligns canonical idea states. Add upstream-only index/template regression checks. Retain all section IDs; compact-first default remains experimental.
+- Integrate the compatible scratch-hygiene proposal (#11): ignored contract-scoped scratch paths, safe worktree inventory/classification, preservation of secrets and untracked work, scoped ignore validation, and guarded cleanup; synchronize full/compact/templates and actual Git-ignore regression.
+- Harden the official catalogue to require exact one-to-one metadata/file rows; add negative catalogue fixtures, explicitly prefer approved pinned discovery during candidate evaluation, feature Output Quality, and align README, roadmap, Wiki source and evaluation plan.
 ### Compatibility
 - Existing applicable normative obligations remain in Core; no executable runtime, installer, mandatory manifest, automatic Helper installation or Observatory dependency. Candidate version/date subject to maintainer acceptance; no tag or published release created by this change.
 

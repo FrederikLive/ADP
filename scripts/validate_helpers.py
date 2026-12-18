@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Structural checks for official ADP Helpers; no network or project execution."""
 import re
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,6 +59,76 @@ def reject(text, stem, core):
         return
     raise AssertionError("invalid Helper accepted")
 
+CATALOGUE_HEADER = "| Helper | ID | Category | Version | Activation | Description |"
+CATALOGUE_SEPARATOR = "|---|---|---|---|---|---|"
+
+
+def catalogue_row(data, filename):
+    # The official catalogue has one literal table; metadata must not alter cells.
+    values = (data["name"], data["id"], data["category"], data["version"],
+              data["activation"], data["description"])
+    if any("|" in value for value in values):
+        raise ValueError("metadata contains a catalogue cell delimiter")
+    return (f"| [{values[0]}]({filename}) | {values[1]} | {values[2]} | "
+            f"{values[3]} | {values[4]} | {values[5]} |")
+
+
+def validate_catalogue(text, expected_rows):
+    """Require a bijection between the official Markdown table and real files."""
+    lines = text.splitlines()
+    header_positions = [i for i, line in enumerate(lines) if line.strip() == CATALOGUE_HEADER]
+    if len(header_positions) != 1:
+        raise ValueError("missing or duplicate official catalogue header")
+    first = header_positions[0]
+    end = first + 1
+    while end < len(lines) and lines[end].strip():
+        end += 1
+    table = [line.strip() for line in lines[first:end]]
+    if table[:2] != [CATALOGUE_HEADER, CATALOGUE_SEPARATOR]:
+        raise ValueError("missing or malformed official catalogue table")
+    # Markdown permits rows without a leading pipe. Check the entire contiguous
+    # table block, not just lines starting with "|"; reject detached pipe rows.
+    if any(line.lstrip().startswith("|") for line in lines[:first] + lines[end:]):
+        raise ValueError("unexpected row outside the official catalogue table")
+    expected = Counter(expected_rows)
+    actual = Counter(table[2:])
+    if any(n != 1 for n in expected.values()) or actual != expected:
+        missing = list((expected - actual).elements())
+        extra = list((actual - expected).elements())
+        raise ValueError(f"catalogue/file mismatch; missing={missing}; unexpected={extra}")
+
+
+def reject_catalogue(text, expected_rows):
+    try:
+        validate_catalogue(text, expected_rows)
+    except ValueError:
+        return
+    raise AssertionError("invalid catalogue accepted")
+
+
+def test_catalogue(text, rows):
+    first, second = rows[0], rows[min(1, len(rows)-1)]
+    phantom = "| [Phantom Helper](idea-capture.md) | phantom-helper | workflow | 1.0.0 | on-demand | Nonexistent helper identity. |"
+    mutations = (
+        text.replace(first, first + "\n" + phantom, 1),
+        text.replace(first, first + "\n" + phantom.lstrip("| "), 1),
+        text + "\n" + phantom + "\n",
+        text.replace(first, "", 1),
+        text.replace(first, first + "\n" + first, 1),
+        text.replace(first, re.sub(r"\]\([^)]*\)", "](phantom.md)", first, count=1), 1),
+        text.replace(first, first.replace(" | " + first.split(" | ")[1] + " | ", " | phantom-id | ", 1), 1),
+        text.replace(first, re.sub(r" \| \d+\.\d+\.\d+ \| ", " | 999.0.0 | ", first, count=1), 1),
+        text.replace(first, first[:-1], 1),
+        text.replace(second, "\n" + second, 1),
+    )
+    for mutated in mutations:
+        assert mutated != text, "ineffective catalogue fixture"
+        reject_catalogue(mutated, rows)
+    # Row order is presentation only, not identity.
+    validate_catalogue(text, list(reversed(rows)))
+    return len(mutations)
+
+
 def main():
     core = (ROOT / "VERSION").read_text().strip()
     folder = ROOT / "helpers"
@@ -66,15 +137,17 @@ def main():
     files = sorted(p for p in folder.glob("*.md") if p.name != "README.md")
     assert files, "empty official catalogue"
     seen = set()
+    expected_rows = []
     for path in files:
         assert path.is_file() and not path.is_symlink()
         body = path.read_text(encoding="utf-8")
         data = parse(body, path.stem, core)
         assert data["id"] not in seen
         seen.add(data["id"])
-        row = f'| [{data["name"]}]({path.name}) | {data["id"]} | {data["category"]} | {data["version"]} | {data["activation"]} | {data["description"]} |'
-        assert catalogue.count(row) == 1, f"catalogue mismatch: {path.name}"
+        expected_rows.append(catalogue_row(data, path.name))
         assert "ADP Core" in body and "Authority and verification" in body
+    validate_catalogue(catalogue, expected_rows)
+    catalogue_cases = test_catalogue(catalogue, expected_rows)
     featured_sets = []
     for path in ("ADP.md", "ADP.min.md"):
         text = (ROOT / path).read_text()
@@ -143,7 +216,7 @@ def main():
     reject(example.replace("activation: on-demand", "activation: always").replace("activation: applicable", "activation: always"), stem, core)
     reject(example.replace('requires_adp: ">=2.9.0 <3.0.0"', 'requires_adp: "*"' ), stem, core)
     reject(example.replace("---\n", "", 1), stem, core)
-    print(f"VERIFIED: {len(seen)} official Helpers; catalogue and Core routes; 12 negative cases (structural only)")
+    print(f"VERIFIED: {len(seen)} official Helpers; catalogue and Core routes; 12 negative metadata cases + {catalogue_cases} negative catalogue cases (structural only)")
 
 if __name__ == "__main__":
     main()

@@ -112,3 +112,14 @@ Freeze **both** arms at `1a65ea570e0470907a1475a90c8eea775d3d94d0`, even if main
 
 ### Initial audit observations (not a completed G07 clause audit)
 Against the frozen source, §10.1/10.2 repeat continuity creation; §4 and §10 repeat required/conditional control-plane lists; §16 repeats adapter policy in §51/§52; §§17–18 overlap §4/§52 but define unique command meanings and ecosystem-specific constraints. Preserve exact triggers (UI, security, delivery, significant ADR, substantial contract/ledger), command semantics including conditional E2E, no task-runner invention and vendor-supported import behavior. Compact §20 and §24 duplicate the bootstrap entry; §24 has duplicate item number 2. Upstream AGENTS currently routes reference users to full reading policy while §2A allows compact bootstrap; test how explicit compact selection behaves. Keep canonical full precedence and omitted applicable duties. Record these candidates for the next clause audit; no further normative text edits before matched evidence. Scope does not include wholesale renumbering.
+
+
+## Release preparation follow-up — 2026-12-18
+
+The original four-Helper proposal and frozen pilot references above remain historical. The current candidate contains five official Helpers, including [Output Quality 1.0.0](../helpers/output-quality.md). Its [research](../RESEARCH/2026-12-18-OUTPUT-QUALITY-HELPER.md) describes the design and proposed evaluation; implementation remains optional and does not add runtime requirements.
+
+- Harden catalogue-file bijection after a reproducible phantom-row validation failure; include rejection fixtures for extra, missing, duplicated, incorrect and malformed rows.
+- Align full/compact featured choices, approved pinned discovery, README, roadmap, Actions, usage and Wiki source. Candidate trials use the approved full SHA, not main.
+- Reconcile PR #11 scratch-hygiene change with the 2.9.0 candidate, including actual Git-ignore checks. No target project files or actual scratch artifacts are modified.
+- [Local release evaluation directive](../RESEARCH/2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) supersedes no historical result; it defines current-candidate matched full/compact, independent successor, lifecycle, scratch hygiene and Output Quality trials. G08/G10/G11/H14 and measured Output Quality effects remain NOT RUN until the local-agent report is returned. Broader G07/G09 work remains separately scoped; do not claim semantic proof.
+- Maintainer decision: hold the merge, release tag/publication and live Wiki synchronization until genuine model evidence has been reviewed. Structural validation is upstream-only and cannot establish actual agent behavior.

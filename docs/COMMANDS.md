@@ -59,7 +59,7 @@ The following requests are **not equivalent**:
 
 ## Optional ADP Helper management — on demand
 
-Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files. These are natural-language examples, not terminal commands.
+Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files. These are natural-language examples, not terminal commands. For any Helper, replace ICP or DWL with its unique name or ID; for example, "Install Output Quality", "Tell me about output-quality", or "Audit this output using Output Quality" (read-only audit, if installed).
 
 | Say something like… | Intended action | Default effect |
 |---|---|---|

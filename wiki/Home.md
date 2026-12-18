@@ -69,6 +69,7 @@ Contract
 - [Repository Control Plane](Repository-Control-Plane.md)
 - [WORK.json](WORK-json.md)
 - [Conformance and Versioning](Conformance-and-Versioning.md)
+- [Optional Helpers](Optional-Helpers.md)
 - [FAQ](FAQ.md)
 
 ## ADP Actions (optional)

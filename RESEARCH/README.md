@@ -6,6 +6,7 @@ Detailed studies, design proposals, comparative analyses, experiments and saniti
 
 | Date | Topic | Type / evidence status |
 |---|---|---|
+| 2026-12-18 | [ADP 2.9.0 release evaluation plan](2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) | Local-agent directive; planned, not run |
 | 2026-12-18 | [Output Quality Helper](2026-12-18-OUTPUT-QUALITY-HELPER.md) | Comparative research and design; behavioral benchmarks proposed, not run |
 | 2026-12-14 | [Greenfield bootstrap pilot](2026-12-14-GREENFIELD-BOOTSTRAP-PILOT.md) | Sanitized reported observations |
 | 2026-12-14 | [Helper bootstrap pilot](2026-12-14-HELPER-BOOTSTRAP-PILOT.md) | Sanitized reported observations |

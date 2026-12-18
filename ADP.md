@@ -87,8 +87,9 @@ During interactive bootstrap, after understanding the target project and before 
 - [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
 - [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
 - [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
+- [Output Quality](https://github.com/FrederikLive/ADP/blob/main/helpers/output-quality.md) — Improve clarity, substance and evidence in engineering output.
 
-**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Featured and catalogue URLs on `main` are discovery only. Resolve the approved full commit SHA (or a vetted release resolved to its commit), retrieve the selected file at that exact revision, and compare the installed bytes with that source. If provenance or availability cannot be established, leave it uninstalled and report the limitation. Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
+**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Featured and catalogue URLs on `main` are discovery only. When evaluating or using an approved pinned revision, especially a pre-release, resolve catalogue and guide paths against that revision first; do not assume `main` has the same contents. Resolve the approved full commit SHA (or a vetted release resolved to its commit), retrieve the selected file at that exact revision, and compare the installed bytes with that source. If provenance or availability cannot be established, leave it uninstalled and report the limitation. Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
 
 Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.md`, `.helpers/<id>.md`) against unintended formatter, linter auto-fix, editor save-hook, Git line-ending and clean/smudge transformations. Use scoped exclusions/attributes or other ecosystem-native controls where applicable; keep files normally tracked, preserve project-wide settings and intentional local edits. Reverify against the approved immutable source after relevant transformations, including staging/checkout when applicable. Report drift/unknown provenance honestly; do not silently restore or overwrite.
 
@@ -136,29 +137,29 @@ Use these section pointers after inspecting/classifying the task. This map suppl
 Stable identifiers are the existing section numbers and exact named headings; start lines below apply only to this revision. Use the reading policy and applicability map above, not the index as a waiver.
 
 <!-- ADP-SECTION-INDEX:START -->
-- §0–9 (section:start line): 0:40 · 1:170 · 2:195 · 3:225 · 4:249 · 5:267 · 6:353 · 7:380 · 8:425 · 9:1582
-- §10–19 (section:start line): 10:1617 · 11:1738 · 12:2085 · 13:2132 · 14:2154 · 15:2235 · 16:2271 · 17:2326 · 18:2393 · 19:2448
-- §20–29 (section:start line): 20:2472 · 21:2502 · 22:2526 · 23:2548 · 24:2562 · 25:2584 · 26:2621 · 27:2640 · 28:2660 · 29:2680
-- §30–39 (section:start line): 30:2705 · 31:2722 · 32:2749 · 33:2768 · 34:2782 · 35:2797 · 36:2812 · 37:2834 · 38:2840 · 39:2860
-- §40–49 (section:start line): 40:2879 · 41:2885 · 42:2899 · 43:2915 · 44:2925 · 45:2947 · 46:2968 · 47:2978 · 48:3066 · 49:3093
-- §50–59 (section:start line): 50:3099 · 51:3107 · 52:3138 · 53:3284 · 54:3288 · 55:3292 · 56:3296 · 57:3300 · 58:3304 · 59:3308
-- §60–69 (section:start line): 60:3312 · 61:3316 · 62:3429 · 63:3444 · 64:3460 · 65:3475 · 66:3485 · 67:3499 · 68:3509 · 69:3523
-- §70–79 (section:start line): 70:3544 · 71:3560 · 72:3579 · 73:3599 · 74:3618 · 75:3641 · 76:3656 · 77:3673 · 78:3685 · 79:3695
-- §80–85 (section:start line): 80:3706 · 81:3716 · 82:3743 · 83:3754 · 84:3760 · 85:3766
+- §0–9 (section:start line): 0:40 · 1:171 · 2:196 · 3:226 · 4:250 · 5:268 · 6:354 · 7:381 · 8:426 · 9:1583
+- §10–19 (section:start line): 10:1618 · 11:1739 · 12:2086 · 13:2133 · 14:2155 · 15:2238 · 16:2286 · 17:2341 · 18:2408 · 19:2463
+- §20–29 (section:start line): 20:2487 · 21:2517 · 22:2541 · 23:2563 · 24:2577 · 25:2599 · 26:2636 · 27:2655 · 28:2675 · 29:2695
+- §30–39 (section:start line): 30:2720 · 31:2737 · 32:2764 · 33:2783 · 34:2797 · 35:2812 · 36:2827 · 37:2849 · 38:2855 · 39:2875
+- §40–49 (section:start line): 40:2894 · 41:2900 · 42:2914 · 43:2930 · 44:2940 · 45:2962 · 46:2983 · 47:2993 · 48:3081 · 49:3108
+- §50–59 (section:start line): 50:3114 · 51:3122 · 52:3153 · 53:3300 · 54:3304 · 55:3308 · 56:3312 · 57:3316 · 58:3320 · 59:3324
+- §60–69 (section:start line): 60:3328 · 61:3332 · 62:3445 · 63:3460 · 64:3476 · 65:3491 · 66:3501 · 67:3515 · 68:3525 · 69:3539
+- §70–79 (section:start line): 70:3560 · 71:3576 · 72:3595 · 73:3615 · 74:3634 · 75:3657 · 76:3672 · 77:3689 · 78:3701 · 79:3711
+- §80–85 (section:start line): 80:3722 · 81:3732 · 82:3759 · 83:3770 · 84:3776 · 85:3782
 - ADP identity and scope — line 19
-- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 502
-- WORK DECOMPOSITION MODEL — line 692
-- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 795
-- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 903
-- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1185
-- CONTINUITY PROTOCOL — line 1251
-- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1406
-- AUTOMATIC CONTINUATION DIRECTIVE — line 1482
-- CHECKPOINT COMMIT POLICY — line 1533
-- Template — `docs/CONTINUITY.md` — line 3322
-- Template — optional `.project/WORK.json` — line 3381
-- Successor-agent startup contract — line 3410
-- License — line 3772
+- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 503
+- WORK DECOMPOSITION MODEL — line 693
+- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 796
+- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 904
+- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1186
+- CONTINUITY PROTOCOL — line 1252
+- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1407
+- AUTOMATIC CONTINUATION DIRECTIVE — line 1483
+- CHECKPOINT COMMIT POLICY — line 1534
+- Template — `docs/CONTINUITY.md` — line 3338
+- Template — optional `.project/WORK.json` — line 3397
+- Successor-agent startup contract — line 3426
+- License — line 3788
 <!-- ADP-SECTION-INDEX:END -->
 
 During an existing-project migration, identify current canonical owners, active gates and project-specific rules first. Do not fetch unrelated template bodies or optional Helper bodies merely to classify applicability.
@@ -2191,13 +2192,15 @@ Exact names depend on stack.
 
 Do NOT destroy unknown untracked files casually.
 
-They may contain user work.
+They may contain user work, secrets, uncommitted agent output, or the only copy of a recovery artifact.
 
 If an unknown untracked file blocks work:
 
-- inspect it;
-- preserve it;
+- inspect **safe metadata first** without printing secrets;
+- preserve it and check for active processes, worktrees, references, and ownership;
 - ask if its purpose cannot be safely inferred.
+
+For bounded, itemized scratch cleanup, follow the workspace hygiene procedure in section 15. An ignored file is **not** necessarily disposable.
 
 ## 14.4 Ambiguous valuable artifacts
 
@@ -2232,39 +2235,51 @@ Default:
 
 ---
 
-# 15. Local agent workspace state
+# 15. Local agent workspace state and scratch hygiene
 
-Do not pollute the repository with ephemeral reasoning logs.
+Do not pollute the repository root with ephemeral reasoning logs, probes, ad-hoc scripts, test output, generated diffs, or agent scratch files.
 
-If the harness or workflow benefits from local transient state, use a dedicated ignored directory such as:
-
-```text
-.agent/
-```
-
-Possible contents:
+**Default convention (adapt to an existing equivalent):** create non-secret temporary work under the already-ignored `.agent/scratch/<contract-id>/<purpose>/` (or `.agent/scratch/<work-unit>/<purpose>/` if no Contract exists). Other local state may use `.agent/tmp/`, `.agent/cache/`, or `.agent/local-notes/` only when needed; do not generate empty ceremonial directories. Separate simultaneous agents' writable scratch paths or worktrees. Don't use root `scratch_*` names as a routine workspace. If a tool requires a root temporary file, use a uniquely named, short-lived, ignored path and relocate or remove it once safe.
 
 ```text
-.agent/
-├── scratch/
-├── evidence/
-├── tmp/
-└── local-notes/
+.agent/                             # normally ignored; local and disposable only when proven
+└── scratch/
+    ├── C092/mysql-rehearsal/
+    └── C085/feed-probe/
+.project/                           # optional, small TRACKED authoritative operational state
+docs/work/evidence/                # example only: durable, reviewed NON-SECRET proof, if project uses this layout
 ```
 
-Default `.gitignore`:
+`.agent/` is **not** durable project memory or a security boundary. Do not store authoritative work state only there, and never assume ignoring it makes passwords, private data, backups, or keys safe. Place protected secrets and sensitive dumps in access-controlled operator locations; avoid copying them into Git, issue reports, logs or shared handoffs. Promote useful **sanitized** findings to the project's existing canonical code/test/evidence/Contract/continuity owner. Do not promote raw scratch indiscriminately.
+
+## 15.1 Ignore rules and portability
+
+Use the project's existing `.gitignore` conventions, inspect tracked filenames before expanding rules, and keep ignores **scoped** rather than hiding arbitrary source trees. For new projects a minimal example is:
 
 ```gitignore
 .agent/
+# Optional ONLY when legacy scratch output actually exists in the project root:
+/scratch_*
+/scratch-*
 ```
 
-Do not store authoritative project facts only inside `.agent/`.
+**`/scratch_*` matches root-level files AND directories** (for example `scratch_probe.php` and `scratch_d002/`); **`/scratch_*/` matches directories only** and misses loose files. Add project-specific exact patterns for `tmp/`, `temp/`, private environment files and test runtimes only after checking what they would hide; do NOT blanket-ignore `/config/`, `/worktrees/`, all `*.pem`, or other possibly tracked project data. Existing tracked files remain tracked regardless of new ignore rules.
 
-`.agent/` is ephemeral/local and should normally be ignored.
+Validate prospective rules on real representative paths with `git check-ignore -v -- <path>`, `git ls-files`, and `git status --short`; ensure legitimate source, sample config, evidence and release artifacts are not accidentally concealed. Never use `git add -f` on ignored temporary or credential files without separate justified review.
+
+## 15.2 Scratch inventory and safe cleanup
+
+Before broad cleanup or handing an agent's workspace to another agent:
+
+1. **Inventory each writable worktree separately**, without mutations: `git status --porcelain=v1 -uall`, `git worktree list --porcelain`, `git ls-files --others --exclude-standard`, and a **bounded** `git ls-files --others --ignored --exclude-standard` when useful. Record only safe metadata (relative path, file count/size/age, tracked/ignored state, owning agent/Contract and active dependencies). Avoid following symlinks/junctions outside the repository and avoid printing sensitive file contents.
+2. **Classify** `KEEP_ACTIVE` (running agent/runtime, unresolved WIP), `KEEP_DURABLE` (unique patches, tests, recovery evidence), `PRIVATE_SECRET` (credentials, dumps, keys), `MOVE_EPHEMERAL` (still-useful non-secret probes), `DELETE_CANDIDATE` (clearly redundant, reproducible output), or `UNKNOWN`. Treat `UNKNOWN` and `PRIVATE_SECRET` as preserve-by-default.
+3. **Preserve first:** before moving a file, check script references, any open process/database dependence, whether another worktree owns it, and whether it is the last copy. Keep sensitive artifacts out of versioned archive/evidence. If material must be displaced, quarantine at exact scoped paths with a recoverable manifest and verified integrity, under the project's retention/access policy.
+4. **Clean proportionally:** an agent MAY remove its own clearly identified, non-secret, reproducible disposable outputs within the existing Authorization Envelope once no test/job uses them. Unknown user/other-agent files, backups, source DBs, secrets, ambiguous evidence, and large runtime directories MUST NOT be bulk-deleted based on names, age, ignore status, or a passing test; propose an itemized action and obtain owner authorization when needed. Never run `git clean -fdx`, broad recursive wildcard deletes, or `reset --hard` as a scratch cleanup shortcut.
+5. **Verify and resume:** confirm Git status and important tests/worktrees unchanged; record only a concise sanitized result and exact deferred cleanup candidates in the existing continuity/evidence channel. Cleanup does not suspend another authorized Contract or create a mandatory tracking document.
+
+This workflow is **conditional** when scratch, cleanup or multi-agent handoffs actually matter; it is not a new mandatory manifest, scheduled job, command, or routine permission gate.
 
 By contrast, `.project/` is reserved for small, structured, **tracked operational metadata** that must survive agent/session replacement, such as optional `WORK.json`.
-
-Any durable information discovered during work must be promoted to the correct canonical document, test, configuration, issue, or code.
 
 ---
 
@@ -3247,7 +3262,8 @@ Use verification states: VERIFIED / FAILED / NOT RUN / NOT AVAILABLE.
 
 - Never expose or commit secrets.
 - Do not discard unrelated user changes.
-- Do not delete unknown untracked user files.
+- Keep temporary agent files under ignored `.agent/scratch/<contract-id>/<purpose>/` (or an existing equivalent), not loose root scratch files; section 15 governs conditional inventory/cleanup.
+- Never delete unknown untracked user/agent files, active local runtimes, backups or credential-bearing material as generic scratch.
 - Tracked obsolete files may be removed normally when the change requires it; Git is the recovery mechanism.
 - Ask before destructive production/shared operations, history rewrites, force pushes, publishing, paid provisioning, credential rotation, or production deployment.
 - <project-specific safety boundaries>

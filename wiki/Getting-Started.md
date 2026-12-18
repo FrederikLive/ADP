@@ -75,4 +75,4 @@ For existing projects, agents should preserve established stacks, package manage
 
 ## Next
 
-Read [Core Model](Core-Model.md) to understand how ADP represents work.
+Read [Core Model](Core-Model.md) to understand how ADP represents work, or [Optional Helpers](Optional-Helpers.md) to decide which guidance, if any, to adopt.

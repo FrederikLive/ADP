@@ -92,6 +92,20 @@ Local full or compact copies, pinned submodules, attached/mounted sources and pi
 
 During interactive bootstrap, your agent conducts one project-relevant selection flow for portable Markdown Helpers (catalogue browsing and the final choice may span turns). Choose recommended, individual, browse the complete catalogue or Core-only. Selected guidance is copied to the target root's `.helpers/` and routed through AGENTS.md; irrelevant Helpers are not loaded. No installer, runtime plugin or Observatory dependency is required. Browse the [official Helper catalogue](helpers/README.md) and [Helper usage guide](docs/HELPERS.md). After bootstrap, ask "Show installed Helpers", "Show available Helpers", "Audit installed Helpers" or "Uninstall ICP" through [ADP Actions](docs/COMMANDS.md#optional-adp-helper-management--on-demand).
 
+Current 2.9.0 catalogue:
+
+| Helper | Use |
+|---|---|
+| [Idea Capture Protocol](helpers/idea-capture.md) | Capture ideas without expanding scope. |
+| [Director–Worker Loop](helpers/director-worker-loop.md) | Coordinate tasks, handoffs and independent review. |
+| [External Analysis](helpers/external-analysis.md) | Supplement Core external-report reconciliation. |
+| [ADP Observatory](helpers/observatory.md) | Request read-only visualization using an approved installation. |
+| [Output Quality](helpers/output-quality.md) | Improve technical writing, evidence, code, tests and user-facing output. |
+
+For example, ask "Install Output Quality" to adopt the selected compatible guidance, then "Audit this output using Output Quality" for a scoped read-only review. All Helpers remain optional. [Output Quality research and evaluation](RESEARCH/2026-12-18-OUTPUT-QUALITY-HELPER.md).
+
+**2.9.0 candidate validation:** repository CI checks structure and invariants, not actual agent behaviour. Use the approved candidate commit for testing (not main discovery links). See the [release evaluation plan](RESEARCH/2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) for behavioral evidence and the release gate.
+
 ### Updating ADP in an existing project
 
 Ask your coding agent **"Check ADP for updates"** for a read-only comparison, **"Update ADP"** for a safe authorized integration update, or **"Migrate to ADP version X"** for a compatibility-aware migration. The [ADP Project Update Guide](docs/UPDATING_ADP.md) describes copied-file, submodule, attached and remote-reference adoption without overwriting local project instructions. It is consulted only when requested; ADP never requires routine update checks.
