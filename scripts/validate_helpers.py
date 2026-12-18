@@ -202,6 +202,20 @@ def main():
     for term in ("locally_modified", "newer_incompatible", "unknown", "no repairs unless requested", "open", "source: local", "not uninstall any companion application", "recorded revision", "no unattended update", "partial write"):
         assert term in guide.lower(), f"missing lifecycle safeguard {term}"
     print("VERIFIED: 15 documented Helper Actions and lifecycle/routing boundaries (structural only)")
+    # Reported local pilot follow-up: guard wording/derived artifacts, not behavior.
+    for path, body in (("ADP.md", full), ("ADP.min.md", mini), ("HELPERS.md", guide)):
+        lower = body.lower()
+        for term in ("ignored scratch", "no-op" if path != "HELPERS.md" else "zero target/source writes",
+                     "maintainer scripts", "unknown", "informational", "activate" if path != "ADP.md" else "activation"):
+            assert term in lower, f"{path}: missing local evaluation safeguard {term}"
+    for path, body in (("ADP.md", full), ("AGENTS template", (ROOT / "templates/AGENTS.md.template").read_text())):
+        assert "never borrow another workspace’s baseline" in body, path
+        assert "Read-only Helper Actions create no target/source files" in body, path
+    oq = (folder / "output-quality.md").read_text()
+    for term in ("mixed-language register", "character-for-character", "explicit authorized edit",
+                 "do not turn it into an audit", "not permission to skip"):
+        assert term in oq.lower(), f"Output Quality correction missing: {term}"
+    print("VERIFIED: local evaluation follow-up safeguards (structural only)")
     example = files[0].read_text()
     stem = files[0].stem
     reject(example, "wrong-id", core)

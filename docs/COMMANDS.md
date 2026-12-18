@@ -59,7 +59,7 @@ The following requests are **not equivalent**:
 
 ## Optional ADP Helper management — on demand
 
-Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files. These are natural-language examples, not terminal commands. For any Helper, replace ICP or DWL with its unique name or ID; for example, "Install Output Quality", "Tell me about output-quality", or "Audit this output using Output Quality" (read-only audit, if installed).
+Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files (including ignored scratch or the adopted source). Identical, correctly routed installs are no-ops; explicit lifecycle changes are scoped to the selected file and route. These are natural-language examples, not terminal commands. For any Helper, replace ICP or DWL with its unique name or ID; for example, "Install Output Quality", "Tell me about output-quality", or "Audit this output using Output Quality" (read-only audit, if installed).
 
 | Say something like… | Intended action | Default effect |
 |---|---|---|
@@ -77,7 +77,7 @@ Helpers are project-local Markdown guidance, not software packages. Use [the Hel
 | **"Update all Helpers"** | Evaluate installed entries independently; update only eligible authorized items, report skipped items. | Scoped modifications |
 | **"Reinstall ICP"** / "Restore the ICP Helper" | Restore approved recorded revision by default, protect local edits; do not silently select latest. | Scoped modification |
 | **"Create a custom Helper"** | Create compatible local Markdown and register if adoption requested; record local provenance. | Scoped modification; no publication |
-| **"Use ICP for this discussion"** / "Use the DWL Helper" | Retrieve applicable installed guidance for this authorized objective; if missing, offer adoption separately. | Task-dependent, not installation |
+| **"Use ICP for this discussion"** / "Use the DWL Helper" | Retrieve applicable installed guidance for this authorized objective; if missing, report that, offer adoption separately and continue under Core if possible. Explicit inspection of a non-installed body is not activation. | Task-dependent, not installation |
 
 "Uninstall Observatory Helper" is not "Uninstall Observatory": companion software, generated reports and historic records are independent. "Update ADP" does not update Helpers; "Update all Helpers" does not install new Helpers, upgrade Core or companions. "Check" and "audit" do not authorize repair. Approved network access only when necessary; no routine polling, automatic updates, mandatory registry or new project records. Missing optional guidance is not nonconformance. Do not fetch every Helper body to show a menu.
 

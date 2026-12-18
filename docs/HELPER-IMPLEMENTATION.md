@@ -123,3 +123,8 @@ The original four-Helper proposal and frozen pilot references above remain histo
 - Reconcile PR #11 scratch-hygiene change with the 2.9.0 candidate, including actual Git-ignore checks. No target project files or actual scratch artifacts are modified.
 - [Local release evaluation directive](../RESEARCH/2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) supersedes no historical result; it defines current-candidate matched full/compact, independent successor, lifecycle, scratch hygiene and Output Quality trials. G08/G10/G11/H14 and measured Output Quality effects remain NOT RUN until the local-agent report is returned. Broader G07/G09 work remains separately scoped; do not claim semantic proof.
 - Maintainer decision: hold the merge, release tag/publication and live Wiki synchronization until genuine model evidence has been reviewed. Structural validation is upstream-only and cannot establish actual agent behavior.
+
+
+## Local behavioral evaluation follow-up — 2026-12-18
+
+The first Qwen4 report is reconciled in the [sanitized local evaluation and retest plan](../RESEARCH/2026-12-18-ADP-2.9.0-LOCAL-EVALUATION-RECONCILIATION.md). Positive bootstrap/continuity observations do not close lifecycle, quality, reviewer or second-model gates. Output Quality 1.0.1 corrects Q07/Q12 guidance; Core/compact/route/guide clarify scoped read-only and no-op checks, approved provenance, no activation of missing Helpers and adopted-source safety. Previous pilot results remain historical at their recorded revision. Actual retest, independent reviewer and maintainer acceptance pending. No changed recommended distribution, runtime or release.

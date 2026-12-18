@@ -104,7 +104,7 @@ Current 2.9.0 catalogue:
 
 For example, ask "Install Output Quality" to adopt the selected compatible guidance, then "Audit this output using Output Quality" for a scoped read-only review. All Helpers remain optional. [Output Quality research and evaluation](RESEARCH/2026-12-18-OUTPUT-QUALITY-HELPER.md).
 
-**2.9.0 candidate validation:** repository CI checks structure and invariants, not actual agent behaviour. Use the approved candidate commit for testing (not main discovery links). See the [release evaluation plan](RESEARCH/2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) for behavioral evidence and the release gate.
+**2.9.0 candidate validation:** repository CI checks structure and invariants, not actual agent behaviour. The first Qwen4 evaluation found positive bootstrap/continuity results and unresolved lifecycle/quality gates; see the [evaluation reconciliation and retest plan](RESEARCH/2026-12-18-ADP-2.9.0-LOCAL-EVALUATION-RECONCILIATION.md). Release remains on hold. Use the approved candidate commit for testing (not main discovery links). See the [release evaluation plan](RESEARCH/2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) for behavioral evidence and the release gate.
 
 ### Updating ADP in an existing project
 
