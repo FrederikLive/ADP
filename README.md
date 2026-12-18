@@ -141,6 +141,8 @@ docs/
 ├── RESEARCH.md                Research rationale
 └── WIKI.md                    Wiki source/publishing maintenance
 
+helpers/                       Optional Markdown Helper catalogue and guidance
+RESEARCH/                      Detailed research, proposals and pilot evidence
 wiki/                          Version-controlled source for the GitHub Wiki
 templates/                     Convenience templates derived from ADP.md
 schema/work.schema.json        Optional WORK.json schema
@@ -152,6 +154,8 @@ scripts/validate.py            Dependency-free repository validator
 ├── workflows/validate.yml     CI validation
 └── ...                        Contribution templates
 ```
+
+Browse the [research archive](RESEARCH/README.md) for detailed Helper research, evaluations and general ADP studies. Research is non-normative and not a required agent read.
 
 ## Open source
 

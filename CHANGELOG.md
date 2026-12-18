@@ -14,6 +14,7 @@
 ### Added
 - Optional Markdown Helpers: one-time interactive selection, Core-only/noninteractive/offline fallback, project-local tracked guidance, AGENTS.md routing, pinned adoption, compatibility and lifecycle safeguards.
 - Initial catalogue: Idea Capture, Director–Worker Loop (manual workflow), External Analysis (supplement), Observatory (integration pointer).
+- Added Output Quality 1.0.0 as optional workflow guidance for evidence-preserving technical writing, agent communication, and scoped code, test and UI review. Added a research index and design/evaluation report; no Core or runtime changes.
 - Dependency-free structural Helper validation and negative metadata fixtures.
 ### Changed
 - Compressed verbose portable document template examples while retaining fields and unique instructions; moved explanatory history/research rationale out of the main reading path.
