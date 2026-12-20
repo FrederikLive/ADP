@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Maintainer evaluation
+- Add offline synthetic lifecycle tests, a context inventory, paired evidence checks, isolated review packets and score aggregation. Run regression tests in existing CI. Correct duplicate numbering in Compact §24 without changing its instructions.
+
+### Helper routing and review
+- Resolve local routes before loading guidance during task work and cold recovery. Keep authorized source inspection separate. Add maintainer checks for premature reads.
+- Output Quality 1.0.2 clarifies exact clauses, defect-only reviews and unsupported new requirements. See the [recovery findings](RESEARCH/2026-12-20-HELPER-RECOVERY.md).
+
 ### Documentation
 - Rebranded the optional human request catalogue as **ADP Actions** while retaining `docs/COMMANDS.md` as its stable link; added evidence-based, read-only examples for project blockers, decision rationale, documentation consistency and changes since a milestone. Kept the full guide on demand, not in normal agent context.
 - Added [docs/UPDATING_ADP.md](docs/UPDATING_ADP.md), a non-normative, user-requested guide for checking/updating/migrating ADP integrations in copied-file, pinned-submodule, mounted and remotely referenced projects while preserving local instructions.
@@ -9,6 +16,24 @@
 - Added tiny conditional update/command-discovery pointers to full/compact ADP and the generated AGENTS template; aligned human usage/versioning docs and repository validation. No new core protocol, mandatory manifest or routine background update checking.
 - Added an optional, user-triggered Observatory Agent Skill discovery hint in the portable/compact ADP descriptions and generated AGENTS.md template. Full launch and installation logic stays in the Observatory repository; no normative requirement or new project file was added.
 - Added an optional, non-normative ADP-Observatory human usage guide and linked it from the README and ADP usage documentation. The tool is not a required part of ADP, and proposed launch commands are explicitly marked as not yet released.
+
+## [2.9.0] - 2026-12-14
+### Added
+- Optional Markdown Helpers: one-time interactive selection, Core-only/noninteractive/offline fallback, project-local tracked guidance, AGENTS.md routing, pinned adoption, compatibility and lifecycle safeguards.
+- Official catalogue: Idea Capture, Director–Worker Loop (manual workflow), External Analysis (supplement), Observatory (integration pointer), and Output Quality.
+- Added Output Quality 1.0.0 as optional workflow guidance for evidence-preserving technical writing, agent communication, and scoped code, test and UI review. Added a research index and design/evaluation report; no Core or runtime changes.
+- Dependency-free structural Helper validation and negative metadata fixtures.
+### Changed
+- Compressed verbose portable document template examples while retaining fields and unique instructions; moved explanatory history/research rationale out of the main reading path.
+- Synchronized compact protocol, generated routers, guides, Actions, examples, Wiki and candidate version metadata.
+- First existing-project pilot follow-up: clarify multi-turn selection and immutable source adoption, add a Core applicability map, preserve project-specific procedures and strengthen safe current-state document consolidation; correct stale compact version footer.
+- Promote Helper lifecycle management into ADP Actions: installed/available/all, details, recommendation, compatibility/update checks, audit, scoped install/uninstall/update/reinstall/custom/use; clarify local provenance and preserve records and companion applications. Add lifecycle structural checks and pilot scenarios.
+- Greenfield pilot follow-up: one authoritative bootstrap lifecycle, one synchronized continuity template, generated revision-local section index, explicit adoption/access methods and byte-preservation rules; ICP 1.0.1 aligns canonical idea states. Add upstream-only index/template regression checks. Retain all section IDs; compact-first default remains experimental.
+- Integrate the compatible scratch-hygiene proposal (#11): ignored contract-scoped scratch paths, safe worktree inventory/classification, preservation of secrets and untracked work, scoped ignore validation, and guarded cleanup; synchronize full/compact/templates and actual Git-ignore regression.
+- Harden the official catalogue to require exact one-to-one metadata/file rows; add negative catalogue fixtures, explicitly prefer approved pinned discovery during candidate evaluation, feature Output Quality, and align README, roadmap, Wiki source and evaluation plan.
+- Local Qwen4 evaluation follow-up: clarify approved baseline isolation, zero-write read-only/idempotent checks, narrowly scoped mutation, non-installed Helper inspection versus activation, and adopted-source protection; Output Quality 1.0.1 preserves mixed-language/protected literals and performs explicit authorized edits. Behavioral retest pending.
+### Compatibility
+- Existing applicable normative obligations remain in Core; no executable runtime, installer, mandatory manifest, automatic Helper installation or Observatory dependency. Candidate version/date subject to maintainer acceptance; no tag or published release created by this change.
 
 ## [2.8.0] - 2026-10-23
 ### Added

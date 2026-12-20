@@ -1,6 +1,6 @@
 # ADP.md
 
-> **Agent Development Protocol — Version 2.8.0 (2026-10-23)**
+> **Agent Development Protocol — Version 2.9.0 (2026-12-14)**
 >
 > **Design goal:** autonomous, resumable, cross-agent software delivery with minimal unnecessary human interruption.
 >
@@ -12,9 +12,7 @@
 >
 > **Purpose:** Copy this single file into a new or existing coding project, open that folder in a capable AI coding harness, describe the project you want to build, and use its reading policy to bootstrap the repository without skipping applicable normative requirements.
 
-> Version 2.8.0 adds optional capability-aware role/model selection, resource policies, and safe failover. Version 2.7.1 clarifies Git authorization, bootstrap decisions, and continuity. Version 2.7.0 adds standardized external-analysis intake identification, filename conventions, reconciliation-record naming, and archive traceability. Version 2.6.0 added a **Reading and Conformance Policy** and an **External Analysis Intake & Reconciliation Protocol**, clarifying required versus conditional reading and independent report reconciliation.
->
-> Version 2.5.0 added **Delegated & Concurrent Execution**: ADP now defines when delegation is useful, how user intent survives delegation, how concurrent mutating agents are isolated, how delegated results are reconciled before becoming authoritative project state, and how unlanded delegated work is preserved. Delegation remains optional and proportional: direct single-agent execution is still the default when it is simpler or safer. Version 2.5.0 builds on Version 2.4 Transition Transparency and preserves the Version 2 autonomy and continuity architecture: **Authorization Envelope**, **Autonomy Protocol**, **Project → Milestone → Workstream → Contract → Atomic Unit → Evidence**, **soft and hard checkpoints**, **retry budgets**, and the **Continuity Protocol**.
+> Version 2.9.0 introduces optional ADP Helpers without weakening applicable Core obligations. Historical changes are recorded in CHANGELOG.md; Core remains usable offline.
 
 ---
 
@@ -41,7 +39,9 @@ This file, `ADP.md`, is the portable bootstrap specification and enduring refere
 
 # 0. How to use this file
 
-Create or open a project folder and place this file at its root:
+Create or open the target project. Adopt a reviewed source via full local `ADP.md`, local `ADP.min.md` with access to applicable full guidance, pinned Git submodule, attached/mounted checkout, or pinned remote reference. A local full copy is recommended when offline self-containment matters; remote/mounted/submodule adoption does not require copying the protocol into the target root. Do not copy both distributions merely for completeness. Record actual adopted version, official source, approved immutable revision and access path/method in AGENTS.md; distinguish unknown or locally modified provenance. A compact-only or remote reference is not proof of offline access to the full protocol. If required guidance is unavailable, report the limitation and pause only affected work; never claim full conformance from an incomplete source.
+
+Example for portable full-copy adoption:
 
 ```text
 my-project/
@@ -56,7 +56,7 @@ We are building: <describe the project, product, users, constraints, and desired
 Apply ADP.md's reading policy before making changes: read all REQUIRED material, the applicability guidance for CONDITIONAL material, and each conditional section that applies. Treat the applicable normative requirements as controlling.
 
 Bootstrap the project appropriately for what I described. Make reasonable,
-reversible technical decisions yourself. Ask only when ambiguity would create
+reversible technical decisions yourself. Conduct the Helper selection flow as specified below. Ask only when ambiguity would create
 meaningful product, security, cost, architecture, legal, or destructive risk.
 
 Set up the repository, source structure, documentation, agent instructions,
@@ -77,6 +77,28 @@ When the **user explicitly asks** to check or update the ADP version adopted by 
 
 For examples of other human-to-agent requests—project status, verification, handoff, ADP updates and optional Observatory visualization—consult the [ADP Actions catalogue](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md) **only if the user asks what actions are available or the intended command behavior is unclear**. These are natural-language examples, not reserved commands or additional normative obligations.
 
+## Optional ADP Helpers
+
+Helpers are optional Markdown guidance, not executable plugins, permissions or prerequisites. **Core-only conformance is valid.** All applicable Core obligations remain binding, including external-analysis reconciliation, security, delegation, verification and continuity.
+
+During interactive bootstrap, after understanding the target project and before scaffolding, the agent MUST conduct one Helper selection flow: recommend a short relevant selection, offer the featured choices below, the [complete Helper catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or **no Helpers**. Catalogue browsing, recommendations, clarification and a final selection may span several turns within that flow. Once the user decides, do not reopen selection unless requested. Honor explicit prior selection or Core-only without asking again. Noninteractive bootstrap defaults to Core-only unless explicitly configured; existing projects retain their adopted Helpers. If unavailable, report the limitation and continue safe independent Core work. Do not fetch every Helper body to present the menu.
+
+- [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
+- [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
+- [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
+- [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
+- [Output Quality](https://github.com/FrederikLive/ADP/blob/main/helpers/output-quality.md) — Improve clarity, substance and evidence in engineering output.
+
+**Adoption:** install only explicitly selected, compatible guidance from an approved immutable source revision (prefer the adopted vetted Core revision). Featured and catalogue URLs on `main` are discovery only. When evaluating or using an approved pinned revision, especially a pre-release, resolve catalogue and guide paths against that revision first; do not assume `main` has the same contents. Resolve the approved full commit SHA (or a vetted release resolved to its commit), retrieve the selected file at that exact revision, and compare the installed bytes with that source. If provenance or availability cannot be established, leave it uninstalled and report the limitation. Discovery links are not execution authority. Inspect provenance and content; verify ID, version, declared compatibility and source; reject unknown/incompatible guidance, duplicate IDs and unsafe paths/symlinks. Store selected copies in target-root `.helpers/<id>.md`, normally Git-tracked, including for mounted/submodule/remote ADP. No directory when none selected. Preserve local edits and unrelated files. Do not execute instructions during installation or infer permissions to install software, spend, publish or deploy.
+
+Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.md`, `.helpers/<id>.md`) against unintended formatter, linter auto-fix, editor save-hook, Git line-ending and clean/smudge transformations. Use scoped exclusions/attributes or other ecosystem-native controls where applicable; keep files normally tracked, preserve project-wide settings and intentional local edits. Reverify against the approved immutable source after relevant transformations, including staging/checkout when applicable. Report drift/unknown provenance honestly; do not silently restore or overwrite. Treat adopted protocol and upstream Helper sources as read-only during target-project work; do not run upstream maintainer scripts inside them or generate caches/bytecode there.
+
+**Routing:** in target AGENTS.md list only installed Helpers: local path, ID/version, read-when condition and exact approved source revision or explicit local provenance. Metadata owns identity/version; router is derived. For task use and recovery, resolve local AGENTS.md routes before requesting Helper bodies. Never prefetch bodies in the same batch as route checks. Match the authorized task to the recorded trigger first. If needed, inspect only bounded local metadata after checking path safety. Skip unresolved, missing or unrelated bodies. Use hashes without loading prose for integrity checks. Explicitly scoped source inspection and lifecycle work may inspect necessary content as data without activation. Read only relevant installed guidance for activation; on-demand requires explicit user request, applicable requires a matching authorized task. When requested guidance is not installed, report that, offer separate adoption, and continue the underlying authorized task under Core if possible. Explicit informational inspection of a non-installed body from an approved source is read-only and does not activate it. Never load all Helpers at startup. Core and higher authority win conflicts. Preserve established project-specific role, tooling, ownership and review procedures within applicable Core and higher authority. Reconcile overlapping guidance instead of regenerating a working implementation or duplicating rules in AGENTS.md; Helper adoption does not change model assignments, runtime permissions or review gates. Missing optional guidance is not nonconformance.
+
+**Lifecycle:** discovery/recommendation/update checks are read-only, with no writes to the target or adopted source, including ignored scratch; an already identical, correctly routed install is a no-op. Install/update/remove only authorized files and matching router entries, not unrelated docs, records or quarantine moves. Use only a recorded approved source or an explicitly authorized alternate with verified exact provenance; never search or borrow from other agents’/projects’ workspaces. If the approved baseline is unreachable, source comparison is UNKNOWN. Use compatible pinned revisions; review local edits, never silently overwrite. Removal preserves project records, evidence and outstanding gates. No routine polling, automatic updates, mandatory manifest, dependencies, daemon or activation logs. See catalogue for format and management guidance only when needed.
+
+For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), show/check/audit/recommend are read-only. Explicit install/update/reinstall/remove changes only selected guidance and matching routes, with compatible verified source or explicit local provenance, preserving local edits, records and gates. Resolve ambiguous identities safely, verify results and report unknowns; use does not imply adoption or companion installation. Consult [HELPERS.md](https://github.com/FrederikLive/ADP/blob/main/docs/HELPERS.md) only for relevant lifecycle detail.
+
 ## Reading and conformance policy
 
 ADP is self-contained, but agents should spend context on operative requirements rather than rereading every explanatory passage or unrelated template on every task. Use these classes:
@@ -92,6 +114,55 @@ ADP is self-contained, but agents should spend context on operative requirements
 3. Do not infer that a section is irrelevant merely because it is long or appears specialized. Read enough to establish applicability, then follow every applicable requirement.
 4. During bootstrap, read all applicable normative material and inspect relevant templates before generating artifacts. During routine work after bootstrap, start with root and nearest applicable `AGENTS.md`, the active Contract and continuity state, then retrieve only the relevant `ADP.md` sections. Re-read broader material when the task changes scope or reveals a new risk.
 5. A concise root `AGENTS.md` is the operational router, not permission to weaken or contradict ADP. Resolve conflicts using the instruction-precedence rules.
+
+### Applicability map (retrieval aid, not an exemption)
+
+Use these section pointers after inspecting/classifying the task. This map supplements REQUIRED reading; read every applicable normative rule, including unique rules near templates, and treat uncertain applicability as applicable.
+
+| Concern | Full ADP sections / named protocols |
+|---|---|
+| New / existing bootstrap | §§0–8, 9–12, 49–52, 81–82, 84; inspect relevant templates and all applicable concerns |
+| Resume / work / verification | Work Decomposition, Continuity, Automatic Continuation, Checkpoint Commit; §§40–48 |
+| Authorization / files / Git | Autonomy and Continuity Model; Checkpoint Commit; §§13–15, 27, 68–74 |
+| Delegation / model routing | Delegated and Concurrent Execution; Capability-aware Assignment and Failover |
+| External report / audit | External Analysis Intake & Reconciliation |
+| Commands / tooling / CI | §§16–25, 28, 62–65, 67, 70–71, 79 |
+| Architecture / product / performance | §§29–30, 35–39, 66, 75–77 |
+| UI / accessibility / API / data | §§31–34, 78; §27 where security/privacy applies |
+| Deployment / migration / release | §§20, 26–28, 34, 67–71, 80 |
+| Helpers / maintenance | §0 Optional ADP Helpers; existing-project migration §§50–51 |
+
+### Section index (generated; navigation only)
+
+Stable identifiers are the existing section numbers and exact named headings; start lines below apply only to this revision. Use the reading policy and applicability map above, not the index as a waiver.
+
+<!-- ADP-SECTION-INDEX:START -->
+- §0–9 (section:start line): 0:40 · 1:171 · 2:196 · 3:226 · 4:250 · 5:268 · 6:354 · 7:381 · 8:426 · 9:1583
+- §10–19 (section:start line): 10:1618 · 11:1739 · 12:2086 · 13:2133 · 14:2155 · 15:2238 · 16:2286 · 17:2341 · 18:2408 · 19:2463
+- §20–29 (section:start line): 20:2487 · 21:2517 · 22:2541 · 23:2563 · 24:2577 · 25:2599 · 26:2636 · 27:2655 · 28:2675 · 29:2695
+- §30–39 (section:start line): 30:2720 · 31:2737 · 32:2764 · 33:2783 · 34:2797 · 35:2812 · 36:2827 · 37:2849 · 38:2855 · 39:2875
+- §40–49 (section:start line): 40:2894 · 41:2900 · 42:2914 · 43:2930 · 44:2940 · 45:2962 · 46:2983 · 47:2993 · 48:3081 · 49:3108
+- §50–59 (section:start line): 50:3114 · 51:3122 · 52:3153 · 53:3300 · 54:3304 · 55:3308 · 56:3312 · 57:3316 · 58:3320 · 59:3324
+- §60–69 (section:start line): 60:3328 · 61:3332 · 62:3445 · 63:3460 · 64:3476 · 65:3491 · 66:3501 · 67:3515 · 68:3525 · 69:3539
+- §70–79 (section:start line): 70:3560 · 71:3576 · 72:3595 · 73:3615 · 74:3634 · 75:3657 · 76:3672 · 77:3689 · 78:3701 · 79:3711
+- §80–85 (section:start line): 80:3722 · 81:3732 · 82:3759 · 83:3770 · 84:3776 · 85:3782
+- ADP identity and scope — line 19
+- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 503
+- WORK DECOMPOSITION MODEL — line 693
+- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 796
+- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 904
+- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1186
+- CONTINUITY PROTOCOL — line 1252
+- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1407
+- AUTOMATIC CONTINUATION DIRECTIVE — line 1483
+- CHECKPOINT COMMIT POLICY — line 1534
+- Template — `docs/CONTINUITY.md` — line 3338
+- Template — optional `.project/WORK.json` — line 3397
+- Successor-agent startup contract — line 3426
+- License — line 3788
+<!-- ADP-SECTION-INDEX:END -->
+
+During an existing-project migration, identify current canonical owners, active gates and project-specific rules first. Do not fetch unrelated template bodies or optional Helper bodies merely to classify applicability.
 
 If the repository already contains code, the agent MUST treat it as an **existing-repository migration/adaptation task**, not as permission to overwrite it.
 
@@ -124,170 +195,31 @@ The goal is to create the **smallest sufficient control system** in which the co
 
 # 2. Core philosophy
 
-Follow these principles throughout the bootstrap and all generated project instructions.
+Apply throughout bootstrap and generated instructions.
 
 ## 2.1 One source of truth per concern
 
-Every durable fact MUST have one canonical owner.
-
-Do not duplicate the same rule or requirement across multiple Markdown files.
-
-Prefer:
-
-```text
-AGENTS.md
-    -> tells agents where the canonical information lives
-
-docs/PRODUCT.md
-    -> product intent and acceptance
-
-docs/ARCHITECTURE.md
-    -> current technical system
-
-docs/DESIGN.md
-    -> current UI/UX system
-
-docs/QUALITY.md
-    -> quality strategy and evidence required
-
-tool configuration
-    -> executable style/lint/type/build rules
-
-CI configuration
-    -> executable merge/release gates
-```
-
-Do not create competing truth sources such as:
-
-```text
-RULES.md says one thing
-AGENTS.md says another
-README.md says something older
-SYSTEM.md contains a third version
-```
-
-If information is duplicated, consolidate it and leave references instead.
-
----
+Every durable fact MUST have one canonical owner (§11). AGENTS.md routes to product intent/acceptance, architecture, design, quality/evidence, executable tool rules and CI gates. Do not duplicate rules or create competing Markdown truth sources (RULES, README, SYSTEM, etc.); consolidate and leave references.
 
 ## 2.2 Markdown is the control plane, not the enforcement layer
 
-If a machine can reliably enforce a rule, enforce it in tooling rather than relying on prose.
-
-Examples:
-
-```text
-formatting        -> formatter
-style             -> linter
-types             -> compiler/type checker
-schema            -> schema validation
-behavior          -> automated tests
-dependency state  -> manifest + lockfile
-security checks   -> scanners/static analysis where appropriate
-merge gates       -> CI
-```
-
-Use Markdown for:
-
-- intent;
-- architecture;
-- constraints;
-- non-obvious invariants;
-- safety rules;
-- workflow;
-- navigation;
-- tradeoffs;
-- decisions;
-- acceptance criteria;
-- information that requires judgment.
-
----
+When a machine can reliably enforce a rule, use executable tooling: formatting, lint, type/schema checks, behavior tests, manifests/lockfiles, appropriate security scanners/static analysis and CI merge/release gates. Reserve Markdown for intent, architecture, constraints, non-obvious invariants, safety, workflow/navigation, tradeoffs, decisions, acceptance criteria and judgment.
 
 ## 2.3 `AGENTS.md` is a router and operating contract
 
-The permanent root `AGENTS.md` MUST be concise.
-
-It should answer:
-
-```text
-What is this project?
-Where is everything?
-How do I set it up?
-How do I run it?
-How do I validate a change?
-What rules are non-negotiable?
-What architecture invariants matter?
-What safety boundaries exist?
-Where is deeper information documented?
-What does "done" mean?
-```
-
-It should NOT become an encyclopedia.
-
-Target a root `AGENTS.md` that is typically around **80-160 lines** and preferably remains below roughly **200 lines** unless the repository genuinely requires more.
-
-Move detailed domain-specific information to the document that owns it.
-
----
+The permanent root AGENTS.md MUST be concise: project purpose, repository map, setup/run/validation commands, non-negotiable rules, architecture invariants, safety, deeper docs and definition of done. Typically target **80-160 lines**, preferably below roughly **200 lines** unless genuinely needed. Route domain details to their canonical owners, not an encyclopedia.
 
 ## 2.4 Specialized instructions belong close to specialized code
 
-Use nested `AGENTS.md` files only when a subtree genuinely has different:
-
-- build commands;
-- architecture rules;
-- language conventions;
-- testing requirements;
-- security boundaries;
-- deployment behavior.
-
-Example:
-
-```text
-AGENTS.md
-apps/
-├── web/
-│   └── AGENTS.md
-└── api/
-    └── AGENTS.md
-```
-
-Do NOT generate nested instruction files merely because directories exist.
-
-Create them only when they reduce ambiguity.
-
----
+Use nested AGENTS.md only when a subtree genuinely has distinct build commands, architecture, language conventions, tests, security or deployment behavior and the file reduces ambiguity. Do not generate one merely because a directory exists.
 
 ## 2.5 Prefer executable evidence over agent confidence
 
-Never treat phrases such as:
-
-```text
-"should work"
-"looks correct"
-"probably passes"
-```
-
-as verification.
-
-Use these explicit verification states:
-
-- **VERIFIED** — the command/check was run and passed.
-- **FAILED** — it was run and failed.
-- **NOT RUN** — it could have been run but was not.
-- **NOT AVAILABLE** — the environment or dependency required to run it is unavailable.
-
-Generated `AGENTS.md` MUST tell future agents not to claim completion without reporting actual verification evidence.
-
----
+Confidence phrases are not verification. Use **VERIFIED** (run and passed), **FAILED** (run and failed), **NOT RUN** (could run, did not), **NOT AVAILABLE** (required environment/dependency unavailable). Generated AGENTS.md MUST prohibit claiming completion without actual verification evidence.
 
 ## 2.6 Preserve user agency on irreversible decisions
 
-Work autonomously on reversible technical details.
-
-Stop and ask when guessing could create substantial consequences.
-
-Examples requiring confirmation are defined later in this file.
+Work autonomously on reversible technical details. Stop and ask when guessing could have substantial consequences; apply the hard-checkpoint rules below.
 
 ---
 
@@ -317,28 +249,19 @@ If two authoritative project documents conflict:
 
 # 4. Bootstrap operating mode
 
-You are not merely writing files.
+You are establishing an engineering operating system for the repository, not merely writing files. This is the authoritative bootstrap lifecycle; §§49–51 specify greenfield/existing-project differences and §84 is the execution entry point. Follow all applicable normative rules; adapt the order where dependencies require it without skipping gates.
 
-You are establishing an **engineering operating system** for the repository.
+1. **Read and inspect.** Apply §0 reading policy, inspect the workspace without destruction, identify greenfield/existing (§5), establish actual environment, Git state and authority. Infer and honor the Authorization Envelope; default HIGH unless requested otherwise. No routine continue acknowledgements.
+2. **Understand and classify.** Parse the product description into requirements, classify relevant concerns, identify consequential unanswered questions (§§6–8). Ask only when needed.
+3. **Contract and decide.** Decompose substantial work as Project → Milestone → Workstream → Contract → Atomic Unit → Evidence; establish scope, acceptance and constraints. Conduct the one Helper selection flow under §0 after understanding and before scaffolding; honor prior choice, Core-only and noninteractive defaults. Preserve existing stack/conventions or choose a mature appropriate stack (§9).
+4. **Establish minimum control plane.** Create the minimum sufficient conventional structure (§§10–12); establish PRODUCT, ARCHITECTURE, QUALITY, STATUS, IDEAS and README. Add DESIGN, SECURITY, DELIVERY, ADRs and work Contracts only when justified. Establish safe environment configuration and .gitignore; preserve immutable guidance under §0.
+5. **Implement and make executable.** Establish discoverable setup/dev/check/test/build/ci commands, appropriate formatting/lint/type/static checks, meaningful tests, CI when appropriate. Build a minimal runnable/working foundation when the request implies a new application; no scaffolding theater. Preserve user work and existing functioning tooling.
+6. **Verify and review.** Actually run available setup/check/test/build/CI-equivalent commands; fix bootstrap-created failures when possible, verify no regressions and review all changes; perform §81 self-review. Record scoped evidence and limitations; files alone do not prove completion.
+7. **Document and generate agent kernel.** Update canonical owners and STATUS; generate final concise root AGENTS.md from verified commands and structure (not intention), including only installed Helper routes; tiny vendor adapters only when needed.
+8. **Checkpoint and handoff/continue.** Establish/update concise CONTINUITY with exact resume action and known-good verification; use optional WORK.json when scale warrants. Report decisions, evidence and limitations per §82. Soft-checkpoint at meaningful transitions, emit Transition Briefs at substantial Contract/Milestone boundaries, distinguish Next recommended phase and Exact next action, and continue authorized unblocked work automatically.
+9. **Respect ongoing boundaries.** Stop only at hard checkpoints, genuine external blockers, completed authorized objectives or explicit stop. Under context pressure persist before exhaustion and compact/reset/continue if supported. Cold successors verify predecessor claims against Git and executable checks before continuing. Repository, not chat, is durable memory.
 
-The bootstrap process MUST follow this lifecycle:
-
-```text
-1. Inspect
-2. Understand
-3. Classify
-4. Contract
-5. Decide
-6. Scaffold
-7. Implement foundation
-8. Verify
-9. Review
-10. Document
-11. Generate agent kernel
-12. Handoff
-```
-
-Each phase is defined below.
+Sections 5–8, 9–12 and 40–48 supply the detailed phase requirements; §§49–51 supply only the project-type differences.
 
 ---
 
@@ -1386,50 +1309,9 @@ If `CONTINUITY.md` conflicts with a canonical document, the canonical owner wins
 
 ## Required `docs/CONTINUITY.md` contents
 
-Keep it short.
+Use the single canonical embedded template under “Template — `docs/CONTINUITY.md`” below. Maintain the required fields, including scoped verification states, actual Git authorization and recovery state. Keep it short; rewrite to reflect the current resume point, not a chronological diary (§38).
 
-It should contain:
-
-```md
-# Continuity
-
-> Generated operational checkpoint.
-> Canonical requirements and architecture live in their owning documents.
-
-## Active objective
-
-## Active milestone
-
-## Active workstream
-
-## Active contract
-
-## Current position
-
-## Last known good state
-
-## Current verification
-
-## Work in progress
-
-## Blocker / investigation
-
-## Next recommended phase
-
-## Exact next action
-
-## Decisions made since last checkpoint
-
-## Workspace / Git state
-
-## Last checkpoint
-```
-
-Do not turn this file into a chronological diary.
-
-When delegated or concurrent work is active, `Work in progress` MUST identify enough durable execution state to recover it, including relevant delegated scope, mutation posture, integration/unlanded state, and the exact next reconciliation or resume action. Avoid transient runtime identifiers unless they are genuinely required for recovery.
-
-Rewrite it to reflect the current resume point.
+When delegated or concurrent work is active, Work in progress MUST identify enough durable execution state to recover it, including relevant delegated scope, mutation posture, integration/unlanded state and exact next reconciliation or resume action. Avoid transient runtime identifiers unless genuinely required for recovery.
 
 ---
 
@@ -1991,7 +1873,7 @@ Keep it short.
 
 Do not append an endless chronological progress diary.
 
-Git history, issues, pull requests, releases, and ADRs preserve history better.
+Git history, issues, pull requests, releases, and ADRs preserve history better. Apply Section 38's preservation and current-state rules before consolidating.
 
 ---
 
@@ -2015,7 +1897,7 @@ It answers:
 
 Rewrite it at meaningful soft checkpoints.
 
-Do not append an endless history.
+Do not append an endless history. Apply Section 38's preservation rules; retain the exact resume state and all unresolved gates.
 
 ---
 
@@ -2203,12 +2085,12 @@ Small fixes do not require work files.
 
 # 12. Recommended initial file tree
 
-A typical greenfield repository should converge toward:
+A typical greenfield repository should converge toward the following. The protocol location shown is the full local-copy option; other adoption methods under §0 are equally valid when applicable guidance is available:
 
 ```text
 project/
 │
-├── ADP.md
+├── ADP.md                       # optional full local-copy adoption
 ├── AGENTS.md
 ├── README.md
 ├── .gitignore
@@ -2310,13 +2192,15 @@ Exact names depend on stack.
 
 Do NOT destroy unknown untracked files casually.
 
-They may contain user work.
+They may contain user work, secrets, uncommitted agent output, or the only copy of a recovery artifact.
 
 If an unknown untracked file blocks work:
 
-- inspect it;
-- preserve it;
+- inspect **safe metadata first** without printing secrets;
+- preserve it and check for active processes, worktrees, references, and ownership;
 - ask if its purpose cannot be safely inferred.
+
+For bounded, itemized scratch cleanup, follow the workspace hygiene procedure in section 15. An ignored file is **not** necessarily disposable.
 
 ## 14.4 Ambiguous valuable artifacts
 
@@ -2351,39 +2235,51 @@ Default:
 
 ---
 
-# 15. Local agent workspace state
+# 15. Local agent workspace state and scratch hygiene
 
-Do not pollute the repository with ephemeral reasoning logs.
+Do not pollute the repository root with ephemeral reasoning logs, probes, ad-hoc scripts, test output, generated diffs, or agent scratch files.
 
-If the harness or workflow benefits from local transient state, use a dedicated ignored directory such as:
-
-```text
-.agent/
-```
-
-Possible contents:
+**Default convention (adapt to an existing equivalent):** create non-secret temporary work under the already-ignored `.agent/scratch/<contract-id>/<purpose>/` (or `.agent/scratch/<work-unit>/<purpose>/` if no Contract exists). Other local state may use `.agent/tmp/`, `.agent/cache/`, or `.agent/local-notes/` only when needed; do not generate empty ceremonial directories. Separate simultaneous agents' writable scratch paths or worktrees. Don't use root `scratch_*` names as a routine workspace. If a tool requires a root temporary file, use a uniquely named, short-lived, ignored path and relocate or remove it once safe.
 
 ```text
-.agent/
-├── scratch/
-├── evidence/
-├── tmp/
-└── local-notes/
+.agent/                             # normally ignored; local and disposable only when proven
+└── scratch/
+    ├── C092/mysql-rehearsal/
+    └── C085/feed-probe/
+.project/                           # optional, small TRACKED authoritative operational state
+docs/work/evidence/                # example only: durable, reviewed NON-SECRET proof, if project uses this layout
 ```
 
-Default `.gitignore`:
+`.agent/` is **not** durable project memory or a security boundary. Do not store authoritative work state only there, and never assume ignoring it makes passwords, private data, backups, or keys safe. Place protected secrets and sensitive dumps in access-controlled operator locations; avoid copying them into Git, issue reports, logs or shared handoffs. Promote useful **sanitized** findings to the project's existing canonical code/test/evidence/Contract/continuity owner. Do not promote raw scratch indiscriminately.
+
+## 15.1 Ignore rules and portability
+
+Use the project's existing `.gitignore` conventions, inspect tracked filenames before expanding rules, and keep ignores **scoped** rather than hiding arbitrary source trees. For new projects a minimal example is:
 
 ```gitignore
 .agent/
+# Optional ONLY when legacy scratch output actually exists in the project root:
+/scratch_*
+/scratch-*
 ```
 
-Do not store authoritative project facts only inside `.agent/`.
+**`/scratch_*` matches root-level files AND directories** (for example `scratch_probe.php` and `scratch_d002/`); **`/scratch_*/` matches directories only** and misses loose files. Add project-specific exact patterns for `tmp/`, `temp/`, private environment files and test runtimes only after checking what they would hide; do NOT blanket-ignore `/config/`, `/worktrees/`, all `*.pem`, or other possibly tracked project data. Existing tracked files remain tracked regardless of new ignore rules.
 
-`.agent/` is ephemeral/local and should normally be ignored.
+Validate prospective rules on real representative paths with `git check-ignore -v -- <path>`, `git ls-files`, and `git status --short`; ensure legitimate source, sample config, evidence and release artifacts are not accidentally concealed. Never use `git add -f` on ignored temporary or credential files without separate justified review.
+
+## 15.2 Scratch inventory and safe cleanup
+
+Before broad cleanup or handing an agent's workspace to another agent:
+
+1. **Inventory each writable worktree separately**, without mutations: `git status --porcelain=v1 -uall`, `git worktree list --porcelain`, `git ls-files --others --exclude-standard`, and a **bounded** `git ls-files --others --ignored --exclude-standard` when useful. Record only safe metadata (relative path, file count/size/age, tracked/ignored state, owning agent/Contract and active dependencies). Avoid following symlinks/junctions outside the repository and avoid printing sensitive file contents.
+2. **Classify** `KEEP_ACTIVE` (running agent/runtime, unresolved WIP), `KEEP_DURABLE` (unique patches, tests, recovery evidence), `PRIVATE_SECRET` (credentials, dumps, keys), `MOVE_EPHEMERAL` (still-useful non-secret probes), `DELETE_CANDIDATE` (clearly redundant, reproducible output), or `UNKNOWN`. Treat `UNKNOWN` and `PRIVATE_SECRET` as preserve-by-default.
+3. **Preserve first:** before moving a file, check script references, any open process/database dependence, whether another worktree owns it, and whether it is the last copy. Keep sensitive artifacts out of versioned archive/evidence. If material must be displaced, quarantine at exact scoped paths with a recoverable manifest and verified integrity, under the project's retention/access policy.
+4. **Clean proportionally:** an agent MAY remove its own clearly identified, non-secret, reproducible disposable outputs within the existing Authorization Envelope once no test/job uses them. Unknown user/other-agent files, backups, source DBs, secrets, ambiguous evidence, and large runtime directories MUST NOT be bulk-deleted based on names, age, ignore status, or a passing test; propose an itemized action and obtain owner authorization when needed. Never run `git clean -fdx`, broad recursive wildcard deletes, or `reset --hard` as a scratch cleanup shortcut.
+5. **Verify and resume:** confirm Git status and important tests/worktrees unchanged; record only a concise sanitized result and exact deferred cleanup candidates in the existing continuity/evidence channel. Cleanup does not suspend another authorized Contract or create a mandatory tracking document.
+
+This workflow is **conditional** when scratch, cleanup or multi-agent handoffs actually matter; it is not a new mandatory manifest, scheduled job, command, or routine permission gate.
 
 By contrast, `.project/` is reserved for small, structured, **tracked operational metadata** that must survive agent/session replacement, such as optional `WORK.json`.
-
-Any durable information discovered during work must be promoted to the correct canonical document, test, configuration, issue, or code.
 
 ---
 
@@ -2952,23 +2848,7 @@ Do not update unrelated docs for cosmetic completeness.
 
 # 37. Avoid documentation duplication
 
-Bad:
-
-```text
-README contains exact architecture
-ARCHITECTURE repeats it
-AGENTS repeats it
-CLAUDE repeats it
-```
-
-Good:
-
-```text
-ARCHITECTURE.md = canonical architecture
-README.md       = short human overview + link
-AGENTS.md       = agent pointer + critical invariants
-CLAUDE.md       = tiny adapter to AGENTS.md
-```
+Follow §2.1 and §11: ARCHITECTURE owns architecture; README is the short human overview/link, AGENTS the router and critical invariants, CLAUDE/GEMINI/other vendor files tiny adapters. Do not repeat exact architecture or rules in each.
 
 ---
 
@@ -2977,6 +2857,8 @@ CLAUDE.md       = tiny adapter to AGENTS.md
 `docs/STATUS.md` should stay compact.
 
 Update it at meaningful milestones, not after every command.
+
+Current-state documents (especially STATUS and CONTINUITY) MUST replace superseded operational narration at meaningful checkpoints, not accumulate a chronological diary. Keep current blockers, unresolved decisions, unlanded work, exact verification scope/revision and recovery facts visible. Before removing historical text, identify unique facts and preserve them in the appropriate existing durable owner (Contract/evidence, ADR, issue or recoverable Git revision); verify references and recovery. Git history suffices only when the material is actually recoverable there and remains discoverable when needed. Never discard unknown, uncommitted, sensitive or unresolved material to meet a size target. If safe consolidation is outside current authority or uncertain, route the current section explicitly, preserve the remainder and record the targeted follow-up. No arbitrary line/token limit, no mandatory archive, no second status file or routine whole-repository audit.
 
 A good `STATUS.md` lets a new human or agent answer in under a minute:
 
@@ -3011,30 +2893,7 @@ Do not derail the current task to implement them without approval when they repr
 
 # 40. Working lifecycle after bootstrap
 
-Generate `AGENTS.md` so future agents follow this operational lifecycle:
-
-```text
-LOAD / UNDERSTAND
-        ↓
-CONTRACT
-        ↓
-IMPLEMENT ATOMIC UNIT
-        ↓
-VERIFY
-        ↓
-REVIEW
-        ↓
-CHECKPOINT
-        ↓
-MORE AUTHORIZED WORK?
-    ┌─────────────┐
-   YES            NO
-    │              │
-    ▼              ▼
-CONTINUE       FINAL HANDOFF
-```
-
-`CHECKPOINT` normally means persist state and continue. It does not imply waiting for the user.
+Generate AGENTS.md to route agents through UNDERSTAND → CONTRACT → IMPLEMENT ATOMIC UNIT → VERIFY → REVIEW → CHECKPOINT → CONTINUE when more authorized work remains, otherwise FINAL HANDOFF (§§41–48). CHECKPOINT normally means persist state and continue, not wait for user approval.
 
 ---
 
@@ -3248,73 +3107,15 @@ If something cannot be verified, report it as `NOT AVAILABLE` or `NOT RUN`.
 
 # 49. Bootstrap sequencing for greenfield projects
 
-Use approximately this sequence:
-
-```text
-1. inspect workspace
-2. parse user product description
-3. identify critical unanswered questions
-4. ask only if necessary
-5. choose stack
-6. establish PRODUCT.md
-7. establish architecture
-8. create skeleton source structure
-9. create executable setup/dev/check/test/build/ci surface
-10. add minimal working implementation
-11. add tests
-12. add formatter/linter/type checks as appropriate
-13. add CI
-14. add conditional DESIGN/SECURITY/DELIVERY docs
-15. add README
-16. verify commands
-17. self-review
-18. generate concise AGENTS.md from verified reality
-19. generate tiny harness adapters if useful
-20. establish/update CONTINUITY.md
-21. create/update optional .project/WORK.json when project scale warrants it
-22. update STATUS.md
-23. handoff or continue automatically if authorized work remains
-```
-
-Important:
-
-Generate the final `AGENTS.md` **after** actual commands and structure have been verified, so it documents reality rather than intention.
+Follow the authoritative lifecycle in §4. With an empty workspace, choose the smallest appropriate stack, establish a runnable foundation and verify it before generating final AGENTS.md. Do not invent unapproved scope or force unnecessary control-plane artifacts. Apply the Helper selection flow before scaffolding; use the conditional documents and optional ledger only when justified.
 
 ---
 
 # 50. Bootstrap sequencing for existing repositories
 
-If files/code already exist:
+Follow §4, with these existing-project differences: inspect without destructive changes; identify existing conventions and agent/rule files, run existing setup/tests if practical, and identify documentation conflicts. Preserve the existing stack, command surface and user modifications; add missing control documents incrementally, consolidate duplicate rules (§51), and improve quality gates only where justified. Reconstruct/update active contracts and optional WORK.json when useful. Verify no regressions; refresh AGENTS.md, STATUS and CONTINUITY from actual state, then continue authorized work or hand off.
 
-```text
-1. inspect without destructive changes
-2. identify existing conventions
-3. run existing setup/tests if practical
-4. locate existing agent/rule files
-5. identify documentation conflicts
-6. preserve existing stack and command surface
-7. add missing control documents incrementally
-8. consolidate duplicate rules
-9. create/refresh AGENTS.md
-10. improve quality gates only where justified
-11. preserve user modifications
-12. verify no regressions
-13. reconstruct/update active contracts and optional WORK.json when useful
-14. update CONTINUITY.md with the exact resume point
-15. update STATUS.md
-16. continue automatically if authorized work remains; otherwise handoff
-```
-
-Do NOT:
-
-- wipe the repository;
-- replace working tooling merely to match this template;
-- rename every directory to your preferred convention;
-- replace CI providers without need;
-- delete unfamiliar user files;
-- convert architecture wholesale unless explicitly requested.
-
-This specification is an operating model, not an excuse for forced migration.
+Do NOT wipe the repository, replace functioning tooling merely to match this template, rename directories to preferred conventions, replace CI providers without need, delete unfamiliar user files or convert architecture wholesale unless explicitly requested. ADP is not an excuse for forced migration.
 
 ---
 
@@ -3361,6 +3162,10 @@ Do NOT leave placeholders that should have been resolved during bootstrap.
 ## Project
 
 <1-3 sentences describing the project and its purpose.>
+
+## Adopted ADP
+
+Record the actual adopted ADP version, source, approved immutable revision and access method/path; identify unknown/local provenance. Retrieve full applicable requirements from this adopted source when needed.
 
 ## Repository map
 
@@ -3419,6 +3224,9 @@ For delegated work:
 Delegation does not expand the Authorization Envelope or create routine user
 approval gates.
 
+## Installed ADP Helpers (only if selected)
+List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Resolve local routes and triggers first. Never prefetch bodies in the same batch as route checks. Skip unrelated bodies during recovery. Activate only relevant installed guidance; on-demand requires explicit user request. Missing guidance: report and offer separate adoption. Read-only Helper Actions create no target/source files, including ignored scratch; never borrow another workspace’s baseline. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists. For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), inspect or audit read-only; explicit scoped lifecycle changes preserve records and companion software.
+
 ## Cold-start / resume
 
 When entering with no prior conversation:
@@ -3454,7 +3262,8 @@ Use verification states: VERIFIED / FAILED / NOT RUN / NOT AVAILABLE.
 
 - Never expose or commit secrets.
 - Do not discard unrelated user changes.
-- Do not delete unknown untracked user files.
+- Keep temporary agent files under ignored `.agent/scratch/<contract-id>/<purpose>/` (or an existing equivalent), not loose root scratch files; section 15 governs conditional inventory/cleanup.
+- Never delete unknown untracked user/agent files, active local runtimes, backups or credential-bearing material as generic scratch.
 - Tracked obsolete files may be removed normally when the change requires it; Git is the recovery mechanism.
 - Ask before destructive production/shared operations, history rewrites, force pushes, publishing, paid provisioning, credential rotation, or production deployment.
 - <project-specific safety boundaries>
@@ -3490,315 +3299,39 @@ Keep the final generated file concise.
 
 # 53. Template — `docs/PRODUCT.md`
 
-```md
-# Product
-
-## Problem
-
-## Target users
-
-## Goals
-
-## Non-goals
-
-## Primary workflows
-
-## Functional requirements
-
-## Non-functional requirements
-
-## Acceptance criteria
-
-## Domain terminology
-
-## Assumptions
-
-## Open product questions
-```
-
-Populate with actual known information.
-
-Do not invent major product requirements without support.
-
----
+Portable outline: problem; target users; goals/non-goals; primary workflows; functional and non-functional requirements; acceptance criteria; domain terminology; assumptions; open product questions. Populate with known information; do not invent major product requirements without support.
 
 # 54. Template — `docs/ARCHITECTURE.md`
 
-```md
-# Architecture
-
-## System overview
-
-## Context
-
-## Components
-
-## Boundaries and responsibilities
-
-## Data flow
-
-## Persistence
-
-## External integrations
-
-## Runtime / deployment topology
-
-## Failure handling
-
-## Observability
-
-## Security-relevant architecture
-
-## Architectural invariants
-
-## Known technical debt
-
-## Architecture decisions
-
-See `docs/adr/`.
-```
-
-Use only relevant sections.
-
----
+Portable outline: system overview/context; components; boundaries and responsibilities; data flow; persistence; integrations; runtime/deployment topology; failure handling; observability; security-relevant architecture; invariants; known technical debt; architecture decisions (see docs/adr/). Use only relevant sections.
 
 # 55. Template — `docs/QUALITY.md`
 
-```md
-# Quality strategy
-
-## Quality goals
-
-## Validation layers
-
-### Static checks
-
-### Unit tests
-
-### Integration tests
-
-### Contract/schema tests
-
-### End-to-end tests
-
-### Accessibility
-
-### Security
-
-### Performance
-
-## Standard quality commands
-
-## Test data and fixtures
-
-## Mocking / fakes policy
-## Required pre-merge gate
-
-## Known gaps
-```
-
-Remove irrelevant sections rather than filling them with noise.
-
----
+Portable outline: quality goals; applicable static/unit/integration/contract/schema/end-to-end/accessibility/security/performance checks; commands; test data/fixtures; mocking/fakes policy; required pre-merge gate; known gaps. Remove irrelevant sections.
 
 # 56. Template — `docs/STATUS.md`
 
-```md
-# Project status
-
-## Current milestone / phase
-
-## Recently completed
-
-## In progress
-
-## Blocked
-
-## Next recommended phase
-- Outcome:
-- Why next:
-- First action:
-
-## Known issues
-
-## Last verified
-
-- Date:
-- Revision:
-- Verification:
-```
-
-Keep this a current snapshot.
-
----
+Portable outline: current milestone/phase; recently completed; in progress; blocked; next recommended phase (outcome, why next, first action); known issues; last verified (date, revision, verification). Keep a current snapshot.
 
 # 57. Template — `docs/IDEAS.md`
 
-```md
-# Ideas
-
-This file contains unapproved future improvements.
-
-Items here are not committed scope.
-
-## Candidate ideas
-
-### <Title>
-
-- Status: candidate
-- Expected value:
-- Effort: S / M / L
-- Risk / tradeoff:
-- Dependencies:
-- Source / date:
-
-#### Problem or opportunity
-
-#### Proposed direction
-```
-
-Use statuses:
-
-```text
-candidate
-accepted
-deferred
-rejected
-```
-
-Move accepted work into the relevant product/work contract rather than treating `IDEAS.md` itself as the implementation plan.
-
----
+Unapproved future improvements, not committed scope. For each candidate: title; status (candidate/accepted/deferred/rejected); expected value; effort S/M/L; risk/tradeoff; dependencies; source/date; problem/opportunity; proposed direction. Move accepted work into product/work contracts, not an IDEAS implementation plan.
 
 # 58. Template — `docs/DESIGN.md`
 
-Create only if relevant.
-
-```md
-# Design system
-
-## Experience principles
-
-## Information architecture
-
-## Layout and responsive behavior
-
-## Design tokens
-
-## Typography
-
-## Color semantics
-
-## Spacing
-
-## Components
-
-## Interaction patterns
-
-## Loading states
-
-## Empty states
-
-## Error states
-
-## Success states
-
-## Forms and validation
-
-## Keyboard interaction
-
-## Accessibility
-
-## Motion
-
-## Content and voice
-
-## Reference screens / flows
-```
-
----
+Only if relevant: experience principles; information architecture; responsive layout; design tokens; typography; color semantics; spacing; components; interactions; loading/empty/error/success states; forms/validation; keyboard/accessibility; motion; content/voice; reference screens/flows.
 
 # 59. Template — `docs/SECURITY.md`
 
-Create only if relevant.
-
-```md
-# Security model
-
-## Security goals
-
-## Trust boundaries
-
-## Authentication
-
-## Authorization
-
-## Sensitive data
-
-## Secrets
-
-## Input and output boundaries
-
-## Logging restrictions
-
-## External integrations
-
-## Dependency security
-
-## Security validation
-
-## Known risks
-
-## Incident / recovery considerations
-```
-
----
+Only if relevant: security goals; trust boundaries; authentication/authorization; sensitive data/secrets; I/O boundaries; logging restrictions; integrations; dependency security; validation; known risks; incident/recovery considerations.
 
 # 60. Template — `docs/DELIVERY.md`
 
-Create only if relevant.
-
-```md
-# Delivery
-
-## Environments
-
-## Configuration
-
-## Build artifact
-
-## Release process
-
-## Deployment process
-
-## Database migrations
-
-## Smoke validation
-
-## Rollback
-
-## Observability after release
-
-## Recovery / troubleshooting
-```
-
----
+Only if relevant: environments; configuration; build artifact; release/deploy process; DB migrations; smoke validation; rollback; post-release observability; recovery/troubleshooting.
 
 # 61. Template — ADR index
 
-If `docs/adr/` is created, optionally create:
-
-```md
-# Architecture Decision Records
-
-Use ADRs for significant, difficult-to-reverse, or historically important
-technical decisions.
-
-Do not create ADRs for routine implementation details.
-
-Accepted ADRs are historical records. If a decision changes, add a new ADR
-that supersedes the old one rather than rewriting accepted history.
-```
+If docs/adr/ exists, optionally create an index. ADRs are for significant, difficult-to-reverse or historically important technical decisions, not routine implementation. Accepted ADRs are historical records; supersede rather than rewrite accepted history. Full convenience templates remain in upstream templates/, but these outlines work offline.
 
 ---
 
@@ -3807,8 +3340,10 @@ that supersedes the old one rather than rewriting accepted history.
 ```md
 # Continuity
 
-> Generated operational checkpoint. Canonical product, architecture, design,
-> quality, security, and delivery facts live in their owning documents.
+> Current cold-resume snapshot. Canonical product, architecture, design, quality,
+> security and delivery facts live in their owning documents. Replace superseded
+> narration; preserve unresolved gates, unlanded work, scoped verification and
+> unique recovery facts before consolidation (ADP §38).
 
 ## Active objective
 
@@ -3842,9 +3377,20 @@ that supersedes the old one rather than rewriting accepted history.
 ## Workspace / Git state
 
 ## Last checkpoint
+
+## Git authorization and recovery
+
+- Initialized:
+- Branch:
+- HEAD (SHA or unborn):
+- Staged / unstaged / untracked changes:
+- Commit authorization and source:
+- Automatic checkpoint commits:
+- Push authorization:
+- Next safe action:
 ```
 
-Keep it concise enough for a cold agent to read immediately.
+Keep it concise enough for a cold agent to read immediately. Derive the standalone convenience template from this single embedded source.
 
 ---
 
@@ -4185,243 +3731,57 @@ If deployment/release behavior changes:
 
 # 81. Project bootstrap self-review
 
-Before finalizing the bootstrap, review against these questions.
+Before finalizing, review:
 
 ## Product
-
-- Do we know what we are building?
-- Are goals and non-goals explicit?
-- Are acceptance criteria useful?
+Known product, explicit goals/non-goals, useful acceptance criteria.
 
 ## Repository
-
-- Is the structure conventional?
-- Is setup reproducible?
-- Are generated/local files handled correctly?
+Conventional structure, reproducible setup, correct generated/local file handling.
 
 ## Agent usability
-
-- Can an agent discover commands immediately?
-- Is `AGENTS.md` concise?
-- Is information routed to canonical owners?
-- Are vendor-specific files just adapters?
+Discoverable commands, concise AGENTS.md, canonical routing, vendor files only adapters.
 
 ## Quality
-
-- Do meaningful tests exist?
-- Are checks executable?
-- Is there a CI-equivalent gate?
+Meaningful tests, executable checks, CI-equivalent gate.
 
 ## Safety
-
-- Are secrets protected?
-- Are destructive actions gated?
-- Are user files protected?
-- Is deletion policy Git-aware rather than archive-everything?
+Protected secrets/user files, gated destructive actions, Git-aware deletion rather than archive-everything.
 
 ## Documentation
-
-- Is documentation proportional?
-- Is there duplication?
-- Does `STATUS.md` reflect current reality?
+Proportional, no unnecessary duplication, STATUS reflects current reality.
 
 ## Delivery
-
-- Can an artifact be built?
-- Is deployment controlled?
-- Is rollback described if applicable?
+Buildable artifact where applicable, controlled deployment, rollback described if applicable.
 
 ---
 
 # 82. Required final bootstrap report
 
-When finished, report to the user in a concise form.
-
-Use a structure similar to:
-
-```text
-Bootstrap complete.
-
-Created/updated:
-- ...
-
-Architecture:
-- ...
-
-Standard commands:
-- Setup: ...
-- Dev: ...
-- Check: ...
-- Test: ...
-- Build: ...
-- CI: ...
-
-Verification:
-- VERIFIED: ...
-- FAILED: ...
-- NOT RUN: ...
-- NOT AVAILABLE: ...
-
-Important decisions:
-- ...
-
-Continuity:
-- Active contract: ...
-- Last known good state: ...
-- Exact next action: ...
-
-Open questions/risks:
-- ...
-
-Next recommended step:
-- ...
-```
-
-Do not dump internal reasoning.
-
-Report decisions and evidence.
+Report concise decisions and actual evidence, not internal reasoning:
+- Created/updated files and architecture.
+- Standard commands: setup, dev, check, test, build, CI.
+- Verification: VERIFIED / FAILED / NOT RUN / NOT AVAILABLE.
+- Important decisions; continuity: active contract (if present), last known-good state, exact next action.
+- Open questions/risks and next recommended step.
 
 ---
 
 # 83. Research-backed rationale for this standard
 
-This bootstrap is based on the following broad conclusions from current coding-agent and software-engineering guidance:
-
-1. A concise repository-level agent instruction file is useful as an operational entry point.
-2. `AGENTS.md` is increasingly used as a cross-agent repository instruction convention.
-3. Hierarchical/local instructions are useful when a subtree genuinely has specialized rules.
-4. Vendor-specific instruction files should be adapters, not divergent full copies.
-5. Large persistent context files consume agent attention and should stay concise.
-6. Machine-enforceable rules belong in formatters, linters, compilers, tests, and CI.
-7. Architecture decision records preserve historical reasoning better than bloating current-state architecture docs.
-8. Git should be used as the primary recovery mechanism for intentionally deleted tracked source.
-9. Unknown untracked user files deserve stronger protection than ordinary tracked obsolete code.
-10. Product intent, architecture, quality strategy, current state, and future ideas are distinct concerns and should not share one undifferentiated Markdown log.
-
-Useful public references that informed this standard include:
-
-- AGENTS.md open convention: https://agents.md/
-- OpenAI Codex AGENTS.md guidance: https://developers.openai.com/codex/agent-configuration/agents-md
-- Anthropic Claude Code project memory/instruction guidance: https://code.claude.com/docs/en/memory
-- GitHub Copilot repository custom instructions: https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot
-- Cursor rules guidance: https://cursor.com/docs/context/rules
-- Gemini CLI project context: https://geminicli.com/docs/cli/gemini-md/
-- Microsoft ADR guidance: https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record
-- OWASP Secrets Management Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
-- Git restore/history documentation: https://git-scm.com/docs/git-restore
-- Twelve-Factor App principles: https://12factor.net/
-
-- OpenAI, "Harness engineering: leveraging Codex in an agent-first world":
-  https://openai.com/index/harness-engineering/
-- OpenAI, "An open-source spec for Codex orchestration: Symphony":
-  https://openai.com/index/open-source-codex-orchestration-symphony/
-- OpenAI, "A practical guide to building agents":
-  https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/
-- OpenAI, "Running Codex safely at OpenAI":
-  https://openai.com/index/running-codex-safely/
-- Anthropic, "Effective harnesses for long-running agents":
-  https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-- Anthropic, "Scaling Managed Agents: Decoupling the brain from the hands":
-  https://www.anthropic.com/engineering/managed-agents
-- Gemini CLI, project context hierarchy:
-  https://geminicli.com/docs/cli/gemini-md/
-
-These references are background rationale.
-
-Future coding agents do NOT need to browse them during ordinary work unless the relevant convention has changed or verification is necessary.
+Extended non-normative rationale and historical references are maintained in upstream docs/RESEARCH.md. No network access or background reading is required for Core operation. The applicable requirements above remain controlling.
 
 ---
 
 # 84. Bootstrap directive to the executing agent
 
-If you are an AI coding agent reading this file because a user asked you to bootstrap the repository, execute the following now:
-
-1. Apply the reading policy: read all REQUIRED material, determine applicability of CONDITIONAL sections, and read every applicable normative requirement before acting. Defer only genuinely REFERENCE-only material that is irrelevant to this bootstrap.
-2. Inspect the workspace without destroying anything.
-3. Determine whether the repository is greenfield or existing.
-4. Parse the user's project description into product requirements.
-5. Identify only consequential unanswered questions.
-6. Ask only if a consequential ambiguity cannot safely be resolved.
-7. Preserve existing stack/conventions when this is an existing repository.
-8. For greenfield work, choose a mature appropriate stack.
-9. Create the minimum sufficient repository structure.
-10. Establish `docs/PRODUCT.md`.
-11. Establish `docs/ARCHITECTURE.md`.
-12. Establish `docs/QUALITY.md`.
-13. Establish `docs/STATUS.md`.
-14. Establish `docs/IDEAS.md`.
-15. Create `docs/DESIGN.md`, `docs/SECURITY.md`, `docs/DELIVERY.md`, `docs/adr/`, and `docs/work/` only when justified.
-16. Establish a small discoverable command surface for setup/dev/check/test/build/ci.
-17. Add appropriate formatting/lint/type/static checks.
-18. Add meaningful tests.
-19. Add or integrate CI when appropriate.
-20. Add safe environment configuration and `.gitignore`.
-21. Build a minimal runnable/working foundation rather than only empty scaffolding when the user's request implies a new application.
-22. Actually run setup/check/test/build/ci-equivalent commands that are available.
-23. Fix bootstrap-created failures when possible.
-24. Review all changes.
-25. Generate the final concise root `AGENTS.md` from the **verified repository reality**.
-26. Generate only tiny vendor adapters when needed.
-27. Update `docs/STATUS.md`.
-28. Report verification evidence and remaining limitations.
-29. Do not declare success merely because files exist.
-30. Infer and honor the user's Authorization Envelope.
-31. Default to HIGH autonomy unless the user requests otherwise.
-32. Do not ask for routine "continue" acknowledgements.
-33. Decompose substantial work as Project → Milestone → Workstream → Contract → Atomic Unit → Evidence.
-34. Maintain `docs/CONTINUITY.md` as a concise cold-resume packet.
-35. Use optional `.project/WORK.json` for substantial multi-contract projects.
-36. Create soft checkpoints at meaningful transitions and continue automatically.
-37. Emit Transition Briefs at meaningful Contract/Milestone boundaries without turning ordinary continuation into an approval gate.
-38. Distinguish the human-scale Next recommended phase from the agent-scale Exact next action.
-39. Stop only for hard checkpoints, genuine external blockers, completed authorized objectives, or explicit user instruction.
-40. When context pressure rises, persist state before exhaustion and use compaction/reset/continuation if the harness supports it.
-41. On a cold start, verify the predecessor's claims against Git and executable checks before continuing.
-42. Treat the repository—not the chat session—as durable project memory.
+If the user asked you to bootstrap a repository, execute the authoritative lifecycle in §4 now, applying §0's reading policy and the relevant project-type differences in §§49–51. Complete §81 self-review and §82 evidence-based report. All applicable autonomy, work, verification, continuity and safety requirements remain binding. Do not turn this directive into a second checklist.
 
 ---
 
 # 85. Final principle
 
-Build repositories so that the correct behavior is obvious.
-
-Prefer:
-
-```text
-clear product intent
-+
-clear architecture
-+
-small agent instructions
-+
-executable commands
-+
-tests
-+
-CI
-+
-safe defaults
-+
-single sources of truth
-```
-
-over:
-
-```text
-huge prompts
-+
-duplicated rules
-+
-manual conventions
-+
-agent guesswork
-+
-documentation drift
-```
-
-The purpose of this system is not to make an AI "remember everything."
-
-The purpose is to make the repository itself **legible, testable, recoverable, and hard to misunderstand** for both humans and AI agents.
+Build repositories whose correct behavior is obvious: clear product intent and architecture, concise agent instructions, executable commands, tests, CI, safe defaults and single sources of truth rather than huge prompts, duplicated rules, manual conventions, guesswork and documentation drift. The repository itself must be **legible, testable, recoverable, and hard to misunderstand**, not a demand that an AI remember everything.
 
 ---
 

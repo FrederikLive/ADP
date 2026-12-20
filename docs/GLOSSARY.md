@@ -32,3 +32,5 @@
 **Routing Mode:** `advisory` (recommend only), `harness_native` (supported native operations), `external` (separate authorized runtime).  
 **Resource Profile:** optimization preference that never waives budget, privacy, security or verification requirements.  
 **Model Failover:** checked continuation by an eligible successor after safe persistence and cold-start verification; not implicit in ordinary API fallback.
+
+**ADP Helper:** optional project-local Markdown guidance, explicitly adopted and routed via AGENTS.md; no extra authority. **Helper catalogue:** upstream discovery list; not a runtime registry. **Helper activation:** task-matched retrieval of adopted guidance, not process execution.

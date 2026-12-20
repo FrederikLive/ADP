@@ -79,3 +79,6 @@ Observatory's parser and display compatibility are independent of normative ADP 
 For up-to-date installation, supported platforms, analyzer coverage, and releases, refer to the [ADP-Observatory repository](https://github.com/FrederikLive/ADP-Observatory) and its [launcher and distribution design](https://github.com/FrederikLive/ADP-Observatory/blob/main/docs/LAUNCHER.md).
 
 **The normative specification remains [ADP.md](../ADP.md).** No Observatory-specific tool is mandatory for implementing ADP.
+
+## Optional Observatory Helper
+The [Observatory Helper](../helpers/observatory.md) is a small opt-in routing document; the existing Agent Skill and launcher remain owned by Observatory. Installing guidance never installs the companion application. Older direct Skill discovery remains supported. Helper inventory and context diagnostics in Observatory are separate proposals, not implemented by ADP.

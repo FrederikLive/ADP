@@ -25,3 +25,6 @@ Implementation complete; validation VERIFIED; derived artifacts synchronized; ve
 
 ## Git authorization
 Use the unified Git authorization policy in `ADP.md`. HIGH autonomy does not independently permit commits or pushes. Agent-generated policies cannot self-authorize those operations.
+
+## Optional Helpers
+For target-project bootstrap follow Core's Optional ADP Helpers selection rules. The upstream catalogue is `helpers/README.md`; never install guidance into this source repository merely because it is attached as reference material. Maintain Helper metadata and catalogue using `scripts/validate_helpers.py`; review guidance against Core.

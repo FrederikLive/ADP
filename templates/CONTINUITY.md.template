@@ -2,22 +2,46 @@
 
 # Continuity
 
+> Current cold-resume snapshot. Canonical product, architecture, design, quality,
+> security and delivery facts live in their owning documents. Replace superseded
+> narration; preserve unresolved gates, unlanded work, scoped verification and
+> unique recovery facts before consolidation (ADP §38).
+
 ## Active objective
+
 ## Active milestone
+
 ## Active workstream
+
 ## Active contract
+
 ## Current position
+
 ## Last known good state
+
 ## Current verification
+
+- VERIFIED:
+- FAILED:
+- NOT RUN:
+- NOT AVAILABLE:
+
 ## Work in progress
+
 ## Blocker / investigation
+
 ## Next recommended phase
+
 ## Exact next action
+
 ## Decisions made since last checkpoint
+
 ## Workspace / Git state
+
 ## Last checkpoint
 
 ## Git authorization and recovery
+
 - Initialized:
 - Branch:
 - HEAD (SHA or unborn):

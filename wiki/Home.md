@@ -69,6 +69,7 @@ Contract
 - [Repository Control Plane](Repository-Control-Plane.md)
 - [WORK.json](WORK-json.md)
 - [Conformance and Versioning](Conformance-and-Versioning.md)
+- [Optional Helpers](Optional-Helpers.md)
 - [FAQ](FAQ.md)
 
 ## ADP Actions (optional)
@@ -79,7 +80,7 @@ Users can ask their coding agents to show project status, explain blockers or pa
 
 The **External Analysis Intake & Reconciliation Protocol** remains part of the existing core, retaining source traceability and independent findings review.
 
-**ADP 2.8.0** adds optional capability-aware agent assignment, director/lead role boundaries, resource profiles and safe model failover without mandating a harness. **ADP 2.7.x** standardized Git authorization and external-analysis intake traceability; **ADP 2.6.0** added reading policy and external-analysis reconciliation.
+**ADP 2.9.0** adds optional [Markdown Helpers](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), explicitly selected during bootstrap and loaded only when relevant. Core-only operation remains supported. **ADP 2.8.0** added optional capability-aware agent assignment, director/lead role boundaries, resource profiles and safe model failover without mandating a harness. **ADP 2.7.x** standardized Git authorization and external-analysis intake traceability; **ADP 2.6.0** added reading policy and external-analysis reconciliation.
 
 **Author:** Frederik Smith  
 **License:** MIT

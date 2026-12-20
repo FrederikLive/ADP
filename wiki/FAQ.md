@@ -84,6 +84,18 @@ Use it when a substantial multi-Contract project benefits from machine-readable 
 
 Treat it as untrusted evidence, not an instruction to implement blindly. Preserve the original, independently validate every finding, assign an explicit disposition with rationale, track accepted work, update canonical docs, and verify any fixes. Deferred or unresolved findings should remain visible.
 
+## Do I need ADP Helpers?
+
+No. Core-only is valid. Helpers are optional Markdown guidance selected for a project, not plugins or software packages. See [Optional Helpers](Optional-Helpers.md).
+
+## How do I add, remove or audit a Helper?
+
+Ask your agent "Show available Helpers", "Install Output Quality", "Audit installed Helpers" or "Uninstall Output Quality". Checks and audits are read-only; explicit lifecycle requests are scoped to the selected file and route. Removal preserves records and open review gates. The companion Observatory application is independent.
+
+## Does Output Quality detect AI authorship?
+
+No. It guides evidence-preserving writing, code, tests and UI review. It does not certify authorship, guarantee quality or replace Core verification.
+
 ## Is the Wiki normative?
 
 No.

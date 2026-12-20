@@ -13,6 +13,7 @@ These are examples of what users may ask, **not ten mandatory agent procedures**
 | Understand the project | **"Show project status"**, **"What should we do next?"** |
 | Keep work moving | **"Resume the project"**, **"Prepare a handoff"** |
 | Establish evidence | **"Verify current work"** |
+| Manage Helpers | **"Show installed Helpers"**, **"Show available Helpers"**, **"Install or uninstall a Helper"** |
 | Maintain ADP | **"Check ADP for updates"**, **"Update ADP"** |
 | Visualize | **"Show Observatory"**, **"Set up Observatory"** |
 | Discover more | **"Show ADP Actions"** |
@@ -36,7 +37,8 @@ Ask **"Which agent/model should work on this Contract?"** for a read-only eligib
 | **"Verify the current work"** / "Run the project checks" | Execute existing relevant checks, report real outcomes using `VERIFIED / FAILED / NOT RUN / NOT AVAILABLE`, and distinguish them from overall project conformance. | Checks may generate local artifacts |
 | **"Audit the project"** / "Find gaps" | Review a specified scope against actual source and evidence, report findings with uncertainty. No automatic fixes unless requested. | Read-only by default |
 | **"Why did we make this decision?"** / "Explain the rationale for X" | Trace a specific decision through relevant ADRs, work contracts, canonical docs, issues and Git history when accessible; distinguish documented reasoning from inference. If there is no provenance, say so rather than inventing a rationale. | Read-only |
-| **"Check documentation consistency"** / "Find documentation drift" | Compare important project documentation, agent router, status/continuity and requirements with implementation, tests and recorded evidence. Identify concrete contradictions with file references and confidence; do not rewrite documents until requested. | Read-only |
+| **"Analyse context footprint"** / "Review context overhead" | Inspect relevant file sizes and potential unnecessary repetition; distinguish static bytes from actual prompt/token measurements. Use an approved local Observatory if requested and supported. No automatic cleanup. | Read-only |
+| **"Check documentation consistency"** / "Find documentation drift" | Compare important project documentation, agent router, status/continuity and requirements with implementation, tests and recorded evidence. Identify concrete contradictions with file references and confidence; flag historical snapshots as candidates for evidence-preserving consolidation under ADP §38; do not rewrite documents until requested. | Read-only |
 | **"What changed since the last milestone?"** / "Summarize changes since milestone X" | Establish an identifiable milestone baseline, then compare Git changes, relevant contracts, verification and decisions without claiming untracked or unavailable history was reviewed. If no reliable baseline exists, report that limitation. | Read-only |
 
 ## ADP protocol maintenance — explicitly on demand
@@ -54,6 +56,32 @@ The following requests are **not equivalent**:
 - **"Update dependencies"** targets the application's packages or tools, not ADP.
 - **"Update Observatory"** targets a separate application and its trusted release/installer channel, not ADP.
 - **"Update the project"** may mean development work, dependencies or ADP. Infer from the conversation; clarify only when that difference materially affects the result.
+
+## Optional ADP Helper management — on demand
+
+Resolve local routes and triggers first. Never prefetch bodies in the same batch as route checks. Skip unrelated bodies during recovery. Missing guidance can be offered separately. Explicit source inspection is read-only.
+
+Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files (including ignored scratch or the adopted source). Identical, correctly routed installs are no-ops; explicit lifecycle changes are scoped to the selected file and route. These are natural-language examples, not terminal commands. For any Helper, replace ICP or DWL with its unique name or ID; for example, "Install Output Quality", "Tell me about output-quality", or "Audit this output using Output Quality" (read-only audit, if installed).
+
+| Say something like… | Intended action | Default effect |
+|---|---|---|
+| **"Show installed Helpers"** / "List my Helpers" | Inspect local .helpers/ and AGENTS.md; report files, routes, versions, provenance and discrepancies. | Read-only, local |
+| **"Show available Helpers"** / "Browse Helper catalogue" | Show official catalogue at an identifiable revision; label cached/unavailable information. | Read-only |
+| **"Show all Helpers"** / "Show ADP Helpers" | Compare catalogue and local entries by ID, including custom entries and discrepancies. | Read-only |
+| **"Tell me about ICP"** / "Explain the DWL Helper" | Describe purpose, trigger, compatibility, limits and companion requirements. | Read-only |
+| **"Recommend Helpers"** / "Which Helpers suit this project?" | Recommend useful compatible options or none, considering existing procedures. | Read-only |
+| **"Check Helper updates"** / "Check ICP for updates" | Compare installed and approved available versions, compatibility and local edits; never update. | Read-only |
+| **"Check Helper compatibility"** | Compare declared ranges with actual adopted ADP; expose conflicting/unknown evidence. | Read-only |
+| **"Audit installed Helpers"** / "Check Helper health" | Inspect independent metadata, route, compatibility and source states; report evidence and suggested repairs. | Read-only, no automatic repair |
+| **"Install ICP"** / "Add the Idea Capture Helper" | Adopt selected compatible pinned guidance and register it; already identical and routed means unchanged. | Scoped modification |
+| **"Uninstall ICP"** / "Remove the Idea Capture Helper" | Remove selected guidance and route; preserve local edits, durable records and outstanding gates. | Scoped modification |
+| **"Update ICP"** / "Upgrade the DWL Helper" | Compare local bytes, baseline and approved target; preserve customizations, reconcile route. | Scoped modification |
+| **"Update all Helpers"** | Evaluate installed entries independently; update only eligible authorized items, report skipped items. | Scoped modifications |
+| **"Reinstall ICP"** / "Restore the ICP Helper" | Restore approved recorded revision by default, protect local edits; do not silently select latest. | Scoped modification |
+| **"Create a custom Helper"** | Create compatible local Markdown and register if adoption requested; record local provenance. | Scoped modification; no publication |
+| **"Use ICP for this discussion"** / "Use the DWL Helper" | Retrieve applicable installed guidance for this authorized objective; if missing, report that, offer adoption separately and continue under Core if possible. Explicit inspection of a non-installed body is not activation. | Task-dependent, not installation |
+
+"Uninstall Observatory Helper" is not "Uninstall Observatory": companion software, generated reports and historic records are independent. "Update ADP" does not update Helpers; "Update all Helpers" does not install new Helpers, upgrade Core or companions. "Check" and "audit" do not authorize repair. Approved network access only when necessary; no routine polling, automatic updates, mandatory registry or new project records. Missing optional guidance is not nonconformance. Do not fetch every Helper body to show a menu.
 
 ## Optional Observatory visualization — on demand
 
@@ -83,7 +111,7 @@ These are ordinary requests that ADP's existing work, verification and external-
 1. **Intent over exact syntax.** Say it naturally: "show me where we are" is as valid as "show project status." ADP Actions are a human-facing name for examples, not a new slash-command language, CLI parser, MCP server or proprietary tool.
 2. **Read-only versus mutating matters.** "Check", "show", "explain" and "audit" are read-only by default. "Update", "resume", "implement" and "set up" may involve changes, but only within normal authorization and safety rules. "Verify" may execute the project's real check commands and generate temporary artifacts; inspect their documented side effects before running them.
 3. **No background behavior.** No automatic version checks, release downloads, dashboard processes or periodic audits during an ordinary session merely because these examples exist.
-4. **Progressive retrieval.** Keep a tiny discovery pointer in the portable ADP/agent router. Read [UPDATING_ADP.md](UPDATING_ADP.md) only on update requests and the [Observatory skill](https://github.com/FrederikLive/ADP-Observatory/blob/main/skills/adp-observatory/SKILL.md) only on visualization requests.
+4. **Progressive retrieval.** Keep a tiny discovery pointer in the portable ADP/agent router. Read [UPDATING_ADP.md](UPDATING_ADP.md) only on update requests and the [Observatory skill](https://github.com/FrederikLive/ADP-Observatory/blob/main/skills/adp-observatory/SKILL.md) only on visualization requests; retrieve [HELPERS.md](HELPERS.md) and the official catalogue only for relevant Helper requests.
 5. **No invented results.** A command describes desired behavior, not a guarantee that a particular agent has access to the project filesystem, terminal, network, browser, release credentials, or verification tools. Report limitations honestly.
 6. **Don't duplicate shell command documentation.** Projects continue to define their real executable `setup`, `check`, `test`, `build`, and `ci` commands using ecosystem-native tools. This catalogue describes **human-to-agent requests**, not their executable command surface.
 

@@ -1,7 +1,7 @@
 # ADP.min.md — Agent Development Protocol, Compact Distribution
 
 **Protocol:** ADP — Agent Development Protocol
-**Protocol version:** 2.8.0
+**Protocol version:** 2.9.0
 **Distribution:** compact / machine-consumption
 **Canonical source:** `ADP.md`
 **Author:** Frederik Smith
@@ -29,7 +29,7 @@ Practical precedence:
 Never use ADP to override explicit project requirements or higher safety boundaries. Give each durable fact one canonical owner; repair stale derived artifacts rather than duplicating truth.
 
 ## 2. Bootstrap
-Inspect before scaffolding.
+Inspect before scaffolding. Full ADP §4 is the single authoritative bootstrap lifecycle; §§49–51 are project-type differences, §84 routes to §4. Use the generated section index in the full file for exact revision start lines. Adopt a reviewed source via full local `ADP.md`, local `ADP.min.md` with access to applicable full guidance, pinned Git submodule, attached/mounted checkout, or pinned remote reference. A local full copy is recommended when offline self-containment matters; remote/mounted/submodule adoption does not require copying the protocol into the target root. Do not copy both distributions merely for completeness. Record actual adopted version, official source, approved immutable revision and access path/method in AGENTS.md; distinguish unknown or locally modified provenance. A compact-only or remote reference is not proof of offline access to the full protocol. If required guidance is unavailable, report the limitation and pause only affected work; never claim full conformance from an incomplete source.
 
 Existing repository: inspect tree, docs, manifests/lockfiles, scripts, CI, tests, Git state/history, agent instructions, environment/deployment/config. Preserve working conventions and unrelated user work. Infer commands from executable evidence and verify them.
 
@@ -47,6 +47,23 @@ Reading classes are a retrieval policy, not a reduction in authority. MUST/SHOUL
 **Optional user-triggered visualization (non-normative):** If the user explicitly asks to "show Observatory" or visualize the project, consult the [ADP-Observatory Agent Skill](https://github.com/FrederikLive/ADP-Observatory/blob/main/skills/adp-observatory/SKILL.md) only then, with local-execution and installer trust boundaries. No routine reads, extra ADP records, or mandatory installation.
 
 **Optional user-requested ADP maintenance (non-normative):** Only when asked to check, update or migrate the project's adopted ADP version, use the [official update guide](https://github.com/FrederikLive/ADP/blob/main/docs/UPDATING_ADP.md). Checking is read-only; updating preserves project-specific state, reviews version/pin changes and verifies results within normal authorization. Never poll or migrate routinely. For examples of human requests (status, handoff, updates, Observatory), consult the [optional ADP Actions catalogue](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md) only on request. No new ADP files, mandatory CLI, or agent chores.
+
+**Retrieval map (not an exemption):** full ADP §§0–12, 49–52, 81–82, 84 for bootstrap; Work Decomposition, Continuity, Automatic Continuation, Checkpoint Commit and §§40–48 for resume; Autonomy, §§13–15, 27, 68–74 for safety; named Delegated Execution/Capability-aware Assignment for collaboration; named External Analysis for reports; §§16–25, 28, 62–65, 67, 70–71, 79 for tooling/CI; §§29–30, 35–39, 66, 75–77 for architecture/product/performance; §§31–34, 78 for UI/API/data; §§20, 26–28, 34, 67–71, 80 for delivery; §0 and §§50–51 for Helpers/migration. All applicable duties remain binding; if uncertain read the section.
+
+## 2B. Optional ADP Helpers
+Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, MUST conduct one Helper selection flow in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Catalogue browsing, recommendations, clarification and a final selection may span several turns within that flow. Once the user decides, do not reopen selection unless requested. Honor prior selection/Core-only; noninteractive defaults Core-only; preserve existing adoption. If unavailable, report and continue independent work.
+
+- [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
+- [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
+- [External Analysis](https://github.com/FrederikLive/ADP/blob/main/helpers/external-analysis.md) — Supplement Core external report reconciliation.
+- [ADP Observatory](https://github.com/FrederikLive/ADP/blob/main/helpers/observatory.md) — Request read-only visualization with an approved installation.
+- [Output Quality](https://github.com/FrederikLive/ADP/blob/main/helpers/output-quality.md) — Improve clarity, substance and evidence in engineering output.
+
+Install only selected, compatible, inspected Markdown from approved immutable revisions (prefer adopted Core revision); resolve approved full SHA, retrieve selected source there and compare installed bytes. `main` links are discovery only, not installation or execution authority. For an approved pinned revision (especially pre-release), resolve catalogue and guide paths against that revision first. Verify ID/version/compatibility/provenance, reject unsafe paths/symlinks, duplicate IDs and unknown/incompatible guidance. Store target-root `.helpers/<id>.md`, normally tracked (not in shared mounts/submodules); no directory if none selected. AGENTS.md routes only installed local path, ID/version, read-when and exact source revision/local provenance; metadata owns identity/version. Resolve local routes and triggers first. Never prefetch bodies in the same batch as route checks. Skip unrelated bodies during recovery. If unclear, check safe bounded headers only. Skip unresolved bodies. Hash without loading prose. Activate only relevant installed Helpers; on-demand requires explicit request, applicable requires matching authorized task. If absent, report not installed, offer separate adoption and continue the authorized task under Core if possible; explicit informational inspection of an approved non-installed body is not activation. No execution or additional authority, manifest, daemon, dependencies, logs or routine network/polling. Check/recommend read-only: no target or adopted-source writes, including ignored scratch; identical correctly routed install is a no-op. Authorized lifecycle changes only selected file and matching route, preserve local edits, project records, evidence and gates; no unrelated docs or quarantine moves. Use recorded approved source or explicitly authorized alternate with verified exact provenance; never borrow from other agents’/projects’ workspaces. Unreachable approved baseline = UNKNOWN. Core/higher authority win conflicts; preserve project-specific role/tooling/review rules, reconcile overlap rather than regenerate working implementations, and never silently overwrite.
+
+Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.md`, `.helpers/<id>.md`) against unintended formatter, linter auto-fix, editor save-hook, Git line-ending and clean/smudge transformations. Use scoped exclusions/attributes or other ecosystem-native controls where applicable; keep files normally tracked, preserve project-wide settings and intentional local edits. Reverify against the approved immutable source after relevant transformations, including staging/checkout when applicable. Report drift/unknown provenance honestly; do not silently restore or overwrite. Treat adopted protocol and upstream Helper sources as read-only during target-project work; do not run upstream maintainer scripts inside them or generate caches/bytecode there.
+
+For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), show/check/audit/recommend are read-only. Explicit install/update/reinstall/remove changes only selected guidance and matching routes, with compatible verified source or explicit local provenance, preserving local edits, records and gates. Resolve ambiguous identities safely, verify results and report unknowns; use does not imply adoption or companion installation. Consult [HELPERS.md](https://github.com/FrederikLive/ADP/blob/main/docs/HELPERS.md) only for relevant lifecycle detail.
 
 ## 3. Project control plane
 Create/adapt only where useful:
@@ -264,6 +281,8 @@ Deletion:
 - ambiguous valuable untracked material MAY move to `.archive/` with manifest;
 - do not archive every ordinary tracked deletion.
 
+**Scratch hygiene (conditional):** Keep agent-created probes, patches, logs and temporary files inside ignored `.agent/scratch/<contract-or-work-unit>/<purpose>/` (or the project's existing equivalent), not loose root `scratch_*` files. Proposed root ignore `/scratch_*` matches files **and** folders, whereas `/scratch_*/` misses files; check `git check-ignore -v` and avoid broad `/config/`, `/worktrees/` or `*.pem` ignores. Inspect each worktree and safe metadata before cleanup; classify active WIP, durable evidence, private secrets, movable probes, disposable outputs and unknown material. A known agent-owned reproducible nonsecret output MAY be cleaned when unused; never bulk-delete unknown/untracked/user/other-agent work, source DBs, backups, secrets or active runtimes. Preserve/quarantine ambiguous files and obtain itemized authorization when needed; never `git clean -fdx` as housekeeping. Put sanitized durable findings in canonical evidence; never leave unique state only under `.agent/`. Cleanup is conditional, not an added mandatory file/checkpoint.
+
 `.agent/` = ephemeral local state. `.project/` = durable tracked operational state when used.
 
 ## 14. Security and external side effects
@@ -280,7 +299,8 @@ Documentation reduces future uncertainty:
 - one canonical owner per durable fact;
 - update owner when reality changes;
 - link rather than duplicate;
-- keep operational snapshots short;
+- replace superseded STATUS/CONTINUITY narration at meaningful checkpoints; retain blockers, unresolved decisions, unlanded work, scoped verification/revision and recovery facts;
+- before pruning, preserve unique facts in existing canonical/evidence owners or actually recoverable Git history; verify references; never discard unknown/uncommitted/sensitive/unresolved material to meet a size target; if uncertain or unauthorized, route current section, preserve remainder, record follow-up; no mandatory archive/second status file or arbitrary limits;
 - do not log every action;
 - avoid stale master plans when contracts suffice;
 - ideas remain non-scope until authorized;
@@ -363,26 +383,26 @@ Git initialization does not authorize local commits. Local commit authorization 
 When told to apply ADP:
 1. Read project-local instructions; inspect repository/Git before edits.
 2. Apply the reading policy: read REQUIRED material, determine CONDITIONAL applicability, and follow every applicable normative requirement; defer only irrelevant REFERENCE material.
-2. Identify objective, constraints, acceptance criteria, risks.
-3. Preserve conventions/unrelated work.
-4. Establish/adapt canonical docs + concise AGENTS.md.
-5. Expose verified setup/dev/check/test/build/ci commands.
-6. Use contracts for substantial work; atomic units for implementation.
-7. Work at HIGH autonomy inside Authorization Envelope.
-8. Continue automatically across ordinary boundaries.
-9. At meaningful boundaries, show a Transition Brief without creating an approval gate.
-10. Distinguish Next recommended phase from Exact next action.
-11. Soft checkpoint to persist/continue.
-12. Stop only at hard checkpoint, genuine blocker, objective completion, explicit stop.
-13. Retry intelligently before escalation.
-14. Use VERIFIED/FAILED/NOT RUN/NOT AVAILABLE.
-15. Keep Git recoverable; protect unknown/unrelated data.
-16. Update canonical owners when durable facts change.
-17. Maintain continuity + known-good state.
-18. Under context pressure, checkpoint before exhaustion.
-19. Make repository cold-resumable.
-20. Prefer executable enforcement/repository-native state.
-21. Finish with evidence, not confidence language.
+3. Identify objective, constraints, acceptance criteria, risks.
+4. Preserve conventions/unrelated work.
+5. Establish/adapt canonical docs + concise AGENTS.md.
+6. Expose verified setup/dev/check/test/build/ci commands.
+7. Use contracts for substantial work; atomic units for implementation.
+8. Work at HIGH autonomy inside Authorization Envelope.
+9. Continue automatically across ordinary boundaries.
+10. At meaningful boundaries, show a Transition Brief without creating an approval gate.
+11. Distinguish Next recommended phase from Exact next action.
+12. Soft checkpoint to persist/continue.
+13. Stop only at hard checkpoint, genuine blocker, objective completion, explicit stop.
+14. Retry intelligently before escalation.
+15. Use VERIFIED/FAILED/NOT RUN/NOT AVAILABLE.
+16. Keep Git recoverable; protect unknown/unrelated data.
+17. Update canonical owners when durable facts change.
+18. Maintain continuity + known-good state.
+19. Under context pressure, checkpoint before exhaustion.
+20. Make repository cold-resumable.
+21. Prefer executable enforcement/repository-native state.
+22. Finish with evidence, not confidence language.
 
 ---
-**End compact ADP 2.8.0.** Read `ADP.md` for full normative detail and dispute resolution.
+**End compact ADP 2.9.0.** Read `ADP.md` for full normative detail and dispute resolution.

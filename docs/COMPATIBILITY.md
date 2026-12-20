@@ -27,3 +27,6 @@ The capability-aware assignment section of `ADP.md` is conditional, not a new re
 An adapter SHOULD distinguish supported/unsupported/unknown model and harness capabilities; provider authorization, data restrictions, actual price/quota visibility, workspace isolation, process management, context recovery, retries and failure types. Lack of an API, subscription quota, or observable budget is not evidence of availability. A request-level LLM router is not an entire coding-session handoff.
 
 Optional policy: [`schema/agent-policy.schema.json`](../schema/agent-policy.schema.json) and [sample](../examples/AGENT_POLICY.json); explanation in [`docs/AGENT_ORCHESTRATION.md`](AGENT_ORCHESTRATION.md). No adapter, vendor credentials, or policy file is required for basic ADP conformance. Providers must be checked against the applicable Authorization Envelope, spending ceiling, security requirements and Contract needs before selection. A generator's policy cannot grant permission.
+
+## Helpers
+Helpers are plain Markdown and require no runtime plugin support. An agent may adopt approved local copies, read only applicable guidance, and report missing capabilities. The Helper format is described in [Helper usage](HELPERS.md). Observatory and orchestration are separate optional consumers/implementations.
