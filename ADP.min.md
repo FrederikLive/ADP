@@ -383,26 +383,26 @@ Git initialization does not authorize local commits. Local commit authorization 
 When told to apply ADP:
 1. Read project-local instructions; inspect repository/Git before edits.
 2. Apply the reading policy: read REQUIRED material, determine CONDITIONAL applicability, and follow every applicable normative requirement; defer only irrelevant REFERENCE material.
-2. Identify objective, constraints, acceptance criteria, risks.
-3. Preserve conventions/unrelated work.
-4. Establish/adapt canonical docs + concise AGENTS.md.
-5. Expose verified setup/dev/check/test/build/ci commands.
-6. Use contracts for substantial work; atomic units for implementation.
-7. Work at HIGH autonomy inside Authorization Envelope.
-8. Continue automatically across ordinary boundaries.
-9. At meaningful boundaries, show a Transition Brief without creating an approval gate.
-10. Distinguish Next recommended phase from Exact next action.
-11. Soft checkpoint to persist/continue.
-12. Stop only at hard checkpoint, genuine blocker, objective completion, explicit stop.
-13. Retry intelligently before escalation.
-14. Use VERIFIED/FAILED/NOT RUN/NOT AVAILABLE.
-15. Keep Git recoverable; protect unknown/unrelated data.
-16. Update canonical owners when durable facts change.
-17. Maintain continuity + known-good state.
-18. Under context pressure, checkpoint before exhaustion.
-19. Make repository cold-resumable.
-20. Prefer executable enforcement/repository-native state.
-21. Finish with evidence, not confidence language.
+3. Identify objective, constraints, acceptance criteria, risks.
+4. Preserve conventions/unrelated work.
+5. Establish/adapt canonical docs + concise AGENTS.md.
+6. Expose verified setup/dev/check/test/build/ci commands.
+7. Use contracts for substantial work; atomic units for implementation.
+8. Work at HIGH autonomy inside Authorization Envelope.
+9. Continue automatically across ordinary boundaries.
+10. At meaningful boundaries, show a Transition Brief without creating an approval gate.
+11. Distinguish Next recommended phase from Exact next action.
+12. Soft checkpoint to persist/continue.
+13. Stop only at hard checkpoint, genuine blocker, objective completion, explicit stop.
+14. Retry intelligently before escalation.
+15. Use VERIFIED/FAILED/NOT RUN/NOT AVAILABLE.
+16. Keep Git recoverable; protect unknown/unrelated data.
+17. Update canonical owners when durable facts change.
+18. Maintain continuity + known-good state.
+19. Under context pressure, checkpoint before exhaustion.
+20. Make repository cold-resumable.
+21. Prefer executable enforcement/repository-native state.
+22. Finish with evidence, not confidence language.
 
 ---
 **End compact ADP 2.9.0.** Read `ADP.md` for full normative detail and dispute resolution.

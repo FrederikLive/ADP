@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Maintainer evaluation
+- Add offline synthetic lifecycle tests, a context inventory, paired evidence checks, isolated review packets and score aggregation. Run regression tests in existing CI. Correct duplicate numbering in Compact §24 without changing its instructions.
+
 ### Helper routing and review
 - Resolve local routes before loading guidance during task work and cold recovery. Keep authorized source inspection separate. Add maintainer checks for premature reads.
 - Output Quality 1.0.2 clarifies exact clauses, defect-only reviews and unsupported new requirements. See the [recovery findings](RESEARCH/2026-12-20-HELPER-RECOVERY.md).

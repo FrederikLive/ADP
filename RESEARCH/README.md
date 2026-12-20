@@ -6,6 +6,7 @@ Detailed studies, design proposals, comparative analyses, experiments and saniti
 
 | Date | Topic | Type / evidence status |
 |---|---|---|
+| 2026-12-20 | [Core inventory and ecosystem review](2026-12-20-CORE-AND-ECOSYSTEM-AUDIT.md) | All numbered sections, lexical overlap, repository boundaries and retest priorities |
 | 2026-12-20 | [Helper loading and evaluation recovery](2026-12-20-HELPER-RECOVERY.md) | Trace findings, evidence limits and pending retests |
 | 2026-12-18 | [Local evaluation reconciliation and retest](2026-12-18-ADP-2.9.0-LOCAL-EVALUATION-RECONCILIATION.md) | Reported Qwen4 evidence, limitations and focused retest; release HOLD |
 | 2026-12-18 | [ADP 2.9.0 release evaluation plan](2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) | Historical local-agent directive; first Qwen4 run reported, remaining gates pending |
