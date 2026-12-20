@@ -94,7 +94,7 @@ The agent checks local routes and triggers before loading guidance. Startup and 
 
 During interactive bootstrap, your agent conducts one project-relevant selection flow for portable Markdown Helpers (catalogue browsing and the final choice may span turns). Choose recommended, individual, browse the complete catalogue or Core-only. Selected guidance is copied to the target root's `.helpers/` and routed through AGENTS.md; irrelevant Helpers are not loaded. No installer, runtime plugin or Observatory dependency is required. Browse the [official Helper catalogue](helpers/README.md) and [Helper usage guide](docs/HELPERS.md). After bootstrap, ask "Show installed Helpers", "Show available Helpers", "Audit installed Helpers" or "Uninstall ICP" through [ADP Actions](docs/COMMANDS.md#optional-adp-helper-management--on-demand).
 
-Current 2.9.0 catalogue:
+Helpers available at this revision (the four design additions are proposed for the next release):
 
 | Helper | Use |
 |---|---|
@@ -103,6 +103,12 @@ Current 2.9.0 catalogue:
 | [External Analysis](helpers/external-analysis.md) | Supplement Core external-report reconciliation. |
 | [ADP Observatory](helpers/observatory.md) | Request read-only visualization using an approved installation. |
 | [Output Quality](helpers/output-quality.md) | Improve technical writing, evidence, code, tests and user-facing output. |
+| [Design System](helpers/design-system.md) | Define or evolve a coherent interface using project conventions and real tasks. |
+| [Modern Web Guidance](helpers/modern-web-guidance.md) | Choose web platform features against actual browser targets and accessible fallbacks. |
+| [UI/UX Review](helpers/ui-ux-review.md) | Review changed user flows for usability, accessibility and visual regressions with evidence. |
+| [Design Research](helpers/design-research.md) | Compare design patterns and turn evidence into testable project recommendations. |
+
+[Choosing design Helpers](docs/HELPERS.md#choosing-design-helpers) · [Comparative study](RESEARCH/2026-12-20-DESIGN-GUIDANCE.md)
 
 For example, ask "Install Output Quality" to adopt the selected compatible guidance, then "Audit this output using Output Quality" for a scoped read-only review. All Helpers remain optional. [Output Quality research and evaluation](RESEARCH/2026-12-18-OUTPUT-QUALITY-HELPER.md).
 

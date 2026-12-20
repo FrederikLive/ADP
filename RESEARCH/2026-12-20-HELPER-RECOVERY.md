@@ -49,3 +49,20 @@ expectations to explicit source inspections. No trace is required in target proj
   run covered spoofing and injection only.
 - Run the release plan on pinned revisions with Qwen4 and Gemma4. Preserve independent
   review, critical failures and load disclosures. Prior evidence cannot close new gates.
+
+## Design draft follow-up
+
+The separate draft at `16ca41a395ef21a165888a994f483fbc64f328ba` supplied 27
+scenario outputs. X02 skipped missing UI/UX Review but opened Design System merely
+to determine its trigger. X01 and R03 avoided design bodies. X03 recorded a handoff,
+without a separate successor. Rerun X02 with no expected reads. Check X03 with a
+fresh successor and test discovery, install, repeat install, use, read-only audit
+and removal independently for each design Helper.
+
+D02 motivates testing resize with a live draft. W01 motivates an inline fallback.
+U02 and U03 distinguish source risks from exercised interactions and stale data from
+no matches. R01 and R02 show why access limits and proposed thresholds matter.
+The three app pairs used different counts of cables, stories and tasks. No causal
+ranking follows. Repeat with matched inputs, measuring keyboard reachability,
+heading structure, internal clipping, zoom, exact return position, cancellation,
+scope and retry outcomes. Preserve unavailable checks explicitly.
