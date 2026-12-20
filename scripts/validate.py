@@ -107,6 +107,18 @@ if (ROOT/"scripts/validate_greenfield.py").exists():
     g=subprocess.run([sys.executable,str(ROOT/"scripts/validate_greenfield.py")],capture_output=True,text=True)
     if g.returncode: errors.append("Greenfield regression checks failed: "+(g.stderr or g.stdout))
     else: print(g.stdout.strip())
+for script in ("test_evaluation", "test_helper_lifecycle", "evaluate", "helper_lifecycle",
+               "audit_context", "blind_packet"):
+    if not (ROOT / "scripts" / (script + ".py")).is_file():
+        errors.append("Missing evaluation module: " + script)
+suite = subprocess.run(
+    [sys.executable, "-B", "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],
+    cwd=ROOT, capture_output=True, text=True,
+)
+if suite.returncode:
+    errors.append("Maintainer tests failed: " + suite.stderr + suite.stdout)
+else:
+    print(suite.stderr.strip())
 print("ADP repository validation")
 print(f"Compact distribution: {len(mini.encode()):,} bytes / {len(adp.encode()):,} bytes = {ratio:.1%}")
 for e in errors: print("ERROR:",e)

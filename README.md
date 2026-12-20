@@ -177,6 +177,8 @@ scripts/validate.py            Dependency-free repository validator
 └── ...                        Contribution templates
 ```
 
+Maintainers can run the [offline evaluation tools](docs/EVALUATION.md) for synthetic lifecycle cases, context inventory, evidence checks and independent scoring. Target projects need no additional software.
+
 Browse the [research archive](RESEARCH/README.md) for detailed Helper research, evaluations and general ADP studies. Research is non-normative and not a required agent read.
 
 ## Open source
