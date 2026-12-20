@@ -216,8 +216,42 @@ def main():
                  "do not turn it into an audit", "not permission to skip"):
         assert term in oq.lower(), f"Output Quality correction missing: {term}"
     print("VERIFIED: local evaluation follow-up safeguards (structural only)")
-    example = files[0].read_text()
-    stem = files[0].stem
+    # Design Helpers stay independently selectable. Only explicit research is on-demand.
+    design = {
+        "design-system": ("workflow", "applicable", "docs/DESIGN.md"),
+        "modern-web-guidance": ("integration", "applicable", "No external lookup is required"),
+        "ui-ux-review": ("workflow", "applicable", "An audit is read-only"),
+        "design-research": ("workflow", "on-demand", "explicit request"),
+    }
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    wiki = (ROOT / "wiki/Optional-Helpers.md").read_text(encoding="utf-8")
+    for identity, (category, activation, anchor) in design.items():
+        doc = (folder / f"{identity}.md").read_text(encoding="utf-8")
+        metadata = parse(doc, identity, core)
+        assert (metadata["category"], metadata["activation"]) == (category, activation), identity
+        assert anchor in doc and "ADP Core" in doc, identity
+        name = metadata["name"]
+        assert f"[{name}](helpers/{identity}.md)" in readme, identity
+        assert f"[{name}](../helpers/{identity}.md)" in guide, identity
+        assert f"| {name} |" in wiki, identity
+    print("VERIFIED: four design Helper contracts and documentation links (structural only)")
+    # Fixed synthetic fixture keeps negative tests independent of catalogue order and versions.
+    stem = "sample"
+    example = """---
+id: sample
+name: Sample
+version: 1.0.0
+category: workflow
+description: Exercise the metadata parser.
+requires_adp: ">=2.9.0 <3.0.0"
+activation: applicable
+read_when: Explicit parser tests.
+source: https://github.com/FrederikLive/ADP
+---
+
+# Sample
+"""
+    parse(example, stem, core)
     reject(example, "wrong-id", core)
     reject(example, stem, "2.8.0")
     reject(example, stem, "3.0.0")

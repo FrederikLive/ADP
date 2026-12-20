@@ -13,6 +13,10 @@ Helpers are optional, portable Markdown guidance. Core-only ADP is valid; all ap
 | External Analysis | Supplement Core report reconciliation. |
 | ADP Observatory | Request read-only visualization with an approved companion installation. |
 | Output Quality | Improve evidence, technical communication and scoped engineering review. |
+| Design System | Define or evolve a coherent interface using project conventions and real tasks. |
+| Modern Web Guidance | Choose web platform features against actual browser targets and accessible fallbacks. |
+| UI/UX Review | Review changed user flows for usability, accessibility and visual regressions with evidence. |
+| Design Research | Compare design patterns and turn evidence into testable project recommendations. |
 
 Consult the [official catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md) for versions and activation. During interactive bootstrap, an agent offers relevant guidance once through a selection flow; choose none, one or several. Noninteractive bootstrap defaults to Core-only unless explicitly configured.
 

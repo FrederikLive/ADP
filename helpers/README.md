@@ -9,6 +9,10 @@ Optional Markdown guidance; Core-only is valid. [Usage and format](../docs/HELPE
 | [External Analysis](external-analysis.md) | external-analysis | workflow | 1.0.0 | applicable | Supplement Core external report reconciliation. |
 | [ADP Observatory](observatory.md) | observatory | integration | 1.0.0 | on-demand | Request read-only visualization with an approved installation. |
 | [Output Quality](output-quality.md) | output-quality | workflow | 1.0.1 | applicable | Improve the clarity, substance and evidence of AI-assisted engineering output. |
+| [Design System](design-system.md) | design-system | workflow | 1.0.0 | applicable | Define or evolve a coherent interface using project conventions and real tasks. |
+| [Modern Web Guidance](modern-web-guidance.md) | modern-web-guidance | integration | 1.0.0 | applicable | Choose web platform features against actual browser targets and accessible fallbacks. |
+| [UI/UX Review](ui-ux-review.md) | ui-ux-review | workflow | 1.0.0 | applicable | Review changed user flows for usability, accessibility and visual regressions with evidence. |
+| [Design Research](design-research.md) | design-research | workflow | 1.0.0 | on-demand | Compare design patterns and turn evidence into testable project recommendations. |
 
 These are guidance, not software installs. No popularity claim. Add only demonstrated useful Helpers. Future community sources require separate trust review.
 

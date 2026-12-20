@@ -6,6 +6,7 @@ Detailed studies, design proposals, comparative analyses, experiments and saniti
 
 | Date | Topic | Type / evidence status |
 |---|---|---|
+| 2026-12-20 | [Design guidance for ADP Helpers](2026-12-20-DESIGN-GUIDANCE.md) | Nine-source comparison, design decisions and proposed behavioral tests |
 | 2026-12-18 | [Local evaluation reconciliation and retest](2026-12-18-ADP-2.9.0-LOCAL-EVALUATION-RECONCILIATION.md) | Reported Qwen4 evidence, limitations and focused retest; release HOLD |
 | 2026-12-18 | [ADP 2.9.0 release evaluation plan](2026-12-18-ADP-2.9.0-RELEASE-EVALUATION-PLAN.md) | Historical local-agent directive; first Qwen4 run reported, remaining gates pending |
 | 2026-12-18 | [Output Quality Helper](2026-12-18-OUTPUT-QUALITY-HELPER.md) | Comparative research and design; behavioral benchmarks proposed, not run |

@@ -81,6 +81,8 @@ Helpers are project-local Markdown guidance, not software packages. Use [the Hel
 
 "Uninstall Observatory Helper" is not "Uninstall Observatory": companion software, generated reports and historic records are independent. "Update ADP" does not update Helpers; "Update all Helpers" does not install new Helpers, upgrade Core or companions. "Check" and "audit" do not authorize repair. Approved network access only when necessary; no routine polling, automatic updates, mandatory registry or new project records. Missing optional guidance is not nonconformance. Do not fetch every Helper body to show a menu.
 
+For design work, see [Choosing design Helpers](HELPERS.md#choosing-design-helpers). For example, "Install Design System" requests a scoped adoption. "Use Design Research to compare two approaches" requests a study if installed. "Audit this form with UI/UX Review" requests a read-only review. "Use Modern Web Guidance to assess compatibility" grants no third-party installation permission.
+
 ## Optional Observatory visualization — on demand
 
 | Say something like… | Intended action | Availability |

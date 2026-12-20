@@ -51,3 +51,16 @@ Read installed compatible guidance only when its trigger matches authorized task
 
 ### Completion
 Verify actual changed paths, local file/route correspondence, metadata, source evidence where available, preserved user edits/records and unresolved gates. Report exact scope and limitations. Core migration does not imply Helper migration. Observatory may consume existing metadata, but never requires new records or performs these mutations itself.
+
+## Choosing design Helpers
+
+All four work independently. For a pinned project, confirm the approved source revision actually contains the selected file. They are separate from the initial five-Helper release candidate. Selecting an ADP integration does not install or activate any third-party skill.
+
+| If the task is… | Select | Example |
+|---|---|---|
+| Decide shared interface behaviour | [Design System](../helpers/design-system.md) | Define how a selected item survives a narrow layout in docs/DESIGN.md. |
+| Choose a browser capability | [Modern Web Guidance](../helpers/modern-web-guidance.md) | Evaluate a filter drawer for our supported engines using approved local guides. |
+| Verify a material UI change | [UI/UX Review](../helpers/ui-ux-review.md) | Audit keyboard recovery after a failed save. Report untested states. |
+| Compare competing approaches on explicit request | [Design Research](../helpers/design-research.md) | Compare inline and stepwise validation for our users. |
+
+Only activate matching installed guidance. A request to install Design Research is separate from a request to conduct a study. Preserve Core obligations without any Helper. Output Quality covers general evidence and clarity. Reuse an existing review and avoid running two checklists for the same finding. For evidence and proposed trials see the [design guidance study](../RESEARCH/2026-12-20-DESIGN-GUIDANCE.md).

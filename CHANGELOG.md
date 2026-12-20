@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Optional Helpers
+- Add Design System, Modern Web Guidance, UI/UX Review and on-demand Design Research (each 1.0.0). Document selection, comparative research and evaluation cases. No automatic third-party setup or change to Core.
+
 ### Documentation
 - Rebranded the optional human request catalogue as **ADP Actions** while retaining `docs/COMMANDS.md` as its stable link; added evidence-based, read-only examples for project blockers, decision rationale, documentation consistency and changes since a milestone. Kept the full guide on demand, not in normal agent context.
 - Added [docs/UPDATING_ADP.md](docs/UPDATING_ADP.md), a non-normative, user-requested guide for checking/updating/migrating ADP integrations in copied-file, pinned-submodule, mounted and remotely referenced projects while preserving local instructions.
