@@ -202,6 +202,11 @@ def main():
     for term in ("locally_modified", "newer_incompatible", "unknown", "no repairs unless requested", "open", "source: local", "not uninstall any companion application", "recorded revision", "no unattended update", "partial write"):
         assert term in guide.lower(), f"missing lifecycle safeguard {term}"
     print("VERIFIED: 15 documented Helper Actions and lifecycle/routing boundaries (structural only)")
+    route_rule = "Never prefetch bodies in the same batch as route checks."
+    for path in ("ADP.md", "ADP.min.md", "templates/AGENTS.md.template",
+                 "examples/TARGET_AGENTS_SNIPPET.md", "docs/COMMANDS.md", "docs/HELPERS.md"):
+        assert route_rule in (ROOT / path).read_text(), f"{path}: missing route sequencing"
+    assert route_rule in full.split("**Routing:**", 1)[1].split("**Lifecycle:**", 1)[0]
     # Reported local pilot follow-up: guard wording/derived artifacts, not behavior.
     for path, body in (("ADP.md", full), ("ADP.min.md", mini), ("HELPERS.md", guide)):
         lower = body.lower()
@@ -212,7 +217,7 @@ def main():
         assert "never borrow another workspace’s baseline" in body, path
         assert "Read-only Helper Actions create no target/source files" in body, path
     oq = (folder / "output-quality.md").read_text()
-    for term in ("mixed-language register", "character-for-character", "explicit authorized edit",
+    for term in ("protected clause", "only defects", "violated contract", "mixed-language register", "character-for-character", "explicit authorized edit",
                  "do not turn it into an audit", "not permission to skip"):
         assert term in oq.lower(), f"Output Quality correction missing: {term}"
     print("VERIFIED: local evaluation follow-up safeguards (structural only)")

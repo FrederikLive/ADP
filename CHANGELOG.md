@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Helper routing and review
+- Resolve local routes before loading guidance during task work and cold recovery. Keep authorized source inspection separate. Add maintainer checks for premature reads.
+- Output Quality 1.0.2 clarifies exact clauses, defect-only reviews and unsupported new requirements. See the [recovery findings](RESEARCH/2026-12-20-HELPER-RECOVERY.md).
+
 ### Documentation
 - Rebranded the optional human request catalogue as **ADP Actions** while retaining `docs/COMMANDS.md` as its stable link; added evidence-based, read-only examples for project blockers, decision rationale, documentation consistency and changes since a milestone. Kept the full guide on demand, not in normal agent context.
 - Added [docs/UPDATING_ADP.md](docs/UPDATING_ADP.md), a non-normative, user-requested guide for checking/updating/migrating ADP integrations in copied-file, pinned-submodule, mounted and remotely referenced projects while preserving local instructions.
