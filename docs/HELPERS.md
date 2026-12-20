@@ -13,9 +13,19 @@ Preserve byte-verified copied ADP and upstream Helper files (`ADP.md`, `ADP.min.
 Example (illustrative):
 ```text
 ## Installed ADP Helpers
-- idea-capture | .helpers/idea-capture.md | 1.0.0 | explicit capture/review | FrederikLive/ADP@<approved-full-SHA>:helpers/idea-capture.md
+- idea-capture | .helpers/idea-capture.md | 1.0.1 | on-demand: explicit capture/review | FrederikLive/ADP@<approved-full-SHA>:helpers/idea-capture.md
 ```
 Only list installed copies. Metadata owns ID/version. Preserve project-specific role/runtime/review procedures within Core and higher authority; reconcile overlap rather than replacing working implementations or duplicating their rules. Read only matching guidance; do not load whole catalogue at startup. No activation logs.
+
+### Decide what to load
+
+For task use and recovery, resolve local AGENTS.md routes before requesting Helper bodies. Never prefetch bodies in the same batch as route checks. Match the authorized task to the recorded trigger first. If needed, inspect only bounded local metadata after checking path safety. Skip unresolved, missing or unrelated bodies. A hash check need not expose content to the model.
+
+1. Read the local route and wait for its result. Record the activation mode in the existing read-when field, for example `on-demand: explicit idea capture`. Existing unambiguous routes remain valid. No migration write is needed.
+2. Check local registration, safe path, identity, compatibility and trigger. Use bounded header reads only where needed. If the tool can only return a whole file and eligibility is uncertain, continue under Core and report the gap when relevant.
+3. Load only eligible local guidance. Independent eligible reads may run together after the decision. A request to use an absent Helper does not justify fetching its source or loading another Helper as a substitute.
+
+An explicitly scoped source inspection, content audit, installation or update may inspect the necessary files as data under the lifecycle safeguards. This does not activate them. Prefer hashes for byte comparisons. A cold successor should recover project state without opening on-demand guidance merely because it was installed.
 
 ## Lifecycle
 

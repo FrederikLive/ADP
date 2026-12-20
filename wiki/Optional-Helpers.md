@@ -28,6 +28,8 @@ For pre-release trials, resolve catalogue and guide paths at the approved candid
 
 ## Manage Helpers
 
+The agent checks local routes and triggers before loading guidance. Startup and handoff recovery skip unrelated Helpers. An absent Helper stays absent until you authorize adoption.
+
 Ask "Show installed Helpers", "Show available Helpers", "Recommend Helpers" or "Audit installed Helpers" for read-only inspection. "Install Output Quality", "Update Output Quality" and "Uninstall Output Quality" authorize scoped lifecycle work; preserve local customizations, durable records and open gates. Use does not imply installation. Removing the Observatory Helper does not remove its companion application.
 
 See the [Helper guide](https://github.com/FrederikLive/ADP/blob/main/docs/HELPERS.md) and [ADP Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand). [Research archive](https://github.com/FrederikLive/ADP/tree/main/RESEARCH) is non-normative; structural CI alone does not demonstrate model behaviour or measured quality improvements.

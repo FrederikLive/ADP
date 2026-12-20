@@ -1,7 +1,7 @@
 ---
 id: ui-ux-review
 name: UI/UX Review
-version: 1.0.0
+version: 1.0.1
 category: workflow
 description: Review changed user flows for usability, accessibility and visual regressions with evidence.
 requires_adp: ">=2.9.0 <3.0.0"
@@ -22,6 +22,9 @@ Check whether someone can complete the affected task, recognize the outcome and 
 4. Check realistic content at narrow and wide sizes, enlarged text, long labels and relevant themes. Look for clipped controls, incoherent grouping, hidden actions, detached units, misleading status colours and disruptive movement. A diagram may require two-dimensional navigation while surrounding controls still need to reflow.
 5. Exercise keyboard-only navigation, visible and unobscured focus, logical order, dismissal, return focus and absence of traps. Inspect names, roles, values, messages, contrast, non-colour cues, pointer target spacing and reduced motion. For dragging, check a single-pointer alternative and keyboard access separately. Inspect assistive technology behaviour when genuinely available. Apply platform guidance and the project's stated WCAG version and level with applicable exceptions.
 6. Compare against the previous behaviour where possible. Prioritize blocked completion, data loss and inaccessible actions above friction or cosmetic preferences. Report each material issue once with location, reproduction, expected versus actual outcome, impact, evidence, uncertainty and smallest useful correction. Identify strengths only when they help preserve an important behaviour.
+
+## Focused check when relevant
+For page changes, inspect the main landmark, descriptive page heading and heading order. Check for clipped controls inside containers even when the document width fits. For a return path, record the starting item, focused control and scroll position, then compare them after dismissal. For batch actions verify selected versus filtered counts and unchanged records after cancellation. A click alone proves no outcome. Label proposed reproductions separately from observed failures.
 
 ## Authority and verification
 ADP Core governs. An audit is read-only with no target writes, repairs, installs, real submissions or side effects. Use authorized existing tools and safe fixtures only. Avoid exposing personal data in captures. For authorized fixes repeat the failing path and an adjacent path. Name tested sizes, inputs and environments where known. Mark unavailable checks honestly. Do not certify accessibility, browser coverage or user preference from a screenshot, code scan or automated score. If nothing actionable was found, state the tested scope and remaining limits.

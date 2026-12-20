@@ -127,4 +127,6 @@ The original four-Helper proposal and frozen pilot references above remain histo
 
 ## Local behavioral evaluation follow-up — 2026-12-18
 
+See the [December recovery findings](../RESEARCH/2026-12-20-HELPER-RECOVERY.md) for subsequent routing corrections and pending tests.
+
 The first Qwen4 report is reconciled in the [sanitized local evaluation and retest plan](../RESEARCH/2026-12-18-ADP-2.9.0-LOCAL-EVALUATION-RECONCILIATION.md). Positive bootstrap/continuity observations do not close lifecycle, quality, reviewer or second-model gates. Output Quality 1.0.1 corrects Q07/Q12 guidance; Core/compact/route/guide clarify scoped read-only and no-op checks, approved provenance, no activation of missing Helpers and adopted-source safety. Previous pilot results remain historical at their recorded revision. Actual retest, independent reviewer and maintainer acceptance pending. No changed recommended distribution, runtime or release.

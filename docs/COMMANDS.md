@@ -59,6 +59,8 @@ The following requests are **not equivalent**:
 
 ## Optional ADP Helper management — on demand
 
+Resolve local routes and triggers first. Never prefetch bodies in the same batch as route checks. Skip unrelated bodies during recovery. Missing guidance can be offered separately. Explicit source inspection is read-only.
+
 Helpers are project-local Markdown guidance, not software packages. Use [the Helper lifecycle guide](HELPERS.md#lifecycle) and [official catalogue](../helpers/README.md). Resolve a unique ID, name or known alias (ICP = idea-capture; DWL = director-worker-loop). A question or recommendation is not authorization to change files (including ignored scratch or the adopted source). Identical, correctly routed installs are no-ops; explicit lifecycle changes are scoped to the selected file and route. These are natural-language examples, not terminal commands. For any Helper, replace ICP or DWL with its unique name or ID; for example, "Install Output Quality", "Tell me about output-quality", or "Audit this output using Output Quality" (read-only audit, if installed).
 
 | Say something like… | Intended action | Default effect |

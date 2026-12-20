@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, re, sys
+import json, re, subprocess, sys
 from pathlib import Path
 from urllib.parse import unquote
 ROOT=Path(__file__).resolve().parents[1]
@@ -90,19 +90,19 @@ for p in ROOT.rglob("*.md"):
         if t and not (p.parent/t).resolve().exists(): errors.append(f"Broken local link: {p.relative_to(ROOT)} -> {t}")
 if not (ROOT/"scripts/validate_agent_policy.py").exists(): errors.append("Missing agent-policy test script")
 else:
-    import subprocess
     a=subprocess.run([sys.executable,str(ROOT/"scripts/validate_agent_policy.py")],capture_output=True,text=True)
     if a.returncode: errors.append("Agent-policy tests failed: "+(a.stderr or a.stdout))
 if not (ROOT/"scripts/validate_git_policy.py").exists(): errors.append("Missing Git policy test script")
 else:
-    import subprocess
     p=subprocess.run([sys.executable,str(ROOT/"scripts/validate_git_policy.py")],capture_output=True,text=True)
     if p.returncode: errors.append("Git policy test failure: "+(p.stderr or p.stdout))
 if (ROOT/"scripts/validate_helpers.py").exists():
-    import subprocess
     h=subprocess.run([sys.executable,str(ROOT/"scripts/validate_helpers.py")],capture_output=True,text=True)
     if h.returncode: errors.append("Helper tests failed: "+(h.stderr or h.stdout))
     else: print(h.stdout.strip())
+trace = subprocess.run([sys.executable, str(ROOT / "scripts/check_helper_trace.py")], capture_output=True, text=True)
+if trace.returncode: errors.append("Helper trace controls failed: " + (trace.stderr or trace.stdout))
+else: print(trace.stdout.strip())
 if (ROOT/"scripts/validate_greenfield.py").exists():
     g=subprocess.run([sys.executable,str(ROOT/"scripts/validate_greenfield.py")],capture_output=True,text=True)
     if g.returncode: errors.append("Greenfield regression checks failed: "+(g.stderr or g.stdout))
