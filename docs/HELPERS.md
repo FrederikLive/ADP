@@ -2,6 +2,10 @@
 
 ADP.md remains normative. [Official catalogue](../helpers/README.md). One interactive selection flow after inspection and before scaffolding (catalogue browsing and final choice may span turns; do not re-offer after decision unless requested); recommend relevant choices, browse full list, choose none. Explicit prior selection bypasses question; noninteractive defaults Core-only; existing projects preserve selections. Offline/unavailable means continue Core, report limitation.
 
+## Project Discovery
+
+The [Discovery guide](DISCOVERY.md) is available before bootstrap. The [Project Discovery Helper](../helpers/project-discovery.md) supports ongoing exploration on request. No prerequisite Helpers. Use [Idea Capture](../helpers/idea-capture.md) for explicit detailed capture or backlog review when installed. Proactive §39 suggestions require neither Helper. Preserve the single backlog and its existing decisions.
+
 ## External tool integrations
 
 Use the existing on-demand integration category. There is no installer or daemon. Example requests are in [ADP Actions](COMMANDS.md#external-tools-on-request).
