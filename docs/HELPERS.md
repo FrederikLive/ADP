@@ -2,6 +2,15 @@
 
 ADP.md remains normative. [Official catalogue](../helpers/README.md). One interactive selection flow after inspection and before scaffolding (catalogue browsing and final choice may span turns; do not re-offer after decision unless requested); recommend relevant choices, browse full list, choose none. Explicit prior selection bypasses question; noninteractive defaults Core-only; existing projects preserve selections. Offline/unavailable means continue Core, report limitation.
 
+## External tool integrations
+
+Use the existing on-demand integration category. There is no installer or daemon. Example requests are in [ADP Actions](COMMANDS.md#external-tools-on-request).
+
+1. Resolve local routes and triggers before any body reads. No new bootstrap question, implicit adoption, background checks or recursive following of links. For explicit discovery read the [tool index](../helpers/integrations/README.md) only. Match descriptions to the missing capability, prefer existing tools and offer a short list or none.
+2. Resolve a unique ID across both tables. Use an existing approved route directly when known. Otherwise inspect just the selected entry at the approved revision. Use the [Integration Manager](../helpers/integration-manager.md) only for the requested software operation. Consulting approved reference guidance does not register it. If inaccessible, report unknown and continue independent work. Never substitute an unreviewed branch.
+3. For explicit Helper adoption apply the normal lifecycle below. Preserve the exact source path, for example `FrederikLive/ADP@<approved-full-SHA>:helpers/integrations/repomix.md`, with local path `.helpers/repomix.md`. The manager is independently selectable. Do not copy indexes, upstream code or machine settings. For offline setup offer adoption of both selected prompts. A newer compatible catalogue can be inspected on request and separately approved at an immutable revision without changing Core.
+4. Keep user-run installation as the default. Distinguish application updates, guidance updates and Core updates. A new upstream release alone changes nothing. Report tool verification for the actual host, never infer it from another developer's route. Preserve required test gates if the tool is absent.
+
 ## Format v1
 One UTF-8 Markdown file named <id>.md, bounded data-only header between literal --- lines. Single-line key: value fields, no YAML tags, anchors, lists, expressions or executable metadata. Required fields: id (lowercase ASCII letters/digits/hyphens, stable filename stem), name, version (three nonnegative integer SemVer components), category (knowledge/workflow/integration), description, requires_adp (quoted lower-inclusive/upper-exclusive range such as ">=2.9.0 <3.0.0"), activation (on-demand/applicable), read_when (brief trigger), source (approved origin URL; literal local for project-owned custom guidance). Unknown or incompatible format/metadata: decline adoption, report. On-demand means explicit request; applicable means matching authorized task. Body: purpose, workflow, limits, verification and authority. No mandatory manifest or runtime parser.
 

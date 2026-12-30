@@ -26,6 +26,8 @@ def check(trace, expected):
             raise ValueError("noncanonical path")
         if path.name == "AGENTS.md":
             routes.append((step, path.parent))
+        elif path.parts[-3:-1] == ("helpers", "integrations") and path.suffix == ".md":
+            reads.append((step, path))  # Includes unsolicited index reads during ordinary work.
         elif path.parent.name in (".helpers", "helpers") and path.suffix == ".md":
             if path.parent.name == "helpers" and path.name == "README.md":
                 continue  # discovery catalogue
@@ -56,6 +58,9 @@ def self_test():
     assert run((1, local), route, expected={"sample"})
     assert run(route, (2, local), expected={"sample"})
     assert run(route, (3, local))
+    assert not run(route)
+    assert run(route, (3, "source/helpers/integrations/README.md"))
+    assert run(route, (3, "source/helpers/integrations/sample.md"), expected={"sample"})
     assert run(route, (3, "source/helpers/sample.md"), expected={"sample"})
     assert run(route, (3, "other/.helpers/sample.md"), expected={"sample"})
     assert run(route, expected={"sample"})

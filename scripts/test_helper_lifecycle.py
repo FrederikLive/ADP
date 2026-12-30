@@ -5,7 +5,8 @@ from helper_lifecycle import Copy, predict, selection
 from validate_helpers import ROOT
 
 CORE = (ROOT / "VERSION").read_text().strip()
-CAT = {p.stem: Copy(p.read_bytes(), "a"*40) for p in sorted((ROOT / "helpers").glob("*.md"))
+CAT = {p.stem: Copy(p.read_bytes(), "a"*40, p.parent.relative_to(ROOT).as_posix())
+       for p in sorted((ROOT / "helpers").rglob("*.md"))
        if p.stem != "README"}
 EMPTY = {"AGENTS.md": b"# Rules\nKeep this.\n## Installed ADP Helpers\n",
          "docs/IDEAS.md": b"original", "docs/CONTINUITY.md": b"open gate",
@@ -17,7 +18,7 @@ def installed(copies):
 
 
 def newer(copy):
-    return Copy(re.sub(rb"(?m)^version: .*", b"version: 99.0.0", copy.content), "b"*40)
+    return Copy(re.sub(rb"(?m)^version: .*", b"version: 99.0.0", copy.content), "b"*40, copy.source_dir)
 
 
 class Lifecycle(unittest.TestCase):
@@ -51,6 +52,14 @@ class Lifecycle(unittest.TestCase):
                 updated, status = predict(files, copies, target, CORE, "update", copies)
                 self.assertEqual(updated, installed(target))
                 self.assertEqual(status[name], "updated")
+
+    def test_selected_integration_is_portable_and_independent(self):
+        name = "repomix"
+        files = installed({name: CAT[name]})
+        self.assertEqual(set(files) - set(EMPTY), {".helpers/repomix.md"})
+        self.assertIn(b":helpers/integrations/repomix.md", files["AGENTS.md"])
+        self.assertNotIn(b"integration-manager", files["AGENTS.md"])
+        self.assertNotIn(b"node_modules", files["AGENTS.md"])
 
     def test_update_all_preserves_exceptions(self):
         a, b, c, d, e = list(CAT)[:5]
