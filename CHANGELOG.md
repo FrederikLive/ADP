@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Optional external tools
+- Add user-guided setup and independent software maintenance through Helper Actions, one Integration Manager and five experimental entries. Keep tool names out of Core and test nested provenance, catalogue consistency and selective loading.
+
 ### Maintainer evaluation
 - Add offline synthetic lifecycle tests, a context inventory, paired evidence checks, isolated review packets and score aggregation. Run regression tests in existing CI. Correct duplicate numbering in Compact §24 without changing its instructions.
 

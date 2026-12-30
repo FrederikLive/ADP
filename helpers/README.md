@@ -13,6 +13,9 @@ Optional Markdown guidance; Core-only is valid. [Usage and format](../docs/HELPE
 | [Modern Web Guidance](modern-web-guidance.md) | modern-web-guidance | integration | 1.0.1 | applicable | Choose web platform features against actual browser targets and accessible fallbacks. |
 | [UI/UX Review](ui-ux-review.md) | ui-ux-review | workflow | 1.0.1 | applicable | Review changed user flows for usability, accessibility and visual regressions with evidence. |
 | [Design Research](design-research.md) | design-research | workflow | 1.0.1 | on-demand | Compare design patterns and turn evidence into testable project recommendations. |
+| [Integration Manager](integration-manager.md) | integration-manager | integration | 1.0.0 | on-demand | Guide user-controlled setup, verification, updates and removal of external tools. |
+
+**External tools** — [browse integrations by task](integrations/README.md) only on request. Skip this index during ordinary work, bootstrap and recovery unless specifically requested. No automatic expansion or software installation.
 
 These are guidance, not software installs. No popularity claim. Add only demonstrated useful Helpers. Future community sources require separate trust review.
 

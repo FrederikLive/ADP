@@ -85,6 +85,23 @@ Helpers are project-local Markdown guidance, not software packages. Use [the Hel
 
 For design work, see [Choosing design Helpers](HELPERS.md#choosing-design-helpers). For example, "Install Design System" requests a scoped adoption. "Use Design Research to compare two approaches" requests a study if installed. "Audit this form with UI/UX Review" requests a read-only review. "Use Modern Web Guidance to assess compatibility" grants no third-party installation permission.
 
+### External tools on request
+
+Use the [integration index](../helpers/integrations/README.md) for discovery and the [routing guide](HELPERS.md#external-tool-integrations) for details. Keep ordinary Helper management separate. For an ambiguous “add X”, clarify guidance, connection or software before changes.
+
+| User request | Agent response |
+|---|---|
+| Show integrations for prototyping | Read only the index. Match task, existing capabilities and environment. |
+| Tell me about Open CoDesign | Inspect that entry read-only. No application download. |
+| Install the Open CoDesign Helper | Adopt only the approved Markdown and route. |
+| Guide me through installing Open CoDesign | Consult the selected entry and Integration Manager. Give user-run steps and wait for evidence. |
+| Connect my existing SearXNG | Identify consumer and approved endpoint. Preserve the service. |
+| Use Repomix once | Explain temporary execution and cache effects. No persistent adoption. |
+| Show installed integrations | Report local routes and observed software independently. No network or execution. |
+| Check software updates | Compare known versions with requested official channels read-only. |
+| Update the MarkItDown Helper | Update guidance only. Preserve installed software. |
+| Uninstall the Playwright MCP Helper | Remove guidance and route only. Preserve client configuration and software. |
+
 ## Optional Observatory visualization — on demand
 
 | Say something like… | Intended action | Availability |

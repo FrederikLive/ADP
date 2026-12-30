@@ -7,6 +7,7 @@ from validate_helpers import ID, parse, version_tuple
 class Copy:
     content: bytes
     pin: str
+    source_dir: str = "helpers"
 
     def metadata(self, name, core):
         return parse(self.content.decode("utf-8"), name, core)
@@ -15,7 +16,7 @@ class Copy:
         data = self.metadata(name, core)
         return (f"- {name} | .helpers/{name}.md | {data['version']} | "
                 f"{data['activation']}: {data['read_when']} | "
-                f"FrederikLive/ADP@{self.pin}:helpers/{name}.md\n").encode()
+                f"FrederikLive/ADP@{self.pin}:{self.source_dir}/{name}.md\n").encode()
 
 
 def selection(choices, interactive, previous=None):
