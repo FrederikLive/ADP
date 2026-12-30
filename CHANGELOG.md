@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Project Discovery and agent suggestions
+- Distinguish exploration from application bootstrap. Add an on-demand guide, one optional workflow Helper and Actions for preserving research, comparing design experiments and transferring approved findings.
+- Clarify §39 in both distributions. Review complementary features proactively, retain one backlog and surface high-value suggestions without expanding approved scope.
+
 ### Optional external tools
 - Add user-guided setup and independent software maintenance through Helper Actions, one Integration Manager and five experimental entries. Keep tool names out of Core and test nested provenance, catalogue consistency and selective loading.
 

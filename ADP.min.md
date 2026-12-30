@@ -29,7 +29,9 @@ Practical precedence:
 Never use ADP to override explicit project requirements or higher safety boundaries. Give each durable fact one canonical owner; repair stale derived artifacts rather than duplicating truth.
 
 ## 2. Bootstrap
-Inspect before scaffolding. Full ADP §4 is the single authoritative bootstrap lifecycle; §§49–51 are project-type differences, §84 routes to §4. Use the generated section index in the full file for exact revision start lines. Adopt a reviewed source via full local `ADP.md`, local `ADP.min.md` with access to applicable full guidance, pinned Git submodule, attached/mounted checkout, or pinned remote reference. A local full copy is recommended when offline self-containment matters; remote/mounted/submodule adoption does not require copying the protocol into the target root. Do not copy both distributions merely for completeness. Record actual adopted version, official source, approved immutable revision and access path/method in AGENTS.md; distinguish unknown or locally modified provenance. A compact-only or remote reference is not proof of offline access to the full protocol. If required guidance is unavailable, report the limitation and pause only affected work; never claim full conformance from an incomplete source.
+Exploration alone authorizes neither application bootstrap nor production work. Respect write limits. Continue if development is authorized. For requested project exploration see [Project Discovery](https://github.com/FrederikLive/ADP/blob/main/docs/DISCOVERY.md) at the approved revision only.
+
+Inspect before scaffolding. §4 governs bootstrap (§§49–51 differences, §84 entry). See full generated line index. Adopt a reviewed source via full local `ADP.md`, local `ADP.min.md` with access to applicable full guidance, pinned Git submodule, attached/mounted checkout, or pinned remote reference. Prefer full local for offline use. Remote/mounted/submodule adoption needs no root copy. Avoid redundant copies. Record actual adopted version, official source, approved immutable revision and access path/method in AGENTS.md; distinguish unknown or locally modified provenance. Compact/remote alone cannot prove offline access. If required guidance is missing, report it, pause only affected work and never claim full conformance.
 
 Existing repository: inspect tree, docs, manifests/lockfiles, scripts, CI, tests, Git state/history, agent instructions, environment/deployment/config. Preserve working conventions and unrelated user work. Infer commands from executable evidence and verify them.
 
@@ -38,7 +40,7 @@ Greenfield: understand product, users, constraints, runtime/deployment, risks, a
 Classify applicable concerns: UI/design, API, persistence, security/privacy, delivery, migrations, integrations, regulated/safety-sensitive behavior, performance, accessibility, observability.
 
 ## 2A. Reading and conformance policy
-When bootstrapping from the full `ADP.md`, read the required core areas (usage instructions; mission and precedence; autonomy/safety; bootstrap and working lifecycles; work decomposition; delegation/concurrency; continuity/checkpoints; verification/review; definition of done; bootstrap self-review; and final bootstrap/reporting requirements, including Sections 81 and 84), plus applicability guidance and every conditional section that applies. Sections 62–80 are conditional on the code, policy, or engineering concern they govern; read each section that intersects the task. If applicability is unclear, treat it as applicable. When bootstrapping from this compact distribution, read the compact file completely.
+For full bootstrap read all REQUIRED areas under ADP §0 including §§81 and 84, applicability guidance and all relevant CONDITIONAL sections (including each applicable §62–80). Treat uncertain applicability as applicable. For compact bootstrap read this entire file.
 
 For routine work after bootstrap, start with root/nearest `AGENTS.md`, active Contract, continuity state, and relevant canonical docs; retrieve relevant `ADP.md` sections as needed. The compact file may support constrained routine execution, but it does not replace the full specification for interpretation disputes or applicable specialized requirements.
 
@@ -51,7 +53,7 @@ Reading classes are a retrieval policy, not a reduction in authority. MUST/SHOUL
 **Retrieval map (not an exemption):** full ADP §§0–12, 49–52, 81–82, 84 for bootstrap; Work Decomposition, Continuity, Automatic Continuation, Checkpoint Commit and §§40–48 for resume; Autonomy, §§13–15, 27, 68–74 for safety; named Delegated Execution/Capability-aware Assignment for collaboration; named External Analysis for reports; §§16–25, 28, 62–65, 67, 70–71, 79 for tooling/CI; §§29–30, 35–39, 66, 75–77 for architecture/product/performance; §§31–34, 78 for UI/API/data; §§20, 26–28, 34, 67–71, 80 for delivery; §0 and §§50–51 for Helpers/migration. All applicable duties remain binding; if uncertain read the section.
 
 ## 2B. Optional ADP Helpers
-Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, MUST conduct one Helper selection flow in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Catalogue browsing, recommendations, clarification and a final selection may span several turns within that flow. Once the user decides, do not reopen selection unless requested. Honor prior selection/Core-only; noninteractive defaults Core-only; preserve existing adoption. If unavailable, report and continue independent work.
+Core-only conformance is valid; all applicable Core duties remain binding. After inspection/understanding and before scaffolding, MUST conduct one Helper selection flow in interactive bootstrap: recommended subset, featured entries, [complete catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md), or no Helpers. Catalogue browsing through final choice may span turns. Honor prior decisions. Reopen only on request. Default noninteractive to Core-only. Preserve existing adoption. Report unavailability and continue independent work.
 
 - [Idea Capture Protocol](https://github.com/FrederikLive/ADP/blob/main/helpers/idea-capture.md) — Capture candidate ideas without expanding scope.
 - [Director–Worker Loop](https://github.com/FrederikLive/ADP/blob/main/helpers/director-worker-loop.md) — Coordinate directives, handoffs and independent review.
@@ -92,7 +94,7 @@ Adapt to equivalent existing canonical artifacts; do not create empty ceremonial
 **QUALITY.md:** checks/tests/security/accessibility/performance as applicable; commands/gates/gaps.
 **STATUS.md:** short milestone + recently-completed/in-progress/blocked + next recommended phase (outcome, why next, first action) + last verified state; not a diary.
 **CONTINUITY.md:** operational resume snapshot: objective/milestone/workstream/contract, position, known-good state, verification, WIP, blocker, next recommended phase, exact next action, decisions, Git/workspace state, checkpoint.
-**IDEAS.md:** candidates only; **idea ≠ scope**.
+**IDEAS.md:** **idea ≠ scope**. After substantial development work agents SHOULD proactively consider complementary features and improvements (§39). No quota. Required fixes stay in scope. Deduplicate against prior decisions. Reopen only on new evidence. Record worthwhile candidates once in `docs/IDEAS.md` or its established equivalent (e.g. `SUGGESTIONS.md`) with agent origin, date, triggering work, benefit, effort and tradeoff. Read-only or non-owning workers report without writing. Surface high-value suggestions at handoff without expanding scope or pausing. No Helper required.
 **ADRs:** significant durable architecture decisions, not routine choices.
 
 ## 4. Standard command surface
@@ -331,7 +333,7 @@ ADP is vendor-neutral. Canonical project behavior belongs in `AGENTS.md` + proje
 
 Successor agents may use another model/vendor/harness; durable state MUST be repository-native and understandable without hidden session memory.
 
-## 20. Bootstrap execution
+## 20. Bootstrap execution (when authorized under §2)
 1. Inspect repository/environment/Git.
 2. Understand product/users/constraints/risks.
 3. Classify applicable concerns.

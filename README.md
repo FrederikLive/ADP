@@ -88,6 +88,10 @@ and instruct it to read `AGENTS.md` followed by `ADP.md`.
 
 Local full or compact copies, pinned submodules, attached/mounted sources and pinned remote references are supported. Record the adopted revision/access method in AGENTS.md; compact/remote modes still need access to applicable full guidance. Do not copy both just for completeness. See [`docs/USING_ADP.md`](docs/USING_ADP.md) for detailed integration patterns.
 
+### Explore before building
+
+Try “Brainstorm the first release and compare two layouts. Save the alternatives without starting the app.” [Project Discovery](docs/DISCOVERY.md) works before bootstrap or alongside an existing project. During development agents proactively record worthwhile opportunities under [§39](ADP.md#39-ideas-discipline), even with Core alone. Ask “Which suggestions came from the last feature?”
+
 ### Optional ADP Helpers
 
 Try “Show integrations for browser testing” or “Guide me through installing Open CoDesign”. Browse the [external tool index](helpers/integrations/README.md) on request. The user controls software installation separately from Helper adoption.
@@ -101,6 +105,7 @@ Helpers available at this revision (the four design additions are proposed for t
 
 | Helper | Use |
 |---|---|
+| [Project Discovery](helpers/project-discovery.md) | Resume research, compare prototypes and prepare decisions. |
 | [Idea Capture Protocol](helpers/idea-capture.md) | Capture ideas without expanding scope. |
 | [Director–Worker Loop](helpers/director-worker-loop.md) | Coordinate tasks, handoffs and independent review. |
 | [External Analysis](helpers/external-analysis.md) | Supplement Core external-report reconciliation. |

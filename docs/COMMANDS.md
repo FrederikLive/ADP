@@ -20,6 +20,22 @@ These are examples of what users may ask, **not ten mandatory agent procedures**
 
 The rest of this page gives meanings, default side effects and limitations. It does not need to be embedded into `AGENTS.md` or automatically read at startup.
 
+## Discovery and suggestions
+
+Use the [Discovery guide](DISCOVERY.md) only for relevant requests. Ordinary Core suggestion reviews do not load Helpers.
+
+| Request | Expected result |
+|---|---|
+| Brainstorm a new project here in chat | Discuss alternatives without writing files or starting bootstrap. |
+| Save the vision and unresolved questions | Record only useful research in the established location. |
+| Resume discovery of the cable editor | Recover the last decision and next investigation from relevant records. |
+| Combine the toolbar from v001 and canvas from v003 | Create a separate authorized prototype. Preserve both originals and record lineage. |
+| Prepare the project for development | Present scope, evidence, gaps and proposed acceptance checks. No implicit build. |
+| Promote the approved export feature to product requirements | Update only authorized canonical owners and link the decision. |
+| Show agent suggestions from the last milestone | Read-only. Filter by origin and triggering work. Flag unknown provenance. |
+| Rank low-effort suggestions for cable management | Compare user benefit, dependencies and effort without changing dispositions. |
+| Revisit deferred ideas after the hardware upgrade | Identify changed evidence. Preserve prior decisions pending authorization. |
+
 ## Optional agent assignment requests
 
 Ask **"Which agent/model should work on this Contract?"** for a read-only eligibility/capability/resource assessment; this is a recommendation, not a model switch. Ask **"Review our agent resource policy"** for a read-only analysis of the optional `.project/AGENT_POLICY.json` and its limits. Ask **"Prepare an agent handoff"** to preserve state following the existing continuity procedure within authorized scope; this does not launch another provider or guarantee background operation. For rationale and examples, see [Capability-aware assignment](AGENT_ORCHESTRATION.md).

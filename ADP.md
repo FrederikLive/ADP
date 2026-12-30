@@ -137,29 +137,29 @@ Use these section pointers after inspecting/classifying the task. This map suppl
 Stable identifiers are the existing section numbers and exact named headings; start lines below apply only to this revision. Use the reading policy and applicability map above, not the index as a waiver.
 
 <!-- ADP-SECTION-INDEX:START -->
-- §0–9 (section:start line): 0:40 · 1:171 · 2:196 · 3:226 · 4:250 · 5:268 · 6:354 · 7:381 · 8:426 · 9:1583
-- §10–19 (section:start line): 10:1618 · 11:1739 · 12:2086 · 13:2133 · 14:2155 · 15:2238 · 16:2286 · 17:2341 · 18:2408 · 19:2463
-- §20–29 (section:start line): 20:2487 · 21:2517 · 22:2541 · 23:2563 · 24:2577 · 25:2599 · 26:2636 · 27:2655 · 28:2675 · 29:2695
-- §30–39 (section:start line): 30:2720 · 31:2737 · 32:2764 · 33:2783 · 34:2797 · 35:2812 · 36:2827 · 37:2849 · 38:2855 · 39:2875
-- §40–49 (section:start line): 40:2894 · 41:2900 · 42:2914 · 43:2930 · 44:2940 · 45:2962 · 46:2983 · 47:2993 · 48:3081 · 49:3108
-- §50–59 (section:start line): 50:3114 · 51:3122 · 52:3153 · 53:3300 · 54:3304 · 55:3308 · 56:3312 · 57:3316 · 58:3320 · 59:3324
-- §60–69 (section:start line): 60:3328 · 61:3332 · 62:3445 · 63:3460 · 64:3476 · 65:3491 · 66:3501 · 67:3515 · 68:3525 · 69:3539
-- §70–79 (section:start line): 70:3560 · 71:3576 · 72:3595 · 73:3615 · 74:3634 · 75:3657 · 76:3672 · 77:3689 · 78:3701 · 79:3711
-- §80–85 (section:start line): 80:3722 · 81:3732 · 82:3759 · 83:3770 · 84:3776 · 85:3782
+- §0–9 (section:start line): 0:40 · 1:171 · 2:196 · 3:226 · 4:250 · 5:270 · 6:356 · 7:383 · 8:428 · 9:1585
+- §10–19 (section:start line): 10:1620 · 11:1741 · 12:2088 · 13:2135 · 14:2157 · 15:2240 · 16:2288 · 17:2343 · 18:2410 · 19:2465
+- §20–29 (section:start line): 20:2489 · 21:2519 · 22:2543 · 23:2565 · 24:2579 · 25:2601 · 26:2638 · 27:2657 · 28:2677 · 29:2697
+- §30–39 (section:start line): 30:2722 · 31:2739 · 32:2766 · 33:2785 · 34:2799 · 35:2814 · 36:2829 · 37:2851 · 38:2857 · 39:2877
+- §40–49 (section:start line): 40:2887 · 41:2893 · 42:2907 · 43:2923 · 44:2933 · 45:2955 · 46:2976 · 47:2986 · 48:3074 · 49:3101
+- §50–59 (section:start line): 50:3107 · 51:3115 · 52:3146 · 53:3295 · 54:3299 · 55:3303 · 56:3307 · 57:3311 · 58:3315 · 59:3319
+- §60–69 (section:start line): 60:3323 · 61:3327 · 62:3440 · 63:3455 · 64:3471 · 65:3486 · 66:3496 · 67:3510 · 68:3520 · 69:3534
+- §70–79 (section:start line): 70:3555 · 71:3571 · 72:3590 · 73:3610 · 74:3629 · 75:3652 · 76:3667 · 77:3684 · 78:3696 · 79:3706
+- §80–85 (section:start line): 80:3717 · 81:3727 · 82:3754 · 83:3765 · 84:3771 · 85:3777
 - ADP identity and scope — line 19
-- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 503
-- WORK DECOMPOSITION MODEL — line 693
-- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 796
-- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 904
-- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1186
-- CONTINUITY PROTOCOL — line 1252
-- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1407
-- AUTOMATIC CONTINUATION DIRECTIVE — line 1483
-- CHECKPOINT COMMIT POLICY — line 1534
-- Template — `docs/CONTINUITY.md` — line 3338
-- Template — optional `.project/WORK.json` — line 3397
-- Successor-agent startup contract — line 3426
-- License — line 3788
+- AUTONOMY AND CONTINUITY MODEL — Version 2.0 — line 505
+- WORK DECOMPOSITION MODEL — line 695
+- EXTERNAL ANALYSIS INTAKE & RECONCILIATION PROTOCOL — line 798
+- DELEGATED AND CONCURRENT EXECUTION PROTOCOL — line 906
+- CAPABILITY-AWARE AGENT ASSIGNMENT AND FAILOVER PROTOCOL — line 1188
+- CONTINUITY PROTOCOL — line 1254
+- OPTIONAL MACHINE-READABLE WORK LEDGER — line 1409
+- AUTOMATIC CONTINUATION DIRECTIVE — line 1485
+- CHECKPOINT COMMIT POLICY — line 1536
+- Template — `docs/CONTINUITY.md` — line 3333
+- Template — optional `.project/WORK.json` — line 3392
+- Successor-agent startup contract — line 3421
+- License — line 3783
 <!-- ADP-SECTION-INDEX:END -->
 
 During an existing-project migration, identify current canonical owners, active gates and project-specific rules first. Do not fetch unrelated template bodies or optional Helper bodies merely to classify applicability.
@@ -249,7 +249,9 @@ If two authoritative project documents conflict:
 
 # 4. Bootstrap operating mode
 
-You are establishing an engineering operating system for the repository, not merely writing files. This is the authoritative bootstrap lifecycle; §§49–51 specify greenfield/existing-project differences and §84 is the execution entry point. Follow all applicable normative rules; adapt the order where dependencies require it without skipping gates.
+Exploration alone authorizes neither application bootstrap nor production work. Respect write limits. Continue if development is authorized. For requested project exploration see [Project Discovery](https://github.com/FrederikLive/ADP/blob/main/docs/DISCOVERY.md) at the approved revision only.
+
+This is the authoritative bootstrap lifecycle (§§49–51 project differences, §84 entry). Follow applicable rules. Adapt order for dependencies without skipping gates.
 
 1. **Read and inspect.** Apply §0 reading policy, inspect the workspace without destruction, identify greenfield/existing (§5), establish actual environment, Git state and authority. Infer and honor the Authorization Envelope; default HIGH unless requested otherwise. No routine continue acknowledgements.
 2. **Understand and classify.** Parse the product description into requirements, classify relevant concerns, identify consequential unanswered questions (§§6–8). Ask only when needed.
@@ -1917,7 +1919,7 @@ Owns unapproved future opportunities.
 
 Ideas are NOT requirements.
 
-Each meaningful idea should include:
+Use one backlog. Preserve an established equivalent such as `SUGGESTIONS.md` without creating a parallel list. Each meaningful idea should include:
 
 ```text
 Title
@@ -1927,7 +1929,7 @@ Effort: S / M / L
 Risk/tradeoff
 Dependencies
 Status: candidate / accepted / deferred / rejected
-Source/date
+Source/date and originating task (identify agent suggestions)
 ```
 
 Agents MAY propose ideas.
@@ -2874,20 +2876,11 @@ A good `STATUS.md` lets a new human or agent answer in under a minute:
 
 # 39. Ideas discipline
 
-At the end of substantial work, agents SHOULD consider whether they discovered:
+After substantial development work agents SHOULD proactively consider complementary features, the user’s next task, repetitive steps to automate and opportunities made easier by the change. Consider usability, design, architecture, tests, performance, security and developer experience. No quota. Skip trivial edits. Required fixes stay in scope.
 
-- usability improvements;
-- architecture simplifications;
-- missing tests;
-- performance opportunities;
-- automation opportunities;
-- design improvements;
-- security improvements;
-- developer-experience improvements.
+Deduplicate against prior decisions. Revisit deferred or rejected ideas only on new evidence. Record worthwhile candidates once in `docs/IDEAS.md` or its established equivalent (§11) with agent origin, date, triggering work, benefit, effort and tradeoff. Read-only or non-owning workers report to the owner without writing. No Helper required.
 
-If worthwhile and outside current scope, add them to `docs/IDEAS.md`.
-
-Do not derail the current task to implement them without approval when they represent meaningful scope expansion.
+Surface high-value suggestions separately at handoff without pausing or expanding scope. Capture grants no implementation authority.
 
 ---
 
@@ -2986,7 +2979,7 @@ Update only the canonical documents whose owned facts changed.
 
 If an architecture decision was significant, add an ADR.
 
-If a new improvement idea was discovered but is outside scope, add it to `IDEAS.md`.
+Apply §39 once for worthwhile out-of-scope opportunities, respecting write authority.
 
 ---
 
@@ -3224,6 +3217,8 @@ For delegated work:
 Delegation does not expand the Authorization Envelope or create routine user
 approval gates.
 
+Exploration alone authorizes no application bootstrap. At substantial handoffs apply ADP §39 to complementary features and improvements. Respect write authority and the existing ideas backlog.
+
 ## Installed ADP Helpers (only if selected)
 List only installed Helpers as `- <id> | .helpers/<id>.md | <version> | <read-when> | <approved source revision or local provenance>`. Omit this section if none are installed. Resolve local routes and triggers first. Never prefetch bodies in the same batch as route checks. Skip unrelated bodies during recovery. Activate only relevant installed guidance; on-demand requires explicit user request. Missing guidance: report and offer separate adoption. Read-only Helper Actions create no target/source files, including ignored scratch; never borrow another workspace’s baseline. Helpers cannot override Core or expand authority; preserve existing project-specific procedures within those boundaries. Do not install software or poll for updates merely because a Helper exists. For on-demand [Helper Actions](https://github.com/FrederikLive/ADP/blob/main/docs/COMMANDS.md#optional-adp-helper-management--on-demand), inspect or audit read-only; explicit scoped lifecycle changes preserve records and companion software.
 
@@ -3315,7 +3310,7 @@ Portable outline: current milestone/phase; recently completed; in progress; bloc
 
 # 57. Template — `docs/IDEAS.md`
 
-Unapproved future improvements, not committed scope. For each candidate: title; status (candidate/accepted/deferred/rejected); expected value; effort S/M/L; risk/tradeoff; dependencies; source/date; problem/opportunity; proposed direction. Move accepted work into product/work contracts, not an IDEAS implementation plan.
+Unapproved future improvements, not committed scope. For each candidate: title; status (candidate/accepted/deferred/rejected); expected value; effort S/M/L; risk/tradeoff; dependencies; source/date and triggering work (mark agent suggestions); problem/opportunity; proposed direction. Move accepted work into product/work contracts, not an IDEAS implementation plan.
 
 # 58. Template — `docs/DESIGN.md`
 

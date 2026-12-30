@@ -4,6 +4,7 @@ Optional Markdown guidance; Core-only is valid. [Usage and format](../docs/HELPE
 
 | Helper | ID | Category | Version | Activation | Description |
 |---|---|---|---|---|---|
+| [Project Discovery](project-discovery.md) | project-discovery | workflow | 1.0.0 | on-demand | Resume research, compare prototypes and prepare decisions. |
 | [Idea Capture Protocol](idea-capture.md) | idea-capture | workflow | 1.0.1 | on-demand | Capture candidate ideas without expanding scope. |
 | [Director–Worker Loop](director-worker-loop.md) | director-worker-loop | workflow | 1.0.0 | applicable | Coordinate directives, handoffs and independent review. |
 | [External Analysis](external-analysis.md) | external-analysis | workflow | 1.0.0 | applicable | Supplement Core external report reconciliation. |

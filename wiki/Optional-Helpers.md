@@ -16,6 +16,7 @@ Helpers are optional, portable Markdown guidance. Core-only ADP is valid; all ap
 | Design System | Define or evolve a coherent interface using project conventions and real tasks. |
 | Modern Web Guidance | Choose web platform features against actual browser targets and accessible fallbacks. |
 | UI/UX Review | Review changed user flows for usability, accessibility and visual regressions with evidence. |
+| Project Discovery | Resume research and compare prototypes on request. Core §39 already covers proactive suggestions. |
 | Design Research | Compare design patterns and turn evidence into testable project recommendations. |
 
 Consult the [official catalogue](https://github.com/FrederikLive/ADP/blob/main/helpers/README.md) for versions and activation. During interactive bootstrap, an agent offers relevant guidance once through a selection flow; choose none, one or several. Noninteractive bootstrap defaults to Core-only unless explicitly configured.
